@@ -13,7 +13,7 @@
     "name": "Laptop Screens",
     "name_lower": "screens",
     "description": "Replacement screens for HP, Dell, Lenovo, Acer, Toshiba, Asus and MacBook laptops. Every listing shows exact panel size, resolution and compatible models before you message us.",
-    "result_count": 23
+    "result_count": 25
   },
   "products": [
     {
@@ -412,6 +412,65 @@
       "cta_label": "Order on WhatsApp",
       "cta_class": "btn--whatsapp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2013%22%20%28A2338%29%20Screen%20Assembly%20%E2%80%94%20Space%20Gray%20%E2%80%94%20KES%2038%2C000"
+    },
+    {
+      "url": "/shop/screens/hp-23-inch-edge-monitor/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+      "alt": "HP 23 inch Edge monitor, front view",
+      "name": "HP 23\" Edge Monitor",
+      "tags": [
+        "HP",
+        "23 Inch",
+        "Monitor"
+      ],
+      "price": "12,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+    },
+    {
+      "url": "/shop/screens/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
+      "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
+      "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
+      "tags": [
+        "22 Inch",
+        "Non-Touch",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "52,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+    },
+    {
+      "url": "/shop/screens/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
+      "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
+      "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
+      "tags": [
+        "Core i5 8th Gen",
+        "24\" Non-Touch",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "52,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
     }
   ],
   "technician_cta": {

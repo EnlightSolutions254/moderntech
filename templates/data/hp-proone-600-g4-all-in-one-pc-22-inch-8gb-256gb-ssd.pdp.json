@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "HP ProOne 600 G4 All-in-One PC 22 Inch 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+    "description": "HP ProOne 600 G4 all-in-one PC: 22 inch non-touch display, 8GB RAM, 256GB SSD. KSh 52,000. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch | Zanatechnologies",
+    "description": "22 inch non-touch display, 8GB RAM, 256GB SSD. KSh 52,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "screens",
+    "url": "/shop/screens/",
+    "name": "Laptop Screens"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/screens/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+    "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
+    "full_name": "HP ProOne 600 G4 All-in-One PC — 22\" Non-Touch Display, 8GB RAM, 256GB SSD",
+    "sku": "AIO-HP-PROONE-600-G4-22-8GB-256GB-SSD",
+    "brand_name": "HP",
+    "brand_slug": "hp",
+    "price": "52,000",
+    "price_raw": "52000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "all-in-one PC",
+    "type_label_cap": "All-in-One PC",
+    "images": [
+      {
+        "src": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
+        "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view"
+      },
+      {
+        "src": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd-alt.webp",
+        "alt": "HP ProOne 600 G4 all-in-one PC, rear view showing ports"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "The HP ProOne 600 G4 is an all-in-one PC with the computer built into a 22 inch non-touch display, so there is no separate monitor to buy. It comes with 8GB of RAM and a 256GB SSD. Available now. Message us on WhatsApp if you want to confirm what is included, such as a keyboard and mouse, before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20AIO-HP-PROONE-600-G4-22-8GB-256GB-SSD%29%20%E2%80%94%20KES%2052%2C000",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%2822%22%2C%208GB%20%2F%20256GB%20SSD%29%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "HP"
+      },
+      {
+        "label": "Model",
+        "value": "ProOne 600 G4"
+      },
+      {
+        "label": "Type",
+        "value": "All-in-One PC"
+      },
+      {
+        "label": "Display",
+        "value": "22 inch"
+      },
+      {
+        "label": "Touch Screen",
+        "value": "No (non-touch)"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB SSD"
+      }
+    ],
+    "compatible_models": [
+      "Complete all-in-one PC — no compatibility check needed"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/apc-easy-ups-battery-backup/",
+        "image": "assets/images/products/apc-easy-ups-battery-backup.webp",
+        "alt": "APC Easy UPS battery backup by Schneider Electric, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "APC Easy UPS Battery Backup",
+        "tags": [
+          "Easy UPS",
+          "Battery Backup",
+          "Schneider Electric"
+        ],
+        "price": "21,500",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20APC%20Easy%20UPS%20Battery%20Backup%20%E2%80%94%20KES%2021%2C500"
+      },
+      {
+        "url": "/shop/accessories/bluetooth-rechargeable-keyboard-mouse-combo/",
+        "image": "assets/images/products/bluetooth-rechargeable-keyboard-mouse-combo.webp",
+        "alt": "Bluetooth rechargeable wireless keyboard and mouse combo, slim compact design",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Bluetooth Rechargeable Keyboard + Mouse Combo – Multi-Device",
+        "tags": [
+          "Bluetooth",
+          "Rechargeable",
+          "Multi-Device",
+          "5 Colours"
+        ],
+        "price": "2,500",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bluetooth%20Rechargeable%20Keyboard%20%2B%20Mouse%20Combo%20%E2%80%93%20Multi-Device%20%E2%80%94%20KES%202%2C500%0APreferred%20colour%20%28Black%2C%20Orange%2C%20Green%2C%20Yellow%20or%20Purple%29%3A%20"
+      }
+    ]
+  },
+  "faq_heading": "All-in-One PC Questions",
+  "faqs": [
+    {
+      "question": "What are the specs?",
+      "answer": "It has a 22 inch non-touch display, 8GB of RAM and a 256GB SSD."
+    },
+    {
+      "question": "Is the screen touch?",
+      "answer": "No. This is the non-touch version."
+    },
+    {
+      "question": "Do I need to buy a separate monitor?",
+      "answer": "No. The computer is built into the 22 inch display. Ask us on WhatsApp if you also need a keyboard or mouse."
+    },
+    {
+      "question": "Can you confirm availability before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Lenovo Mini PC Core i5 4th Gen 8GB 500GB HDD | Price in Kenya | Zanatechnologies",
+    "description": "Lenovo mini PC: Intel Core i5 4th Gen, 8GB RAM, 500GB HDD. KSh 12,000. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD | Zanatechnologies",
+    "description": "Core i5 4th Gen, 8GB RAM, 500GB HDD. KSh 12,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "accessories",
+    "url": "/shop/accessories/",
+    "name": "Accessories"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
+    "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
+    "full_name": "Lenovo Mini PC — Intel Core i5 4th Gen, 8GB RAM, 500GB HDD",
+    "sku": "PC-LENOVO-MINI-I5-4TH-8GB-500GB-HDD",
+    "brand_name": "Lenovo",
+    "brand_slug": "lenovo",
+    "price": "12,000",
+    "price_raw": "12000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "mini PC",
+    "type_label_cap": "Mini PC",
+    "images": [
+      {
+        "src": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
+        "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view"
+      },
+      {
+        "src": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd-alt.webp",
+        "alt": "Lenovo mini PC, rear view showing ports"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "A Lenovo mini PC with an Intel Core i5 4th generation processor, 8GB of RAM and a 500GB hard drive (HDD). Available now. Message us on WhatsApp if you want to confirm what is included, such as a monitor, keyboard and mouse, before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%28SKU%3A%20PC-LENOVO-MINI-I5-4TH-8GB-500GB-HDD%29%20%E2%80%94%20KES%2012%2C000",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20Mini%20PC%20%28Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%29%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Lenovo"
+      },
+      {
+        "label": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 (4th Gen)"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Storage",
+        "value": "500GB HDD"
+      }
+    ],
+    "compatible_models": [
+      "Complete mini PC — no compatibility check needed"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+        "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+        "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+        "tags": [
+          "HDMI 2.0",
+          "4K UHD",
+          "5 Metres",
+          "Gold-plated"
+        ],
+        "price": "1,200",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+      },
+      {
+        "url": "/shop/screens/hp-23-inch-edge-monitor/",
+        "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+        "alt": "HP 23 inch Edge monitor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HP 23\" Edge Monitor",
+        "tags": [
+          "HP",
+          "23 Inch",
+          "Monitor"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+      }
+    ]
+  },
+  "faq_heading": "Mini PC Questions",
+  "faqs": [
+    {
+      "question": "What are the specs?",
+      "answer": "It has an Intel Core i5 4th generation processor, 8GB of RAM and a 500GB hard drive (HDD)."
+    },
+    {
+      "question": "Does it come with a monitor, keyboard and mouse?",
+      "answer": "The price of KSh 12,000 is for the Lenovo mini PC as listed in the specifications. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+    },
+    {
+      "question": "Can you confirm availability before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+    }
+  ]
+}

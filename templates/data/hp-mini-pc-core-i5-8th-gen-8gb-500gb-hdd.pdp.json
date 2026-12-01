@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "HP Mini PC Core i5 8th Gen 8GB 500GB HDD | Price in Kenya | Zanatechnologies",
+    "description": "HP mini PC: Intel Core i5 8th Gen, 8GB RAM, 500GB HDD. KSh 23,500. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD | Zanatechnologies",
+    "description": "Core i5 8th Gen, 8GB RAM, 500GB HDD. KSh 23,500. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "accessories",
+    "url": "/shop/accessories/",
+    "name": "Accessories"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/accessories/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd/",
+    "name": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD",
+    "full_name": "HP Mini PC — Intel Core i5 8th Gen, 8GB RAM, 500GB HDD",
+    "sku": "PC-HP-MINI-I5-8TH-8GB-500GB-HDD",
+    "brand_name": "HP",
+    "brand_slug": "hp",
+    "price": "23,500",
+    "price_raw": "23500",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "mini PC",
+    "type_label_cap": "Mini PC",
+    "images": [
+      {
+        "src": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd.webp",
+        "alt": "HP mini PC with Intel Core i5 8th generation processor, front view"
+      },
+      {
+        "src": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd-alt.webp",
+        "alt": "HP mini PC, rear view showing ports"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "An HP mini PC with an Intel Core i5 8th generation processor, 8GB of RAM and a 500GB hard drive (HDD). Available now. Message us on WhatsApp if you want to confirm what is included, such as a monitor, keyboard and mouse, before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Mini%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%28SKU%3A%20PC-HP-MINI-I5-8TH-8GB-500GB-HDD%29%20%E2%80%94%20KES%2023%2C500",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Mini%20PC%20%28Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%29%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "HP"
+      },
+      {
+        "label": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 (8th Gen)"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Storage",
+        "value": "500GB HDD"
+      }
+    ],
+    "compatible_models": [
+      "Complete mini PC — no compatibility check needed"
+    ],
+    "related": [
+      {
+        "url": "/shop/screens/hp-23-inch-edge-monitor/",
+        "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+        "alt": "HP 23 inch Edge monitor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HP 23\" Edge Monitor",
+        "tags": [
+          "HP",
+          "23 Inch",
+          "Monitor"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+      },
+      {
+        "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
+        "image": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
+        "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
+        "tags": [
+          "Core i5 4th Gen",
+          "8GB RAM",
+          "500GB HDD"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2012%2C000"
+      }
+    ]
+  },
+  "faq_heading": "Mini PC Questions",
+  "faqs": [
+    {
+      "question": "What are the specs?",
+      "answer": "It has an Intel Core i5 8th generation processor, 8GB of RAM and a 500GB hard drive (HDD)."
+    },
+    {
+      "question": "Does it come with a monitor, keyboard and mouse?",
+      "answer": "The price of KSh 23,500 is for the HP mini PC as listed in the specifications. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+    },
+    {
+      "question": "Can you confirm availability before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+    }
+  ]
+}

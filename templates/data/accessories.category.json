@@ -13,7 +13,7 @@
     "name": "Accessories",
     "name_lower": "accessories",
     "description": "Mice, mouse pads, laptop RAM upgrades, external drive cases, surveillance hard drives and other everyday laptop accessories.",
-    "result_count": 25
+    "result_count": 28
   },
   "empty_state": {
     "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20laptop%20accessory%20you%20may%20not%20have%20listed."
@@ -517,6 +517,63 @@
       "cta_class": "btn--whatsapp",
       "cta_label": "Order on WhatsApp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
+    },
+    {
+      "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+      "brand_slug": "dell",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+      "alt": "Dell OptiPlex 3060 desktop computer, front view",
+      "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+      "tags": [
+        "Core i3 8th Gen",
+        "8GB RAM",
+        "500GB"
+      ],
+      "price": "16,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+    },
+    {
+      "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
+      "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view",
+      "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
+      "tags": [
+        "Core i5 4th Gen",
+        "8GB RAM",
+        "500GB HDD"
+      ],
+      "price": "12,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2012%2C000"
+    },
+    {
+      "url": "/shop/accessories/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd.webp",
+      "alt": "HP mini PC with Intel Core i5 8th generation processor, front view",
+      "name": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD",
+      "tags": [
+        "Core i5 8th Gen",
+        "8GB RAM",
+        "500GB HDD"
+      ],
+      "price": "23,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Mini%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C500"
     }
   ]
 }

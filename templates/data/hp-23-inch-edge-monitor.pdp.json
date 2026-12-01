@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "HP 23 Inch Edge Monitor | Price in Kenya | Zanatechnologies",
+    "description": "HP 23 inch Edge monitor. KSh 12,000. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "HP 23\" Edge Monitor | Zanatechnologies",
+    "description": "HP 23 inch Edge monitor. KSh 12,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "screens",
+    "url": "/shop/screens/",
+    "name": "Laptop Screens"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/screens/hp-23-inch-edge-monitor/",
+    "name": "HP 23\" Edge Monitor",
+    "full_name": "HP 23\" Edge Monitor",
+    "sku": "MON-HP-23-EDGE",
+    "brand_name": "HP",
+    "brand_slug": "hp",
+    "price": "12,000",
+    "price_raw": "12000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "monitor",
+    "type_label_cap": "Monitor",
+    "images": [
+      {
+        "src": "assets/images/products/hp-23-inch-edge-monitor.webp",
+        "alt": "HP 23 inch Edge monitor, front view"
+      },
+      {
+        "src": "assets/images/products/hp-23-inch-edge-monitor-alt.webp",
+        "alt": "HP 23 inch Edge monitor, rear view showing ports"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "The HP 23 inch Edge monitor, in stock and ready for delivery. Message us on WhatsApp to confirm the ports and connections before you order, so you know it works with your computer.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%28SKU%3A%20MON-HP-23-EDGE%29%20%E2%80%94%20KES%2012%2C000",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%2023%22%20Edge%20Monitor%20and%20the%20ports%20it%20has%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "HP"
+      },
+      {
+        "label": "Product",
+        "value": "Monitor"
+      },
+      {
+        "label": "Model",
+        "value": "23\" Edge"
+      },
+      {
+        "label": "Screen Size",
+        "value": "23 inch"
+      }
+    ],
+    "compatible_models": [
+      "Computers with a matching video output — message us your device to confirm"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+        "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+        "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+        "tags": [
+          "HDMI 2.0",
+          "4K UHD",
+          "5 Metres",
+          "Gold-plated"
+        ],
+        "price": "1,200",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+      },
+      {
+        "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+        "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+        "alt": "Dell OptiPlex 3060 desktop computer, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+        "tags": [
+          "Core i3 8th Gen",
+          "8GB RAM",
+          "500GB"
+        ],
+        "price": "16,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+      }
+    ]
+  },
+  "faq_heading": "Monitor Questions",
+  "faqs": [
+    {
+      "question": "What size is this monitor?",
+      "answer": "It is a 23 inch HP Edge monitor."
+    },
+    {
+      "question": "Will it work with my computer?",
+      "answer": "Send us your computer or laptop model on WhatsApp and we'll confirm which ports and cables you need before you order."
+    },
+    {
+      "question": "Can you confirm it is in stock?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm availability and arrange delivery."
+    }
+  ]
+}
