@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "LG 24BK550Y 24 Inch Monitor HDMI VGA DP | Price in Kenya | Zanatechnologies",
+    "description": "LG 24BK550Y 24 inch monitor with HDMI, VGA and DisplayPort inputs. KSh 7,500. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "LG 24BK550Y 24\" Monitor | Zanatechnologies",
+    "description": "24 inch monitor with HDMI, VGA and DP. KSh 7,500. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "screens",
+    "url": "/shop/screens/",
+    "name": "Laptop Screens"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/screens/lg-24bk550y-24-inch-monitor/",
+    "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
+    "full_name": "LG 24BK550Y 24\" Monitor with HDMI, VGA and DisplayPort",
+    "sku": "MON-LG-24BK550Y",
+    "brand_name": "LG",
+    "brand_slug": "lg",
+    "price": "7,500",
+    "price_raw": "7500",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "monitor",
+    "type_label_cap": "Monitor",
+    "images": [
+      {
+        "src": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
+        "alt": "LG 24BK550Y 24 inch monitor, front view"
+      },
+      {
+        "src": "assets/images/products/lg-24bk550y-24-inch-monitor-alt.webp",
+        "alt": "LG 24BK550Y 24 inch monitor, rear view showing HDMI, VGA and DisplayPort inputs"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "The LG 24BK550Y is a 24 inch monitor with HDMI, VGA and DisplayPort inputs, so it connects to most computers, laptops and other devices. Available now. Message us on WhatsApp to confirm the cables you need before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%28SKU%3A%20MON-LG-24BK550Y%29%20%E2%80%94%20KES%207%2C500",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20LG%2024BK550Y%2024%22%20Monitor%20and%20which%20cables%20I%20need%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "LG"
+      },
+      {
+        "label": "Model",
+        "value": "24BK550Y"
+      },
+      {
+        "label": "Screen Size",
+        "value": "24 inch"
+      },
+      {
+        "label": "Inputs",
+        "value": "HDMI, VGA, DisplayPort (DP)"
+      }
+    ],
+    "compatible_models": [
+      "Computers and laptops with HDMI, VGA or DisplayPort output"
+    ],
+    "related": [
+      {
+        "url": "/shop/screens/hp-23-inch-edge-monitor/",
+        "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+        "alt": "HP 23 inch Edge monitor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HP 23\" Edge Monitor",
+        "tags": [
+          "HP",
+          "23 Inch",
+          "Monitor"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+      },
+      {
+        "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+        "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+        "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+        "tags": [
+          "HDMI 2.0",
+          "4K UHD",
+          "5 Metres",
+          "Gold-plated"
+        ],
+        "price": "1,200",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+      }
+    ]
+  },
+  "faq_heading": "Monitor Questions",
+  "faqs": [
+    {
+      "question": "What size is this monitor and what can I connect to it?",
+      "answer": "It is a 24 inch monitor with HDMI, VGA and DisplayPort inputs."
+    },
+    {
+      "question": "Will it work with my computer?",
+      "answer": "Send us your computer or laptop model on WhatsApp and we'll confirm which cable you need before you order."
+    },
+    {
+      "question": "Can you confirm it is in stock?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm availability and arrange delivery."
+    }
+  ]
+}

@@ -13,7 +13,7 @@
     "name": "Laptop Screens",
     "name_lower": "screens",
     "description": "Replacement screens for HP, Dell, Lenovo, Acer, Toshiba, Asus and MacBook laptops. Every listing shows exact panel size, resolution and compatible models before you message us.",
-    "result_count": 25
+    "result_count": 27
   },
   "products": [
     {
@@ -471,6 +471,44 @@
       "cta_class": "btn--whatsapp",
       "cta_label": "Order on WhatsApp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+    },
+    {
+      "brand_slug": "dell",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/screens/dell-ultrasharp-u3417w-34-inch-curved-monitor/",
+      "image": "assets/images/products/dell-ultrasharp-u3417w-34-inch-curved-monitor.webp",
+      "alt": "Dell UltraSharp U3417W 34 inch curved ultra-wide monitor, front view",
+      "name": "Dell UltraSharp U3417W 34\" Curved Monitor – QHD Ultra-Wide",
+      "tags": [
+        "34\" Curved",
+        "QHD",
+        "Ultra-Wide"
+      ],
+      "price": "50,000",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20UltraSharp%20U3417W%2034%22%20Curved%20Monitor%20%E2%80%93%20QHD%20Ultra-Wide%20%E2%80%94%20KES%2050%2C000"
+    },
+    {
+      "brand_slug": "macbook",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/screens/macbook-12-a1534-screen-2015-2017/",
+      "image": "assets/images/products/macbook-12-a1534-screen-2015-2017.webp",
+      "alt": "New replacement screen for MacBook 12-inch A1534 (2015 and 2017), front view",
+      "name": "MacBook 12\" (A1534) Screen (2015 / 2017)",
+      "tags": [
+        "MacBook 12\" A1534",
+        "2015 / 2017",
+        "All Colours"
+      ],
+      "price": "30,000",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%2012%22%20%28A1534%29%20Screen%20%282015%20%2F%202017%29%20%E2%80%94%20KES%2030%2C000%0AColour%3A%20%0AMy%20MacBook%20model%20number%20is%3A%20"
     }
   ],
   "technician_cta": {

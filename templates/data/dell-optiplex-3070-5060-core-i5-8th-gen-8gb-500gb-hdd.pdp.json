@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "Dell OptiPlex 3070 / 5060 Core i5 8th Gen 8GB 500GB HDD | Price in Kenya | Zanatechnologies",
+    "description": "Dell OptiPlex 3070 / 5060 desktop PC: Intel Core i5 8th Gen, 8GB RAM, 500GB HDD. KSh 23,000. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "Dell OptiPlex 3070 / 5060 – Core i5 8th Gen | Zanatechnologies",
+    "description": "Core i5 8th Gen, 8GB RAM, 500GB HDD. KSh 23,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "accessories",
+    "url": "/shop/accessories/",
+    "name": "Accessories"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/accessories/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd/",
+    "name": "Dell OptiPlex 3070 / 5060 – Core i5 8th Gen, 8GB / 500GB HDD",
+    "full_name": "Dell OptiPlex 3070 / 5060 Desktop PC — Intel Core i5 8th Gen, 8GB RAM, 500GB HDD",
+    "sku": "PC-DELL-OPTIPLEX-3070-5060-I5-8TH-8GB-500GB-HDD",
+    "brand_name": "Dell",
+    "brand_slug": "dell",
+    "price": "23,000",
+    "price_raw": "23000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "desktop PC",
+    "type_label_cap": "Desktop PC",
+    "images": [
+      {
+        "src": "assets/images/products/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd.webp",
+        "alt": "Dell OptiPlex 3070 and 5060 desktop computer, front view"
+      },
+      {
+        "src": "assets/images/products/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd-alt.webp",
+        "alt": "Dell OptiPlex desktop computer, rear view showing ports"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "A Dell OptiPlex 3070 / 5060 desktop PC with an Intel Core i5 8th generation processor, 8GB of RAM and 500GB of HDD storage. Available now. Message us on WhatsApp to confirm which model is in stock, and what is included, such as a monitor, keyboard and mouse, before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203070%20%2F%205060%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%28SKU%3A%20PC-DELL-OPTIPLEX-3070-5060-I5-8TH-8GB-500GB-HDD%29%20%E2%80%94%20KES%2023%2C000",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20OptiPlex%203070%20%2F%205060%20%28Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%29%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Dell"
+      },
+      {
+        "label": "Model",
+        "value": "OptiPlex 3070 / 5060"
+      },
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 (8th Gen)"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Storage",
+        "value": "500GB HDD"
+      }
+    ],
+    "compatible_models": [
+      "Complete desktop PC — no compatibility check needed"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+        "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+        "alt": "Dell OptiPlex 3060 desktop computer, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+        "tags": [
+          "Core i3 8th Gen",
+          "8GB RAM",
+          "500GB"
+        ],
+        "price": "16,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+      },
+      {
+        "url": "/shop/screens/hp-23-inch-edge-monitor/",
+        "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+        "alt": "HP 23 inch Edge monitor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "HP 23\" Edge Monitor",
+        "tags": [
+          "HP",
+          "23 Inch",
+          "Monitor"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+      }
+    ]
+  },
+  "faq_heading": "Desktop PC Questions",
+  "faqs": [
+    {
+      "question": "What are the specs?",
+      "answer": "It has an Intel Core i5 8th generation processor, 8GB of RAM and 500GB of HDD storage."
+    },
+    {
+      "question": "Is it the OptiPlex 3070 or the 5060?",
+      "answer": "This listing covers the Dell OptiPlex 3070 and 5060, both with the specs above. Message us on WhatsApp and we'll confirm which one is in stock."
+    },
+    {
+      "question": "Does it come with a monitor, keyboard and mouse?",
+      "answer": "The price of KSh 23,000 is for the OptiPlex as listed in the specifications. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+    },
+    {
+      "question": "Can you confirm availability before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "Transcend 1TB Portable External Hard Drive | Price in Kenya | Zanatechnologies",
+    "description": "Transcend 1TB portable external hard drive (HDD). KSh 14,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "Transcend 1TB Portable External Hard Drive | Zanatechnologies",
+    "description": "Transcend 1TB portable external HDD. KSh 14,500. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "accessories",
+    "url": "/shop/accessories/",
+    "name": "Accessories"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/accessories/transcend-1tb-portable-external-hard-drive/",
+    "name": "Transcend 1TB Portable External Hard Drive",
+    "full_name": "Transcend 1TB Portable External Hard Drive (HDD)",
+    "sku": "HDD-TRANSCEND-1TB-PORTABLE",
+    "brand_name": "Transcend",
+    "brand_slug": "transcend",
+    "price": "14,500",
+    "price_raw": "14500",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "external hard drive",
+    "type_label_cap": "External Hard Drive",
+    "images": [
+      {
+        "src": "assets/images/products/transcend-1tb-portable-external-hard-drive.webp",
+        "alt": "Transcend 1TB portable external hard drive, top view"
+      },
+      {
+        "src": "assets/images/products/transcend-1tb-portable-external-hard-drive-alt.webp",
+        "alt": "Transcend 1TB portable external hard drive, angled view"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "A Transcend 1TB portable external hard drive (HDD) for backing up and carrying your files. Available now. Message us on WhatsApp if you want to confirm the connection type or compatibility with your computer before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Transcend%201TB%20Portable%20External%20Hard%20Drive%20%28SKU%3A%20HDD-TRANSCEND-1TB-PORTABLE%29%20%E2%80%94%20KES%2014%2C500",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Transcend%201TB%20Portable%20External%20Hard%20Drive%3F",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Transcend"
+      },
+      {
+        "label": "Type",
+        "value": "Portable external hard drive (HDD)"
+      },
+      {
+        "label": "Capacity",
+        "value": "1TB"
+      }
+    ],
+    "compatible_models": [
+      "Computers and laptops with a matching USB port — message us your device to confirm"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/m2-nvme-ssd-external-case/",
+        "image": "assets/images/products/m2-nvme-ssd-external-case.webp",
+        "alt": "M.2 NVMe SSD external case, top view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "M.2 NVMe SSD External Case",
+        "tags": [
+          "M.2 NVMe",
+          "USB Type-C"
+        ],
+        "price": "1,500",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20NVMe%20SSD%20External%20Case%20%E2%80%94%20KES%201%2C500"
+      },
+      {
+        "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+        "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+        "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Type-C 8-in-1 USB-C Hub",
+        "tags": [
+          "8-in-1",
+          "4K HDMI",
+          "PD Charging",
+          "RJ45 Ethernet"
+        ],
+        "price": "2,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+      }
+    ]
+  },
+  "faq_heading": "External Drive Questions",
+  "faqs": [
+    {
+      "question": "What type of drive is this?",
+      "answer": "It is a 1TB portable external hard drive (HDD) from Transcend."
+    },
+    {
+      "question": "Will it work with my computer?",
+      "answer": "Send us your computer or laptop model on WhatsApp and we'll confirm it will work before you order."
+    },
+    {
+      "question": "Can you confirm it is in stock?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm availability and arrange delivery."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "MacBook 12\" A1534 Screen (2015 / 2017) | Price in Kenya | Zanatechnologies",
+    "description": "New replacement screen for MacBook 12 inch A1534 (2015 and 2017), all colours available. KSh 30,000. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "MacBook 12\" A1534 Screen (2015 / 2017) | Zanatechnologies",
+    "description": "New A1534 MacBook 12 screens, all colours. KSh 30,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "screens",
+    "url": "/shop/screens/",
+    "name": "Laptop Screens"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/screens/macbook-12-a1534-screen-2015-2017/",
+    "name": "MacBook 12\" (A1534) Screen (2015 / 2017)",
+    "full_name": "New Replacement Screen for MacBook 12\" A1534 (2015 / 2017) — All Colours",
+    "sku": "SCREEN-MACBOOK-12-A1534",
+    "brand_name": "Apple MacBook (replacement part)",
+    "brand_slug": "macbook",
+    "price": "30,000",
+    "price_raw": "30000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "laptop screen",
+    "type_label_cap": "Laptop Screen",
+    "images": [
+      {
+        "src": "assets/images/products/macbook-12-a1534-screen-2015-2017.webp",
+        "alt": "New replacement screen for MacBook 12-inch A1534 (2015 and 2017), front view"
+      },
+      {
+        "src": "assets/images/products/macbook-12-a1534-screen-2015-2017-alt.webp",
+        "alt": "MacBook 12-inch A1534 replacement screens available in all colours"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "New replacement screen for the MacBook 12 inch, model A1534, 2015 and 2017. Available in all colours, so tell us your MacBook's colour when you order. Check the model number on the underside of your MacBook, or send us a photo of it on WhatsApp, and we'll confirm the screen fits before you order. We can install it for you in Nairobi, or ship it with fitting instructions.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%2012%22%20%28A1534%29%20Screen%20%282015%20%2F%202017%29%20%28SKU%3A%20SCREEN-MACBOOK-12-A1534%29%20%E2%80%94%20KES%2030%2C000%0AColour%3A%20%0AMy%20MacBook%20model%20number%20is%3A%20",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20confirm%20if%20the%20MacBook%2012%22%20%28A1534%29%20screen%20will%20fit%20my%20MacBook%3F%0AMy%20MacBook%20model%20number%20is%3A%20",
+    "specs": [
+      {
+        "label": "Product",
+        "value": "Laptop screen (replacement)"
+      },
+      {
+        "label": "Condition",
+        "value": "New"
+      },
+      {
+        "label": "Compatible Laptop",
+        "value": "MacBook 12-inch"
+      },
+      {
+        "label": "Model Number",
+        "value": "A1534"
+      },
+      {
+        "label": "Years",
+        "value": "2015 and 2017"
+      },
+      {
+        "label": "Colours",
+        "value": "All colours available"
+      }
+    ],
+    "compatible_models": [
+      "MacBook 12\" A1534 (2015)",
+      "MacBook 12\" A1534 (2017)"
+    ],
+    "related": [
+      {
+        "url": "/shop/screens/macbook-pro-13-a2338-screen-assembly/",
+        "image": "assets/images/products/macbook-pro-13-a2338-screen-assembly.webp",
+        "alt": "MacBook Pro 13-inch A2338 full display assembly, Space Gray, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "MacBook Pro 13\" (A2338) Screen Assembly",
+        "tags": [
+          "MacBook Pro 13\" A2338",
+          "Space Gray",
+          "Full Assembly"
+        ],
+        "price": "38,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2013%22%20%28A2338%29%20Screen%20Assembly%20%E2%80%94%20Space%20Gray%20%E2%80%94%20KES%2038%2C000"
+      },
+      {
+        "url": "/shop/accessories/macbook-hard-shell-protective-case/",
+        "image": "assets/images/products/macbook-hard-shell-protective-case.webp",
+        "alt": "MacBook hard shell protective case, top view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "MacBook Hard Shell Protective Case",
+        "tags": [
+          "Hard Shell",
+          "Lightweight",
+          "Ventilated"
+        ],
+        "price": "5,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Hard%20Shell%20Protective%20Case%20%E2%80%94%20KES%205%2C000%0AMy%20MacBook%20model%20is%3A%20"
+      }
+    ]
+  },
+  "faq_heading": "Screen Questions",
+  "faqs": [
+    {
+      "question": "Which MacBook does this screen fit?",
+      "answer": "It fits the MacBook 12 inch, model A1534, from 2015 and 2017. If you're unsure of your exact model, send us a photo of the model number on the underside of your MacBook on WhatsApp and we'll confirm."
+    },
+    {
+      "question": "What colours are available?",
+      "answer": "All colours are available. Tell us your MacBook's colour on WhatsApp when you order."
+    },
+    {
+      "question": "Do you install the screen, or is it self-fit?",
+      "answer": "We can install it for you in Nairobi, or ship it with fitting instructions if you're upcountry or prefer your own technician."
+    },
+    {
+      "question": "Is the screen new?",
+      "answer": "Yes, these are new screens."
+    }
+  ]
+}
