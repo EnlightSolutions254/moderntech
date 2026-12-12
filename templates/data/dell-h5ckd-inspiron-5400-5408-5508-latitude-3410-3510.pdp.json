@@ -73,7 +73,22 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Inspiron 5400",
+      "5406",
+      "5408",
+      "5409",
+      "5500",
+      "5501",
+      "5502",
+      "5508",
+      "5509",
+      "Inspiron 7300/7405/7500/7506 2-in-1 (Silver)",
+      "Latitude 3410",
+      "Latitude 3510",
+      "Vostro 5300/5301/5401/5402/5501/5502"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -73,7 +73,16 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad T490",
+      "T495",
+      "P43s",
+      "T14 Gen 1",
+      "T14 Gen 2",
+      "P14s Gen 1",
+      "P14s Gen 2"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

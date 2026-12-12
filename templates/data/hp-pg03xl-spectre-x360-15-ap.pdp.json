@@ -73,7 +73,12 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Spectre x360 15-AP011DX",
+      "15-AP012DX",
+      "15-AP000 series (15-AP000NA/NF/NX, 15-AP001NF/NX, 15-AP002NF/NG and other 15-AP0XX variants)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

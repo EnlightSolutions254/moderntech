@@ -61,7 +61,10 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Lenovo Flex 5-14"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Screen Questions",

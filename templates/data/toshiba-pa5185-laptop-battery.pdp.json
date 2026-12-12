@@ -73,7 +73,13 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Toshiba Satellite C50",
+      "Satellite C55",
+      "Satellite C55D",
+      "Satellite L55"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

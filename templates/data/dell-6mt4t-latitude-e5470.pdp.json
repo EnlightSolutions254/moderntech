@@ -73,7 +73,14 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Latitude 12 E5270",
+      "Latitude 14 E5470",
+      "Latitude 15 E5570",
+      "Precision 3510",
+      "Precision M3510"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

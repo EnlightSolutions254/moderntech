@@ -73,7 +73,14 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Latitude E5450",
+      "E5550",
+      "E5250",
+      "3150",
+      "3160"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

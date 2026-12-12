@@ -118,6 +118,9 @@
         "badge_label": "In Stock",
         "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Flex%205-14%20Touch%20Screen%20%E2%80%94%20KES%2018%2C500"
       }
+    ],
+    "compatible_models": [
+      "HP Envy x360 15-es0000 / 15m-es0000 / 15t-es000 (e.g. 15-es0020ca, 15m-es0013dx, 15-es2050wm)"
     ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",

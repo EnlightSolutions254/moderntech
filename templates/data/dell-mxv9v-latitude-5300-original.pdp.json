@@ -50,7 +50,7 @@
     "images": [
       {
         "src": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — Dell MXV9V Original Battery"
+        "alt": "Genuine battery — Dell MXV9V Original Battery"
       }
     ],
     "specs": [
@@ -76,7 +76,7 @@
       {
         "url": "/shop/laptop-batteries/dell-dj1jo-f3ygt-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — Dell DJ1JO / F3YGT Original Battery",
+        "alt": "Genuine battery — Dell DJ1JO / F3YGT Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "Dell DJ1JO / F3YGT Original Battery",
@@ -104,7 +104,7 @@
       {
         "url": "/shop/laptop-batteries/dell-j60j5-e7470-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — Dell J60J5 Original Battery",
+        "alt": "Genuine battery — Dell J60J5 Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "Dell J60J5 Original Battery",

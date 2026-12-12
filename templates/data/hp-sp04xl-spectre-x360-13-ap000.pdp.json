@@ -73,7 +73,10 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Spectre x360 Convertible 13-ap000 / 13t-ap000 series"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

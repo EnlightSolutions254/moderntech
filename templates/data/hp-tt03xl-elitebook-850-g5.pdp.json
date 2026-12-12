@@ -73,7 +73,14 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook 850 G5",
+      "EliteBook 850 G6",
+      "EliteBook 755 G5",
+      "ZBook 15u G5",
+      "ZBook 15u G6"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -77,7 +77,11 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "MacBook Air 13\" A1369 (Late 2010, Mid 2011)",
+      "MacBook Air 13\" A1466 (Mid 2012, Mid 2013, Early 2014, Early 2015, 2017)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

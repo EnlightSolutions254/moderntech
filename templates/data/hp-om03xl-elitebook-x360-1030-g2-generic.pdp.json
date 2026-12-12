@@ -73,7 +73,10 @@
         "value": "New (Compatible)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook x360 1030 G2"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

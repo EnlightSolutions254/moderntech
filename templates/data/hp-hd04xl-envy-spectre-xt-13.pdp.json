@@ -24,7 +24,7 @@
     "images": [
       {
         "src": "assets/images/products/hp-battery-hd04xl.webp",
-        "alt": "Replacement battery — HP HD04XL Battery"
+        "alt": "Genuine battery — HP HD04XL Battery"
       },
       {
         "src": "assets/images/products/hp-battery-hd04xl-alt.webp",
@@ -76,7 +76,7 @@
       {
         "url": "/shop/laptop-batteries/hp-rr04xl-spectre-x360-13-aw/",
         "image": "assets/images/products/hp-battery-rr04xl.webp",
-        "alt": "Replacement battery — HP RR04XL Battery",
+        "alt": "Genuine battery — HP RR04XL Battery",
         "name": "HP RR04XL Battery (Original)",
         "tags": [
           "Spectre x360 13-AW0000"

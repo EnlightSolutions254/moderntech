@@ -73,7 +73,11 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Pavilion 15-au series",
+      "HP Pavilion 15-aw series"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

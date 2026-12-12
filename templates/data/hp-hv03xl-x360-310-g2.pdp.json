@@ -50,7 +50,7 @@
     "images": [
       {
         "src": "assets/images/products/hp-battery-hv03xl.webp",
-        "alt": "Replacement battery — HP HV03XL Battery"
+        "alt": "Genuine battery — HP HV03XL Battery"
       }
     ],
     "specs": [
@@ -82,7 +82,7 @@
       {
         "url": "/shop/laptop-batteries/hp-pk03xl-spectre-x360-13-4000-series/",
         "image": "assets/images/products/hp-battery-pk03xl.webp",
-        "alt": "Replacement battery — HP PK03XL Battery",
+        "alt": "Genuine battery — HP PK03XL Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP PK03XL Battery",
@@ -96,7 +96,7 @@
       {
         "url": "/shop/laptop-batteries/hp-pg03xl-pavilion-gaming-15-dk-omen-5x/",
         "image": "assets/images/products/hp-battery-pg03xl.webp",
-        "alt": "Replacement battery — HP PG03XL Battery",
+        "alt": "Genuine battery — HP PG03XL Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP PG03XL Battery",
@@ -110,7 +110,7 @@
       {
         "url": "/shop/laptop-batteries/hp-rh03xl-probook-g8-series/",
         "image": "assets/images/products/hp-battery-rh03xl.webp",
-        "alt": "Replacement battery — HP RH03XL Battery",
+        "alt": "Genuine battery — HP RH03XL Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP RH03XL Battery",

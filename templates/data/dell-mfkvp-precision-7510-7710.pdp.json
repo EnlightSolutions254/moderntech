@@ -73,7 +73,15 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Precision 15 7510",
+      "Precision 15 7520",
+      "Precision M7510",
+      "Precision 17 7710",
+      "Precision 17 7720",
+      "Precision M7710"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

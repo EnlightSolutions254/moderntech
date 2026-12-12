@@ -73,7 +73,19 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad X240",
+      "X240S",
+      "X250",
+      "X260",
+      "X270",
+      "T440",
+      "T440S",
+      "T450",
+      "T450S",
+      "L450 (Internal battery)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

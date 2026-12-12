@@ -73,7 +73,13 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Latitude 9420",
+      "Latitude 9420 2-in-1",
+      "Latitude 9430",
+      "Latitude 9430 2-in-1"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -73,7 +73,12 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Pavilion X360 13-A",
+      "Pavilion 13-b",
+      "Envy X360 15-U"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -50,7 +50,7 @@
     "images": [
       {
         "src": "assets/images/products/hp-battery-pk03xl.webp",
-        "alt": "Replacement battery — HP PK03XL Battery"
+        "alt": "Genuine battery — HP PK03XL Battery"
       }
     ],
     "specs": [
@@ -99,7 +99,7 @@
       {
         "url": "/shop/laptop-batteries/hp-hv03xl-x360-310-g2/",
         "image": "assets/images/products/hp-battery-hv03xl.webp",
-        "alt": "Replacement battery — HP HV03XL Battery",
+        "alt": "Genuine battery — HP HV03XL Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP HV03XL Battery",
@@ -112,7 +112,7 @@
       {
         "url": "/shop/laptop-batteries/hp-pg03xl-pavilion-gaming-15-dk-omen-5x/",
         "image": "assets/images/products/hp-battery-pg03xl.webp",
-        "alt": "Replacement battery — HP PG03XL Battery",
+        "alt": "Genuine battery — HP PG03XL Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP PG03XL Battery",

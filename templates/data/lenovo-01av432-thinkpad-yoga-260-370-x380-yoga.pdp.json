@@ -73,7 +73,13 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad Yoga 260",
+      "ThinkPad Yoga 370",
+      "ThinkPad X380 Yoga",
+      "ThinkPad X260 (Yoga 12)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

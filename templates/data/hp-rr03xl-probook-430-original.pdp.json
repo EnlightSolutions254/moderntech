@@ -73,7 +73,14 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP ProBook 430 G4",
+      "440 G4",
+      "450 G4",
+      "455 G4",
+      "470 G4"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

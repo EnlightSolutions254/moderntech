@@ -73,7 +73,14 @@
         "value": "New (Generic)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Pavilion 15-CC",
+      "15-CD",
+      "15-CK",
+      "Pavilion x360 14-BF",
+      "14-CD"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

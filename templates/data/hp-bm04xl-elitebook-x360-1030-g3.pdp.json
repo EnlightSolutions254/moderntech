@@ -73,7 +73,11 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook x360 1030 G3",
+      "HP EliteBook x360 1030 G4"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

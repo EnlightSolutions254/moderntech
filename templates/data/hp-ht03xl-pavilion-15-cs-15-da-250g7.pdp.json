@@ -73,7 +73,19 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Pavilion 15-CS",
+      "15-DA",
+      "15-DB",
+      "15-DW",
+      "14-CE",
+      "14-CF",
+      "17-BY",
+      "17-CA",
+      "HP 250 G7",
+      "255 G7"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

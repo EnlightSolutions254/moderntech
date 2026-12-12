@@ -73,7 +73,15 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Aspire A314-31",
+      "A315-21",
+      "A315-33",
+      "A315-41G",
+      "A315-53",
+      "A315-56"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

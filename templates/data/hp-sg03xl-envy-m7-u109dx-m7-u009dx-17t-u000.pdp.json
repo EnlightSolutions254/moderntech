@@ -73,7 +73,16 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Envy M7-U109DX",
+      "M7-U009DX",
+      "17t-U000",
+      "17-U011NR",
+      "17-U110NR",
+      "17-U163CL",
+      "17-U177CL"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -73,7 +73,18 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Latitude 5400",
+      "Latitude 5410",
+      "Latitude 5500",
+      "Latitude 5510",
+      "Precision 3540",
+      "Precision 3550",
+      "Inspiron 7590 2-in-1",
+      "Inspiron 7591 2-in-1",
+      "Inspiron 7791 2-in-1 (not the standard non-2-in-1 Inspiron 7590/7591/7791)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

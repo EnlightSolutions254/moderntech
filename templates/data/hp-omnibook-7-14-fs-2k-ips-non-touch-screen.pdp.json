@@ -118,6 +118,9 @@
         "badge_label": "In Stock",
         "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Envy%20x360%2014-fc%202K%20Touch%20Screen%20%28IPS%29%20%E2%80%94%20KES%2023%2C000"
       }
+    ],
+    "compatible_models": [
+      "HP OmniBook 7 14-fs0000 (WUXGA IPS builds)"
     ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",

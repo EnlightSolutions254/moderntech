@@ -73,7 +73,18 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "IdeaPad Slim 3 15IRH8",
+      "14IAH8",
+      "14IAN8",
+      "14AMN8",
+      "15IAN8",
+      "15IRU8",
+      "16IAH8",
+      "V14 G4 AMN/IAN",
+      "V15 G4 AMN/IAN"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -73,7 +73,18 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Dell Inspiron 15 7577",
+      "Inspiron 17 7773/7778/7779/7786",
+      "G3 15 3579",
+      "G3 17 3779",
+      "G5 15 5587",
+      "G7 15 7588",
+      "Latitude 13 3380",
+      "Latitude 14 3490",
+      "Latitude 15 3580/3590"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

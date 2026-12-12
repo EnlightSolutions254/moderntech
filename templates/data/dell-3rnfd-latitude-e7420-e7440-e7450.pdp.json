@@ -73,7 +73,12 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Dell Latitude E7420",
+      "Dell Latitude E7440",
+      "Dell Latitude E7450"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

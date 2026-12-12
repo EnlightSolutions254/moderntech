@@ -126,6 +126,9 @@
         "badge_label": "In Stock",
         "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Flex%205-14%20Touch%20Screen%20%E2%80%94%20KES%2018%2C500"
       }
+    ],
+    "compatible_models": [
+      "HP OmniBook X Flip 14-fm (3K OLED builds, e.g. 14-fm0003ni)"
     ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",

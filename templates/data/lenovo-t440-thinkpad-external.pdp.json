@@ -73,7 +73,18 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad T440",
+      "T440s",
+      "T450",
+      "T450s",
+      "T460",
+      "X240",
+      "X250",
+      "X260",
+      "L450 (External / 68+ battery)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -50,7 +50,7 @@
     "images": [
       {
         "src": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — MacBook A1582 Original Battery"
+        "alt": "Genuine battery — MacBook A1582 Original Battery"
       }
     ],
     "specs": [
@@ -76,7 +76,7 @@
       {
         "url": "/shop/laptop-batteries/macbook-a1466-a1405-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — MacBook A1466 Original Battery",
+        "alt": "Genuine battery — MacBook A1466 Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "MacBook A1466 Original Battery",
@@ -90,7 +90,7 @@
       {
         "url": "/shop/laptop-batteries/macbook-a1425-a1437-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — MacBook A1425 Original Battery",
+        "alt": "Genuine battery — MacBook A1425 Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "MacBook A1425 Original Battery",
@@ -104,7 +104,7 @@
       {
         "url": "/shop/laptop-batteries/hp-cs03xl-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — HP CS03XL Original Battery",
+        "alt": "Genuine battery — HP CS03XL Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP CS03XL Original Battery",

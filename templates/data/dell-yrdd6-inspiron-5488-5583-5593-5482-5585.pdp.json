@@ -69,7 +69,14 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "Dell Inspiron 5488",
+      "Inspiron 5583",
+      "Inspiron 5593",
+      "Inspiron 5482",
+      "Inspiron 5585"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

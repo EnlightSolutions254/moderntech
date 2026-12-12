@@ -73,7 +73,16 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "V130-15IGM",
+      "V130-15IKB",
+      "V330-14ISK",
+      "V330-15IKB",
+      "V330-15ISK",
+      "V530-14IKB",
+      "V530-15IKB"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

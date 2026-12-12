@@ -42,14 +42,14 @@
       }
     ],
     "description": "The Beelink GTi 14 Ultra is a compact mini PC built around the Intel Core Ultra 9 185H (16 cores / 22 threads, up to 5.10GHz) with an NPU rated up to 35 TOPS. It comes with 32GB DDR5-5600 memory and a 1TB NVMe SSD, with a second NVMe slot free for extra storage. Intel Arc graphics with 16GB shared memory handle everyday graphics, and the included eGPU dock lets you add a dedicated graphics card: NVIDIA RTX 4080 Super or AMD Radeon RX 7700 XT. The KSh 160,000 price is for the mini PC without a GPU; with the Radeon RX 7700 XT it is KSh 220,000. A fingerprint scanner is built into the power button, and it has built-in speakers, a Thunderbolt 4 port and dual 2.5G Ethernet.",
-    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28SKU%3A%20PC-BEELINK-GTI14-ULTRA-185H-32GB-1TB%29%20%E2%80%94%20without%20GPU%20%E2%80%94%20KES%20160%2C000",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28SKU%3A%20PC-BEELINK-GTI14-ULTRA-185H-32GB-1TB%29%20%E2%80%94%20eGPU%20dock%20included%2C%20graphics%20card%20not%20included%20%E2%80%94%20KES%20160%2C000",
     "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Beelink%20GTi%2014%20Ultra%20and%20the%20eGPU%20options%3F",
     "variants": [
       {
         "label": "Mini PC without GPU",
         "price": "160,000",
         "price_raw": "160000",
-        "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20without%20GPU%20%28SKU%3A%20PC-BEELINK-GTI14-ULTRA-185H-32GB-1TB%29%20%E2%80%94%20KES%20160%2C000"
+        "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20eGPU%20dock%20included%2C%20graphics%20card%20not%20included%20%28SKU%3A%20PC-BEELINK-GTI14-ULTRA-185H-32GB-1TB%29%20%E2%80%94%20KES%20160%2C000"
       },
       {
         "label": "With AMD Radeon RX 7700 XT (12GB)",

@@ -73,7 +73,13 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad X1 Extreme 1st Gen",
+      "ThinkPad X1 Extreme 2nd Gen",
+      "ThinkPad P1 1st Gen",
+      "ThinkPad P1 Gen 2"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

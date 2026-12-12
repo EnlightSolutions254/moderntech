@@ -73,7 +73,11 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "ThinkPad X390 Yoga (20NN/20NQ)",
+      "ThinkPad X13 Yoga 1st Gen (20SX/20SY)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

@@ -73,7 +73,17 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP Spectre X360 13-AC0XX",
+      "13-AC023DX",
+      "13-AC013DX",
+      "13-AC033DX",
+      "13-W023DX",
+      "13-W013DX",
+      "13-W0XX",
+      "13-AB0XX"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

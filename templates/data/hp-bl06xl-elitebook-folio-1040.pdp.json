@@ -73,7 +73,11 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook Folio 1040 G0",
+      "EliteBook Folio 1040 G1"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

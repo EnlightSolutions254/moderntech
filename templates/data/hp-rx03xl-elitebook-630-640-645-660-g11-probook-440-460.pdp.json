@@ -73,7 +73,15 @@
         "value": "New"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook 630 G11",
+      "EliteBook 640 G11",
+      "EliteBook 645 G11",
+      "EliteBook 660 G11",
+      "ProBook 440 G11",
+      "ProBook 460 G11"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",

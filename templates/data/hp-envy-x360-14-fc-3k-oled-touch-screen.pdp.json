@@ -126,6 +126,9 @@
         "badge_label": "In Stock",
         "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%20X%20Flip%2014-fm%203K%20Touch%20Screen%20%28OLED%29%20%E2%80%94%20KES%2023%2C000"
       }
+    ],
+    "compatible_models": [
+      "HP Envy x360 14-fc0000 (2.8K OLED builds, e.g. 14-fc0005na, 14-fc0097nr, 14-fc0009na)"
     ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",

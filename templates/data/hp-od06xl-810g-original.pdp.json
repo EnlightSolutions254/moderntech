@@ -50,7 +50,7 @@
     "images": [
       {
         "src": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — HP OD06XL Original Battery"
+        "alt": "Genuine battery — HP OD06XL Original Battery"
       }
     ],
     "specs": [
@@ -76,7 +76,7 @@
       {
         "url": "/shop/laptop-batteries/hp-cs03xl-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — HP CS03XL Original Battery",
+        "alt": "Genuine battery — HP CS03XL Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP CS03XL Original Battery",
@@ -104,7 +104,7 @@
       {
         "url": "/shop/laptop-batteries/hp-re03xl-original/",
         "image": "assets/images/products/placeholder-battery.jpg",
-        "alt": "Replacement battery — HP RE03XL Original Battery",
+        "alt": "Genuine battery — HP RE03XL Original Battery",
         "badge_class": "badge--in-stock",
         "badge_label": "In Stock",
         "name": "HP RE03XL Original Battery",

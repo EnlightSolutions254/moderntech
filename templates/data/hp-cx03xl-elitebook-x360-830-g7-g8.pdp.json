@@ -69,7 +69,11 @@
         "value": "New (Original)"
       }
     ],
-    "related": []
+    "related": [],
+    "compatible_models": [
+      "HP EliteBook x360 830 G7",
+      "HP EliteBook x360 830 G8 (not compatible with non-x360 EliteBook 830 G7/G8)"
+    ]
   },
   "delivery_note": "Nairobi same-day, countrywide 1-2 days",
   "faq_heading": "Battery Questions",
