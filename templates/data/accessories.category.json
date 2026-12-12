@@ -13,7 +13,7 @@
     "name": "Accessories",
     "name_lower": "accessories",
     "description": "Mice, mouse pads, laptop RAM upgrades, external drive cases, surveillance hard drives and other everyday laptop accessories.",
-    "result_count": 30
+    "result_count": 31
   },
   "empty_state": {
     "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20laptop%20accessory%20you%20may%20not%20have%20listed."
@@ -612,6 +612,26 @@
       "cta_class": "btn--whatsapp",
       "cta_label": "Order on WhatsApp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203070%20%2F%205060%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
+    },
+    {
+      "url": "/shop/accessories/amd-ryzen-mini-pc-8gb-128gb-ssd/",
+      "brand_slug": "amd",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/amd-ryzen-mini-pc-8gb-128gb-ssd.webp",
+      "alt": "AMD Ryzen mini PC, front view",
+      "name": "AMD Ryzen Mini PC – 8GB RAM / 128GB SSD",
+      "tags": [
+        "AMD Ryzen",
+        "8GB RAM",
+        "128GB SSD",
+        "Wi-Fi"
+      ],
+      "price": "15,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20AMD%20Ryzen%20Mini%20PC%20%E2%80%93%208GB%20RAM%20%2F%20128GB%20SSD%20%E2%80%94%20KES%2015%2C000"
     }
   ]
 }

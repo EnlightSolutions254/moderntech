@@ -13,7 +13,7 @@
     "name": "Laptop Screens",
     "name_lower": "screens",
     "description": "Replacement screens for HP, Dell, Lenovo, Acer, Toshiba, Asus and MacBook laptops. Every listing shows exact panel size, resolution and compatible models before you message us.",
-    "result_count": 27
+    "result_count": 29
   },
   "products": [
     {
@@ -509,6 +509,45 @@
       "cta_label": "Order on WhatsApp",
       "cta_class": "btn--whatsapp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%2012%22%20%28A1534%29%20Screen%20%282015%20%2F%202017%29%20%E2%80%94%20KES%2030%2C000%0AColour%3A%20%0AMy%20MacBook%20model%20number%20is%3A%20"
+    },
+    {
+      "brand_slug": "lg",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/screens/lg-24bk550y-24-inch-monitor/",
+      "image": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
+      "alt": "LG 24BK550Y 24 inch monitor, front view",
+      "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
+      "tags": [
+        "24\"",
+        "HDMI",
+        "VGA",
+        "DisplayPort"
+      ],
+      "price": "7,500",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
+    },
+    {
+      "brand_slug": "asus",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/screens/asus-be249qlb-24-inch-monitor/",
+      "image": "assets/images/products/asus-be249qlb-24-inch-monitor.webp",
+      "alt": "ASUS BE249QLB 24 inch monitor, front view",
+      "name": "ASUS BE249QLB 24\" Monitor – DP / VGA",
+      "tags": [
+        "24\"",
+        "DisplayPort",
+        "VGA"
+      ],
+      "price": "7,500",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20BE249QLB%2024%22%20Monitor%20%E2%80%93%20DP%20%2F%20VGA%20%E2%80%94%20KES%207%2C500"
     }
   ],
   "technician_cta": {

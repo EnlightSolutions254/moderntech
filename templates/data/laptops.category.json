@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Laptops for Sale in Nairobi | Zanatechnologies",
+    "description": "Laptops in stock in Nairobi. Pricing in KES, order on WhatsApp, delivery across Kenya."
+  },
+  "og": {
+    "title": "Laptops | Zanatechnologies",
+    "description": "Laptops in stock. Order on WhatsApp."
+  },
+  "category": {
+    "slug": "laptops",
+    "url": "/shop/laptops/",
+    "name": "Laptops",
+    "name_lower": "laptops",
+    "description": "Laptops in stock in Nairobi, ready for delivery across Kenya.",
+    "result_count": 1
+  },
+  "empty_state": {
+    "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20laptop%20you%20may%20not%20have%20listed."
+  },
+  "technician_cta": {
+    "heading": "Buying for a Business or Repair Shop? Ask About Trade Pricing.",
+    "body": "Bulk orders and trade pricing for repair shops and businesses.",
+    "cta_label": "Chat About Bulk Pricing",
+    "whatsapp_text": "Hi%2C%20I%27m%20interested%20in%20bulk%20pricing%20on%20laptops."
+  },
+  "faq_heading": "Laptop Questions",
+  "faqs": [
+    {
+      "question": "Can you confirm the laptop is in stock before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm availability, the exact specs and what is included before you order."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Same-day delivery in Nairobi and 1–2 days to major towns."
+    },
+    {
+      "question": "How can I pay?",
+      "answer": "You can pay by M-Pesa or cash on delivery."
+    }
+  ],
+  "products": [
+    {
+      "url": "/shop/laptops/macbook-air-m1-2020-8gb-256gb-ssd/",
+      "brand_slug": "macbook",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/macbook-air-m1-2020-8gb-256gb-ssd.webp",
+      "alt": "MacBook Air M1 2020 laptop, open view",
+      "name": "MacBook Air M1 (2020) – 8GB RAM / 256GB SSD",
+      "tags": [
+        "Apple M1",
+        "8GB RAM",
+        "256GB SSD",
+        "2020"
+      ],
+      "price": "72,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Air%20M1%20%282020%29%20%E2%80%93%208GB%20RAM%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2072%2C000"
+    }
+  ]
+}

@@ -76,11 +76,38 @@ function copyRecursive(src, dest) {
 // the list can never drift out of date. Orphan product pages (not linked from
 // any category page) are left out and reported.
 // ---------------------------------------------------------------------------
+// lastmod per URL = the date its data file was last edited, so Google can
+// tell which pages really changed (instead of every page getting today's date).
+function sitemapLastmods() {
+  const simple = {
+    'home.json': '/', 'about.json': '/about.html', 'faq.json': '/faq.html',
+    'technicians.json': '/technicians.html', 'contact.json': '/contact.html',
+    'repair-help.json': '/repair-help/', 'laptop-repair.json': '/laptop-repair/',
+    'privacy.json': '/privacy.html', 'terms.json': '/terms.html',
+  };
+  const map = {};
+  const set = (url, d) => { if (url && (!map[url] || d > map[url])) map[url] = d; };
+  for (const f of fs.readdirSync(DATA_DIR)) {
+    if (!f.endsWith('.json')) continue;
+    const full = path.join(DATA_DIR, f);
+    const d = fs.statSync(full).mtime.toISOString().slice(0, 10);
+    if (simple[f]) { set(simple[f], d); continue; }
+    let j; try { j = loadJson(full); } catch (e) { continue; }
+    if (f.endsWith('.pdp.json') && j.product) {
+      set(j.product.url, d);
+      if (j.product.brand_slug) set('/brand/' + j.product.brand_slug + '/', d);
+    }
+    if (f.endsWith('.category.json') && j.category) set(j.category.url, d);
+  }
+  return map;
+}
+
 function generateSitemap() {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const base = 'https://' + shared.store.domain;
   const reachable = reachableProductUrls();
   const today = new Date().toISOString().slice(0, 10);
+  const lastmod = sitemapLastmods();
   const esc = u => u.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const urls = [], orphans = [];
   (function walk(dir) {
@@ -98,7 +125,7 @@ function generateSitemap() {
   urls.sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)));
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    urls.map(u => `  <url><loc>${esc(base + u)}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+    urls.map(u => `  <url><loc>${esc(base + u)}</loc><lastmod>${lastmod[u] || today}</lastmod></url>`).join('\n') + '\n</urlset>\n';
   fs.writeFileSync(path.join(OUT_DIR, 'sitemap.xml'), xml, 'utf8');
   fs.writeFileSync(path.join(OUT_DIR, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`, 'utf8');
   console.log(`sitemap  -> sitemap.xml (${urls.length} URLs) + robots.txt`);
@@ -167,6 +194,8 @@ function generateCategory(dataFile) {
   // template's `hidden` attribute, same as the old Load More markup did.
   const PER_PAGE = 10;
   const products = page.products || [];
+  // Always show the real number of listed products, never a hand-typed count.
+  page.category.result_count = products.length;
   products.forEach((p, i) => {
     p.page_num = Math.floor(i / PER_PAGE) + 1;
     p.extra = p.page_num > 1;

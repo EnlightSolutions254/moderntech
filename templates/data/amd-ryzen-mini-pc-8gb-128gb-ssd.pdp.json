@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "AMD Ryzen Mini PC 8GB RAM 128GB SSD with Wi-Fi | Price in Kenya | Zanatechnologies",
+    "description": "AMD Ryzen mini PC: 8GB RAM, 128GB SSD, Wi-Fi, Type-C, VGA and DisplayPort. KSh 15,000. Order via WhatsApp, delivery countrywide."
+  },
+  "og": {
+    "title": "AMD Ryzen Mini PC – 8GB RAM / 128GB SSD | Zanatechnologies",
+    "description": "8GB RAM, 128GB SSD, Wi-Fi, Type-C, VGA and DP. KSh 15,000. In stock in Nairobi."
+  },
+  "category": {
+    "slug": "accessories",
+    "url": "/shop/accessories/",
+    "name": "Accessories"
+  },
+  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+  "product": {
+    "url": "/shop/accessories/amd-ryzen-mini-pc-8gb-128gb-ssd/",
+    "name": "AMD Ryzen Mini PC – 8GB RAM / 128GB SSD",
+    "full_name": "AMD Ryzen Mini PC — 8GB RAM, 128GB SSD, 2GB Shared Graphics, Wi-Fi, Type-C, VGA and DisplayPort",
+    "sku": "PC-AMD-RYZEN-MINI-8GB-128GB-SSD",
+    "brand_name": "AMD Ryzen",
+    "brand_slug": "amd",
+    "price": "15,000",
+    "price_raw": "15000",
+    "schema_availability": "https://schema.org/InStock",
+    "type_label": "mini PC",
+    "type_label_cap": "Mini PC",
+    "images": [
+      {
+        "src": "assets/images/products/amd-ryzen-mini-pc-8gb-128gb-ssd.webp",
+        "alt": "AMD Ryzen mini PC, front view"
+      },
+      {
+        "src": "assets/images/products/amd-ryzen-mini-pc-8gb-128gb-ssd-alt.webp",
+        "alt": "AMD Ryzen mini PC, rear view showing Type-C, VGA and DisplayPort"
+      }
+    ],
+    "badges": [
+      {
+        "class": "badge--in-stock",
+        "label": "In Stock"
+      }
+    ],
+    "description": "An AMD Ryzen mini PC with 8GB of RAM, a 128GB SSD and Wi-Fi. Graphics are shared, using 2GB of memory. It has a USB Type-C port, a VGA port and a DisplayPort for connecting a monitor. Available now. Message us on WhatsApp if you want to confirm what is included, such as a monitor, keyboard and mouse, before you order.",
+    "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20AMD%20Ryzen%20Mini%20PC%20%E2%80%93%208GB%20RAM%20%2F%20128GB%20SSD%20%28SKU%3A%20PC-AMD-RYZEN-MINI-8GB-128GB-SSD%29%20%E2%80%94%20KES%2015%2C000",
+    "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20AMD%20Ryzen%20Mini%20PC%20%288GB%20RAM%2C%20128GB%20SSD%29%3F",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Mini PC"
+      },
+      {
+        "label": "Processor",
+        "value": "AMD Ryzen"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB SSD"
+      },
+      {
+        "label": "Graphics",
+        "value": "Shared GPU (2GB)"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Yes"
+      },
+      {
+        "label": "Ports",
+        "value": "USB Type-C, VGA, DisplayPort"
+      }
+    ],
+    "compatible_models": [
+      "Complete mini PC — no compatibility check needed"
+    ],
+    "related": [
+      {
+        "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
+        "image": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
+        "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
+        "tags": [
+          "Core i5 4th Gen",
+          "8GB RAM",
+          "500GB HDD"
+        ],
+        "price": "12,000",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2012%2C000"
+      },
+      {
+        "url": "/shop/screens/lg-24bk550y-24-inch-monitor/",
+        "image": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
+        "alt": "LG 24BK550Y 24 inch monitor, front view",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
+        "tags": [
+          "24\"",
+          "HDMI",
+          "VGA",
+          "DisplayPort"
+        ],
+        "price": "7,500",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
+      }
+    ]
+  },
+  "faq_heading": "Mini PC Questions",
+  "faqs": [
+    {
+      "question": "What are the specs?",
+      "answer": "It is an AMD Ryzen mini PC with 8GB of RAM, a 128GB SSD, 2GB of shared graphics and Wi-Fi."
+    },
+    {
+      "question": "What can I connect it to?",
+      "answer": "It has a USB Type-C port, a VGA port and a DisplayPort, so you can connect a monitor that has VGA or DisplayPort input."
+    },
+    {
+      "question": "Does it come with a monitor, keyboard and mouse?",
+      "answer": "The price of KSh 15,000 is for the mini PC as listed in the specifications. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+    },
+    {
+      "question": "Can you confirm availability before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+    }
+  ]
+}
