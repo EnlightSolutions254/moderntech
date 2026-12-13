@@ -235,6 +235,42 @@
       "cta_label": "Order on WhatsApp",
       "cta_class": "btn--whatsapp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
+    },
+    {
+      "url": "/shop/monitors/hp-20-inch-wide-monitor-hdmi/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-20-inch-wide-monitor-hdmi.webp",
+      "alt": "HP 20-inch wide monitor, front view",
+      "name": "HP 20\" Wide Monitor – HDMI",
+      "tags": [
+        "20 Inch",
+        "HDMI"
+      ],
+      "price": "7,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2020%22%20Wide%20Monitor%20%E2%80%93%20HDMI%20%E2%80%94%20KES%207%2C500"
+    },
+    {
+      "url": "/shop/monitors/hp-22-inch-edge-to-edge-monitor/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-22-inch-edge-to-edge-monitor.webp",
+      "alt": "HP 22-inch edge-to-edge monitor, front view",
+      "name": "HP 22\" Edge-to-Edge Monitor",
+      "tags": [
+        "22 Inch",
+        "Frameless"
+      ],
+      "price": "9,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2022%22%20Edge-to-Edge%20Monitor%20%E2%80%94%20KES%209%2C500"
     }
   ]
 }

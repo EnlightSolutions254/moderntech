@@ -64,6 +64,25 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Desktop%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2010%2C000"
   },
   {
+   "url": "/shop/accessories/dell-desktop-core-i5-2nd-gen-4gb-500gb-hdd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-desktop-core-i5-2nd-gen-4gb-500gb-hdd.webp",
+   "alt": "Dell desktop CPU, front view",
+   "name": "Dell Desktop – Core i5 2nd Gen, 4GB / 500GB HDD",
+   "tags": [
+    "Core i5 2nd Gen",
+    "4GB RAM",
+    "500GB HDD"
+   ],
+   "price": "9,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Desktop%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%209%2C500"
+  },
+  {
    "url": "/shop/accessories/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
    "brand_slug": "nec",
    "stock": "in_stock",
@@ -140,6 +159,25 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2028%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb.webp",
+   "alt": "Dell Precision 3431 workstation, front view",
+   "name": "Dell Precision 3431 Workstation – Intel Xeon, 8GB / 500GB HDD, NVIDIA 4GB",
+   "tags": [
+    "Intel Xeon",
+    "8GB / 500GB",
+    "NVIDIA 4GB"
+   ],
+   "price": "40,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203431%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%20NVIDIA%204GB%20%E2%80%94%20KES%2040%2C000"
   },
   {
    "url": "/shop/accessories/dell-precision-3630-xeon-16gb-1tb-hdd-nvidia-p1000-4gb/",
@@ -235,6 +273,24 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H390%20USB%20Headset%20%E2%80%93%20Noise-Cancelling%20Mic%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-stylus-pen/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-stylus-pen.webp",
+   "alt": "HP stylus pen",
+   "name": "HP Stylus Pen",
+   "tags": [
+    "Stylus",
+    "Touchscreen laptops"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Stylus%20Pen%20%E2%80%94%20KES%203%2C500"
   },
   {
    "url": "/shop/accessories/canon-pixma-g3410-ink-tank-printer/",
@@ -335,6 +391,25 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteDesk%20800%20G4%20%E2%80%93%20Core%20i7%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2032%2C000"
   },
   {
+   "url": "/shop/accessories/hp-elitedesk-800-g5-core-i9-9th-gen-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitedesk-800-g5-core-i9-9th-gen-8gb-500gb-hdd.webp",
+   "alt": "HP EliteDesk 800 G5 desktop, front view",
+   "name": "HP EliteDesk 800 G5 – Core i9 9th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i9 9th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "48,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteDesk%20800%20G5%20%E2%80%93%20Core%20i9%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2048%2C000"
+  },
+  {
    "url": "/shop/accessories/hp-prodesk-pro-a-g2-amd-ryzen-8gb-500gb-hdd/",
    "brand_slug": "hp",
    "stock": "in_stock",
@@ -352,6 +427,25 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20ProDesk%20Pro%20A%20G2%20%E2%80%94%20Ryzen%203%202200G%20(KES%2022%2C500)%20or%20Ryzen%205%202400G%20(KES%2025%2C500)%3F"
+  },
+  {
+   "url": "/shop/accessories/hp-prodesk-600-g3-core-i5-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-prodesk-600-g3-core-i5-8gb-500gb-hdd.webp",
+   "alt": "HP ProDesk 600 G3 desktop, front view",
+   "name": "HP ProDesk 600 G3 – Core i5, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "18,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProDesk%20600%20G3%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C500"
   },
   {
    "url": "/shop/accessories/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
@@ -372,6 +466,46 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Apple%20iMac%20A1418%2021.5%22%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2034%2C999"
+  },
+  {
+   "url": "/shop/accessories/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
+   "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
+   "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 8th Gen",
+    "24\" Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "52,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
+   "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
+   "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "22 Inch",
+    "Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "52,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
   },
   {
    "url": "/shop/accessories/dell-ms111-usb-optical-mouse/",

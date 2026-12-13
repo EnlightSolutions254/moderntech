@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "title": "HP Stylus Pen | Price in Kenya | Zanatechnologies",
+  "description": "HP stylus pen for HP touchscreen and x360 laptops. KES 3,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "HP Stylus Pen | Zanatechnologies",
+  "description": "HP stylus pen for touchscreen laptops. KES 3,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-stylus-pen/",
+  "name": "HP Stylus Pen",
+  "full_name": "HP Stylus Pen for HP Touchscreen Laptops",
+  "sku": "ZT-HP-STYLUS-PEN",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "3,500",
+  "price_raw": "3500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "stylus pen",
+  "type_label_cap": "Stylus Pen",
+  "images": [
+   {
+    "src": "assets/images/products/hp-stylus-pen.webp",
+    "alt": "HP stylus pen"
+   },
+   {
+    "src": "assets/images/products/hp-stylus-pen-alt.webp",
+    "alt": "HP stylus pen, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP stylus pen for writing, drawing and navigating on HP touchscreen laptops. KES 3,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp with your laptop model so we can confirm it works before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Stylus%20Pen%20%E2%80%94%20KES%203%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20HP%20stylus%20pen%20work%20with%20my%20laptop%3F%20My%20laptop%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Type",
+    "value": "Stylus pen"
+   },
+   {
+    "label": "Works with",
+    "value": "HP touchscreen laptops with pen support (confirm your model on WhatsApp)"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Stylus Pen Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my laptop?",
+   "answer": "HP pens work with HP touchscreen laptops that support pen input, such as many x360 and EliteBook touch models. Send us your laptop model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

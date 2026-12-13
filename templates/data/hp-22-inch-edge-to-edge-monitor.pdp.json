@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "title": "HP 22 Inch Edge-to-Edge Frameless Monitor | Price in Kenya | Zanatechnologies",
+  "description": "HP 22-inch edge-to-edge (frameless) monitor. KES 9,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "HP 22\" Edge-to-Edge Monitor | Zanatechnologies",
+  "description": "22-inch HP frameless monitor. KES 9,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/hp-22-inch-edge-to-edge-monitor/",
+  "name": "HP 22\" Edge-to-Edge Monitor",
+  "full_name": "HP 22-inch Edge-to-Edge Frameless Monitor",
+  "sku": "MON-HP-22-EDGE",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "9,500",
+  "price_raw": "9500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/hp-22-inch-edge-to-edge-monitor.webp",
+    "alt": "HP 22-inch edge-to-edge monitor, front view"
+   },
+   {
+    "src": "assets/images/products/hp-22-inch-edge-to-edge-monitor-alt.webp",
+    "alt": "HP 22-inch edge-to-edge monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP 22-inch edge-to-edge monitor with a slim frameless design, great for a clean desk or a dual-screen setup. Message us on WhatsApp to confirm the ports and what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2022%22%20Edge-to-Edge%20Monitor%20(SKU%3A%20MON-HP-22-EDGE)%20%E2%80%94%20KES%209%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%2022-inch%20edge-to-edge%20monitor%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Type",
+    "value": "Monitor"
+   },
+   {
+    "label": "Screen Size",
+    "value": "22 inches"
+   },
+   {
+    "label": "Design",
+    "value": "Edge-to-edge (frameless)"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+    "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+    "alt": "Dell OptiPlex 3060 desktop computer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+    "tags": [
+     "Core i3 8th Gen",
+     "8GB RAM",
+     "500GB"
+    ],
+    "price": "16,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is an HP 22-inch edge-to-edge (frameless) monitor."
+  },
+  {
+   "question": "What cables come with it?",
+   "answer": "Ask us on WhatsApp and we'll confirm the ports and the cables included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

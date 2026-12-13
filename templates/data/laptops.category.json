@@ -332,6 +332,25 @@
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G7%20%E2%80%93%20Core%20i7%2010th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2046%2C000"
     },
     {
+      "url": "/shop/laptops/hp-elitebook-845-g8-amd-ryzen-5-16gb-256gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Fully Restocked",
+      "image": "assets/images/products/hp-elitebook-845-g8-amd-ryzen-5-16gb-256gb-ssd.webp",
+      "alt": "HP EliteBook 845 G8 laptop, open view",
+      "name": "HP EliteBook 845 G8 – AMD Ryzen 5, 16GB / 256GB SSD",
+      "tags": [
+        "AMD Ryzen 5",
+        "16GB RAM",
+        "256GB SSD"
+      ],
+      "price": "42,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20845%20G8%20%E2%80%93%20AMD%20Ryzen%205%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2042%2C000"
+    },
+    {
       "url": "/shop/laptops/hp-probook-635-aero-g8-amd-ryzen-7-5800u-16gb-512gb-ssd/",
       "brand_slug": "hp",
       "stock": "in_stock",
@@ -369,6 +388,25 @@
       "cta_class": "btn--whatsapp",
       "cta_label": "Order on WhatsApp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Air%20M1%20%282020%29%20%E2%80%93%208GB%20RAM%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2072%2C000"
+    },
+    {
+      "url": "/shop/laptops/dell-latitude-7240-core-i5-4th-gen-8gb-256gb-ssd/",
+      "brand_slug": "dell",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "New Stock",
+      "image": "assets/images/products/dell-latitude-7240-core-i5-4th-gen-8gb-256gb-ssd.webp",
+      "alt": "Dell Latitude 7240 laptop, open view",
+      "name": "Dell Latitude 7240 – Core i5 4th Gen, 8GB / 256GB SSD",
+      "tags": [
+        "Core i5 4th Gen",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "18,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Latitude%207240%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2018%2C500"
     }
   ]
 }

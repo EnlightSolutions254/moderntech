@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "title": "Dell Precision 3431 Xeon 8GB 500GB NVIDIA 4GB | Price in Kenya | Zanatechnologies",
+  "description": "Dell Precision 3431 workstation with Intel Xeon, 8GB RAM, 500GB HDD and 4GB NVIDIA graphics. KES 40,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Dell Precision 3431 – Xeon, 8GB / 500GB, NVIDIA 4GB | Zanatechnologies",
+  "description": "Intel Xeon, 8GB RAM, 500GB HDD, 4GB NVIDIA graphics. KES 40,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb/",
+  "name": "Dell Precision 3431 Workstation – Intel Xeon, 8GB / 500GB HDD, NVIDIA 4GB",
+  "full_name": "Dell Precision 3431 Workstation — Intel Xeon, 8GB RAM, 500GB HDD, 4GB NVIDIA Graphics",
+  "sku": "DESKTOP-DELL-PRECISION-3431-XEON-8GB-500GB-4GB",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "40,000",
+  "price_raw": "40000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "workstation",
+  "type_label_cap": "Workstation",
+  "images": [
+   {
+    "src": "assets/images/products/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb.webp",
+    "alt": "Dell Precision 3431 workstation, front view"
+   },
+   {
+    "src": "assets/images/products/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb-alt.webp",
+    "alt": "Dell Precision 3431 workstation, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dell Precision 3431 workstation with an Intel Xeon processor, 8GB of RAM, a 500GB hard drive and a 4GB NVIDIA graphics card. Suited to CAD, design and heavier office work. This is the CPU only. Message us on WhatsApp to confirm what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203431%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%20NVIDIA%204GB%20(SKU%3A%20DESKTOP-DELL-PRECISION-3431-XEON-8GB-500GB-4GB)%20%E2%80%94%20KES%2040%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Precision%203431%20Xeon%20workstation%20(8GB%20%2F%20500GB%2C%20NVIDIA%204GB)%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Model",
+    "value": "Precision 3431"
+   },
+   {
+    "label": "Type",
+    "value": "Workstation (CPU only)"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Xeon"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA 4GB"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/monitors/hp-23-inch-edge-monitor/",
+    "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+    "alt": "HP 23 inch Edge monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP 23\" Edge Monitor",
+    "tags": [
+     "HP",
+     "23 Inch",
+     "Monitor"
+    ],
+    "price": "12,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Workstation Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Dell Precision 3431 workstation with an Intel Xeon processor, 8GB of RAM, a 500GB hard drive and a 4GB NVIDIA graphics card. This listing is the CPU only; we also sell it as a set with a Dell 24-inch monitor."
+  },
+  {
+   "question": "What is it good for?",
+   "answer": "The Xeon processor and NVIDIA P1000 graphics suit CAD, design, video editing and other heavy work."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}
