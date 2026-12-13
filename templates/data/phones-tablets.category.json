@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "title": "Phones &amp; Tablets for Sale in Nairobi | Zanatechnologies",
+  "description": "Phones and tablets in stock in Nairobi. Pricing in KES, order on WhatsApp, delivery across Kenya."
+ },
+ "og": {
+  "title": "Phones &amp; Tablets | Zanatechnologies",
+  "description": "Phones and tablets in stock. Order on WhatsApp."
+ },
+ "category": {
+  "slug": "phones-tablets",
+  "url": "/shop/phones-tablets/",
+  "name": "Phones &amp; Tablets",
+  "name_lower": "phones and tablets",
+  "description": "Phones and tablets in stock in Nairobi, ready for delivery across Kenya.",
+  "result_count": 0
+ },
+ "empty_state": {
+  "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20phone%20or%20tablet%20you%20may%20not%20have%20listed."
+ },
+ "technician_cta": {
+  "heading": "Buying for a Business or Repair Shop? Ask About Trade Pricing.",
+  "body": "Bulk orders and trade pricing for repair shops and businesses.",
+  "cta_label": "Chat About Bulk Pricing",
+  "whatsapp_text": "Hi%2C%20I%27m%20interested%20in%20bulk%20pricing%20on%20phones%20and%20tablets."
+ },
+ "faq_heading": "Phone &amp; Tablet Questions",
+ "faqs": [
+  {
+   "question": "Can you confirm the phone or tablet is in stock before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability, the exact specs and what is included before you order."
+  },
+  {
+   "question": "How long does delivery take?",
+   "answer": "Same-day delivery in Nairobi and 1–2 days to major towns."
+  },
+  {
+   "question": "How can I pay?",
+   "answer": "You can pay by M-Pesa or cash on delivery."
+  }
+ ],
+ "products": [
+  {
+   "url": "/shop/phones-tablets/samsung-galaxy-a11-4gb-64gb/",
+   "brand_slug": "samsung",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Brand New",
+   "image": "assets/images/products/samsung-galaxy-a11-4gb-64gb.webp",
+   "alt": "Samsung Galaxy Tab A11 tablet in box, brand new",
+   "name": "Samsung Galaxy Tab A11 – 4GB / 64GB, SIM Enabled",
+   "tags": [
+    "Tablet",
+    "4GB / 64GB",
+    "SIM Enabled"
+   ],
+   "price": "24,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Samsung%20Galaxy%20Tab%20A11%20%E2%80%93%204GB%20%2F%2064GB%2C%20SIM%20Enabled%20%E2%80%94%20KES%2024%2C000"
+  },
+  {
+   "url": "/shop/phones-tablets/elimutab-et04pro-prime-edition-tablet/",
+   "brand_slug": "elimutab",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/elimutab-et04pro-prime-edition-tablet.webp",
+   "alt": "ElimuTab ET04PRO Prime Edition tablet, front view",
+   "name": "ElimuTab ET04PRO Prime Edition Tablet",
+   "tags": [
+    "ET04PRO",
+    "Prime Edition",
+    "Tablet"
+   ],
+   "price": "13,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ElimuTab%20ET04PRO%20Prime%20Edition%20Tablet%20%E2%80%94%20KES%2013%2C500"
+  }
+ ]
+}

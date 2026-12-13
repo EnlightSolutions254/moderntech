@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "title": "HP Wired Speaker Bar | Price in Kenya | Zanatechnologies",
+  "description": "HP Wired Speaker Bar in Nairobi. KES 2,500. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "HP Wired Speaker Bar | Zanatechnologies",
+  "description": "HP Wired Speaker Bar, KES 2,500. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-wired-speaker-bar/",
+  "name": "HP Wired Speaker Bar",
+  "full_name": "HP Wired Speaker Bar",
+  "sku": "ZT-HP-WIRED-SPEAKER-BAR",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "speaker",
+  "type_label_cap": "Speaker",
+  "images": [
+   {
+    "src": "assets/images/products/hp-wired-speaker-bar.webp",
+    "alt": "HP wired speaker bar, front view"
+   },
+   {
+    "src": "assets/images/products/hp-wired-speaker-bar-alt.webp",
+    "alt": "HP wired speaker bar, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP wired speaker bar. KES 2,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Wired%20Speaker%20Bar%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20HP%20Wired%20Speaker%20Bar%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Type",
+    "value": "Wired speaker bar"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Speaker Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

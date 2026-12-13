@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "HP GT53XL Black Ink | Price in Kenya | Zanatechnologies",
+  "description": "HP GT53XL Black Ink in Nairobi. KES 2,100. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "HP GT53XL Black Ink | Zanatechnologies",
+  "description": "HP GT53XL Black Ink, KES 2,100. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-gt53xl-black-ink/",
+  "name": "HP GT53XL Black Ink",
+  "full_name": "HP GT53XL Black Ink",
+  "sku": "ZT-HP-GT53XL-BLACK-INK",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "2,100",
+  "price_raw": "2100",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "ink bottle",
+  "type_label_cap": "Ink Bottle",
+  "images": [
+   {
+    "src": "assets/images/products/hp-gt53xl-black-ink.webp",
+    "alt": "HP GT53XL Black Ink, front view"
+   },
+   {
+    "src": "assets/images/products/hp-gt53xl-black-ink-alt.webp",
+    "alt": "HP GT53XL Black Ink, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP GT53XL black ink bottle for HP ink tank printers. KES 2,100, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT53XL%20Black%20Ink%20%E2%80%94%20KES%202%2C100",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20HP%20GT53XL%20Black%20Ink%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "GT53XL"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Use",
+    "value": "HP Smart Tank / Ink Tank printers"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Ink Bottle Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

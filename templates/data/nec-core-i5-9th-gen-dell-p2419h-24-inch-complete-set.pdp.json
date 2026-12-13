@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "NEC Core i5 9th Gen + Dell P2419H 24 Inch Complete Desktop Set | Price in Kenya | Zanatechnologies",
+  "description": "Complete desktop set: NEC Core i5 9th Gen, 8GB RAM, 500GB HDD with a Dell P2419H 24-inch frameless monitor and accessories. KSh 37,000. Order via WhatsApp."
+ },
+ "og": {
+  "title": "NEC Core i5 9th Gen + Dell P2419H 24\" Complete Set | Zanatechnologies",
+  "description": "Core i5 9th Gen, 8GB / 500GB HDD, Dell P2419H 24-inch frameless monitor, all accessories. KSh 37,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
+  "name": "Complete Desktop Set – NEC Core i5 9th Gen, 8GB / 500GB HDD + Dell P2419H 24\" Monitor",
+  "full_name": "Complete Desktop Set — NEC Intel Core i5 9th Gen, 8GB RAM, 500GB HDD with Dell P2419H 24-inch Frameless Monitor and Accessories",
+  "sku": "SET-NEC-I5-9G-DELL-P2419H",
+  "brand_name": "NEC",
+  "brand_slug": "nec",
+  "price": "37,000",
+  "price_raw": "37000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set.webp",
+    "alt": "NEC desktop with Dell P2419H 24-inch frameless monitor, complete set"
+   },
+   {
+    "src": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set-alt.webp",
+    "alt": "NEC Core i5 desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Complete desktop set: NEC desktop with an Intel Core i5 9th Gen processor, 8GB RAM and a 500GB HDD, paired with a Dell P2419H 24-inch frameless monitor, with all accessories included. Ready to set up for office or home use. KES 37,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Dell%20P2419H%2024%22%20Monitor%20(SKU%3A%20SET-NEC-I5-9G-DELL-P2419H)%20%E2%80%94%20KES%2037%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20NEC%20Core%20i5%209th%20Gen%20%2B%20Dell%20P2419H%20complete%20set%3F",
+  "specs": [
+   {
+    "label": "CPU Brand",
+    "value": "NEC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (9th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Monitor",
+    "value": "Dell P2419H, 24-inch frameless"
+   },
+   {
+    "label": "Includes",
+    "value": "All accessories"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "An NEC desktop with an Intel Core i5 9th Gen processor, 8GB RAM and a 500GB HDD, a Dell P2419H 24-inch frameless monitor, and all accessories. Ask us on WhatsApp to confirm the exact items."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

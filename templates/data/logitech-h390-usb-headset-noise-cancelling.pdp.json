@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "title": "Logitech H390 USB Headset with Noise Cancellation | Price in Kenya | Zanatechnologies",
+  "description": "Logitech H390 USB headset with noise-cancelling microphone. KES 6,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Logitech H390 USB Headset | Zanatechnologies",
+  "description": "Logitech H390 USB headset with noise-cancelling mic. KES 6,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/logitech-h390-usb-headset-noise-cancelling/",
+  "name": "Logitech H390 USB Headset – Noise-Cancelling Mic",
+  "full_name": "Logitech H390 USB Headset with Noise-Cancelling Microphone",
+  "sku": "ZT-LOGITECH-H390",
+  "brand_name": "Logitech",
+  "brand_slug": "logitech",
+  "price": "6,500",
+  "price_raw": "6500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "headset",
+  "type_label_cap": "Headset",
+  "images": [
+   {
+    "src": "assets/images/products/logitech-h390-usb-headset-noise-cancelling.webp",
+    "alt": "Logitech H390 USB headset with noise-cancelling microphone"
+   },
+   {
+    "src": "assets/images/products/logitech-h390-usb-headset-noise-cancelling-alt.webp",
+    "alt": "Logitech H390 headset, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Logitech H390 USB headset with a noise-cancelling microphone and padded ear cups, for clear calls, meetings and online classes. Plugs straight into a USB port. KES 6,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H390%20USB%20Headset%20%E2%80%93%20Noise-Cancelling%20Mic%20%E2%80%94%20KES%206%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Logitech%20H390%20USB%20Headset%20%E2%80%93%20Noise-Cancelling%20Mic%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Logitech"
+   },
+   {
+    "label": "Model",
+    "value": "H390"
+   },
+   {
+    "label": "Type",
+    "value": "USB headset"
+   },
+   {
+    "label": "Microphone",
+    "value": "Noise-cancelling"
+   },
+   {
+    "label": "Connection",
+    "value": "USB"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Headset Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

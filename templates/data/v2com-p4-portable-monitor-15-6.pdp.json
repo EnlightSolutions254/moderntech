@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "V2COM P4 15.6\" Portable Monitor | Price in Kenya | Zanatechnologies",
+  "description": "V2COM P4 15.6\" Portable Monitor in Nairobi. KES 23,500. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "V2COM P4 15.6\" Portable Monitor | Zanatechnologies",
+  "description": "V2COM P4 15.6\" Portable Monitor, KES 23,500. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/v2com-p4-portable-monitor-15-6/",
+  "name": "V2COM P4 15.6\" Portable Monitor",
+  "full_name": "V2COM P4 15.6\" Portable Monitor",
+  "sku": "ZT-V2COM-P4-PORTABLE-MONITOR-15-6",
+  "brand_name": "V2COM",
+  "brand_slug": "v2com",
+  "price": "23,500",
+  "price_raw": "23500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "portable monitor",
+  "type_label_cap": "Portable Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/v2com-p4-portable-monitor-15-6.webp",
+    "alt": "V2COM P4 15.6\" Portable Monitor, front view"
+   },
+   {
+    "src": "assets/images/products/v2com-p4-portable-monitor-15-6-alt.webp",
+    "alt": "V2COM P4 15.6\" Portable Monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "V2COM P4 15.6-inch portable monitor, IPS Full HD at 60Hz with built-in speakers. KES 23,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20P4%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20V2COM%20P4%2015.6%22%20Portable%20Monitor%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "V2COM"
+   },
+   {
+    "label": "Model",
+    "value": "P4"
+   },
+   {
+    "label": "Size",
+    "value": "15.6\""
+   },
+   {
+    "label": "Panel",
+    "value": "IPS, Full HD"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "60Hz"
+   },
+   {
+    "label": "Speakers",
+    "value": "Built-in"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Portable Monitor Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

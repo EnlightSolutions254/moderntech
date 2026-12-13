@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor | Price in Kenya | Zanatechnologies",
+  "description": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor in Nairobi. KES 30,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor | Zanatechnologies",
+  "description": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, KES 30,000. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/arzopa-z3fc-portable-monitor-16-1/",
+  "name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
+  "full_name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
+  "sku": "ZT-ARZOPA-Z3FC-PORTABLE-MONITOR-16-1",
+  "brand_name": "ARZOPA",
+  "brand_slug": "arzopa",
+  "price": "30,000",
+  "price_raw": "30000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "portable monitor",
+  "type_label_cap": "Portable Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/arzopa-z3fc-portable-monitor-16-1.webp",
+    "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, front view"
+   },
+   {
+    "src": "assets/images/products/arzopa-z3fc-portable-monitor-16-1-alt.webp",
+    "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "ARZOPA Z3FC 16.1-inch portable monitor, IPS 2.5K at 180Hz with built-in speakers. KES 30,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%20%E2%80%94%20KES%2030%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "ARZOPA"
+   },
+   {
+    "label": "Model",
+    "value": "Z3FC"
+   },
+   {
+    "label": "Size",
+    "value": "16.1\""
+   },
+   {
+    "label": "Panel",
+    "value": "IPS, 2.5K"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "180Hz"
+   },
+   {
+    "label": "Speakers",
+    "value": "Built-in"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Portable Monitor Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

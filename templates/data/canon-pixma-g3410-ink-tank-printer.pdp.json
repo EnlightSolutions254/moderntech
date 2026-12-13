@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "Canon PIXMA G3410 Ink Tank Printer (Print, Copy, Scan) | Price in Kenya | Zanatechnologies",
+  "description": "Canon PIXMA G3410 3-in-1 ink tank printer: print, copy and scan. KES 23,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Canon PIXMA G3410 – Print, Copy & Scan | Zanatechnologies",
+  "description": "Canon G3410 3-in-1 ink tank printer. KES 23,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-pixma-g3410-ink-tank-printer/",
+  "name": "Canon PIXMA G3410 Printer – Print, Copy & Scan",
+  "full_name": "Canon PIXMA G3410 3-in-1 Ink Tank Printer — Print, Copy and Scan",
+  "sku": "ZT-CANON-G3410",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "23,500",
+  "price_raw": "23500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/canon-pixma-g3410-ink-tank-printer.webp",
+    "alt": "Canon PIXMA G3410 ink tank printer, front view"
+   },
+   {
+    "src": "assets/images/products/canon-pixma-g3410-ink-tank-printer-alt.webp",
+    "alt": "Canon PIXMA G3410 printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Canon PIXMA G3410 3-in-1 ink tank printer for printing, copying and scanning. Refillable ink tanks keep the cost per page low, good for home, school and small offices. KES 23,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20PIXMA%20G3410%20Printer%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%20%E2%80%94%20KES%2023%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Canon%20PIXMA%20G3410%20Printer%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "PIXMA G3410"
+   },
+   {
+    "label": "Type",
+    "value": "Ink tank printer"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, Copy, Scan"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

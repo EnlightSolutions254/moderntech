@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre M75q Gen 2 AMD Ryzen 5650GE 8GB 500GB | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre M75q Gen 2 mini PC with AMD Ryzen 5650GE, 8GB RAM and 500GB HDD. KES 28,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre M75q Gen 2 – AMD Ryzen, 8GB / 500GB | Zanatechnologies",
+  "description": "AMD Ryzen 5650GE, 8GB RAM, 500GB HDD. KES 28,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd/",
+  "name": "Lenovo ThinkCentre M75q Gen 2 Mini PC – AMD Ryzen (5650GE), 8GB / 500GB HDD",
+  "full_name": "Lenovo ThinkCentre M75q Gen 2 Mini PC — AMD Ryzen 5650GE, 8GB RAM, 500GB HDD",
+  "sku": "ZT-LENOVO-M75Q-G2-RYZEN-5650GE-8GB-500GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "28,000",
+  "price_raw": "28000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "mini pc",
+  "type_label_cap": "Mini PC",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M75q Gen 2 mini PC, front view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd-alt.webp",
+    "alt": "Lenovo ThinkCentre M75q Gen 2 mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre M75q Gen 2 compact mini PC with an AMD Ryzen 5650GE processor, 8GB RAM and a 500GB hard drive. Small enough to mount behind a monitor, quick for office work. KES 28,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm what's in the box before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2028%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkCentre M75q Gen 2"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD Ryzen (5650GE series)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

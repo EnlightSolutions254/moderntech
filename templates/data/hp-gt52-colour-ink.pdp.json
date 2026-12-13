@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "title": "HP GT52 Colour Ink (Cyan / Yellow / Magenta) | Price in Kenya | Zanatechnologies",
+  "description": "HP GT52 Colour Ink (Cyan / Yellow / Magenta) in Nairobi. KES 1,900. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "HP GT52 Colour Ink (Cyan / Yellow / Magenta) | Zanatechnologies",
+  "description": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), KES 1,900. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-gt52-colour-ink/",
+  "name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
+  "full_name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
+  "sku": "ZT-HP-GT52-COLOUR-INK",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "1,900",
+  "price_raw": "1900",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "ink bottle",
+  "type_label_cap": "Ink Bottle",
+  "images": [
+   {
+    "src": "assets/images/products/hp-gt52-colour-ink.webp",
+    "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), front view"
+   },
+   {
+    "src": "assets/images/products/hp-gt52-colour-ink-alt.webp",
+    "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP GT52 colour ink bottles, KES 1,900 each. Tell us which colour you need on WhatsApp. KES 1,900, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%20%E2%80%94%20KES%201%2C900",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "GT52"
+   },
+   {
+    "label": "Colours",
+    "value": "Cyan, Yellow, Magenta"
+   },
+   {
+    "label": "Price",
+    "value": "KES 1,900 each"
+   },
+   {
+    "label": "Use",
+    "value": "HP Smart Tank / Ink Tank printers"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Ink Bottle Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

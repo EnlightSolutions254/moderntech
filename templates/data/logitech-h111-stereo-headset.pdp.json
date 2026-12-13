@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "title": "Logitech H111 Stereo Headset | Price in Kenya | Zanatechnologies",
+  "description": "Logitech H111 wired stereo headset with microphone. KES 2,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Logitech H111 Stereo Headset | Zanatechnologies",
+  "description": "Logitech H111 wired headset with mic. KES 2,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/logitech-h111-stereo-headset/",
+  "name": "Logitech H111 Stereo Headset",
+  "full_name": "Logitech H111 Wired Stereo Headset with Microphone",
+  "sku": "ZT-LOGITECH-H111",
+  "brand_name": "Logitech",
+  "brand_slug": "logitech",
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "headset",
+  "type_label_cap": "Headset",
+  "images": [
+   {
+    "src": "assets/images/products/logitech-h111-stereo-headset.webp",
+    "alt": "Logitech H111 stereo headset with microphone"
+   },
+   {
+    "src": "assets/images/products/logitech-h111-stereo-headset-alt.webp",
+    "alt": "Logitech H111 headset, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Logitech H111 wired stereo headset with an adjustable microphone, for calls, online classes and meetings. Plugs into a single 3.5mm audio jack. KES 2,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H111%20Stereo%20Headset%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Logitech%20H111%20Stereo%20Headset%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Logitech"
+   },
+   {
+    "label": "Model",
+    "value": "H111"
+   },
+   {
+    "label": "Type",
+    "value": "Wired stereo headset"
+   },
+   {
+    "label": "Microphone",
+    "value": "Yes, adjustable"
+   },
+   {
+    "label": "Connection",
+    "value": "3.5mm audio jack"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Headset Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

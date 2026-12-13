@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "V2COM S6 15.6\" Triple Screen Extender | Price in Kenya | Zanatechnologies",
+  "description": "V2COM S6 15.6\" Triple Screen Extender in Nairobi. KES 50,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "V2COM S6 15.6\" Triple Screen Extender | Zanatechnologies",
+  "description": "V2COM S6 15.6\" Triple Screen Extender, KES 50,000. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/v2com-s6-triple-screen-extender-15-6/",
+  "name": "V2COM S6 15.6\" Triple Screen Extender",
+  "full_name": "V2COM S6 15.6\" Triple Screen Extender",
+  "sku": "ZT-V2COM-S6-TRIPLE-SCREEN-EXTENDER-15-6",
+  "brand_name": "V2COM",
+  "brand_slug": "v2com",
+  "price": "50,000",
+  "price_raw": "50000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "triple monitor",
+  "type_label_cap": "Triple Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/v2com-s6-triple-screen-extender-15-6.webp",
+    "alt": "V2COM S6 15.6\" Triple Screen Extender, front view"
+   },
+   {
+    "src": "assets/images/products/v2com-s6-triple-screen-extender-15-6-alt.webp",
+    "alt": "V2COM S6 15.6\" Triple Screen Extender, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "V2COM S6 triple screen extender with 15.6-inch screens for a laptop. KES 50,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "V2COM"
+   },
+   {
+    "label": "Model",
+    "value": "S6"
+   },
+   {
+    "label": "Type",
+    "value": "Triple screen laptop extender"
+   },
+   {
+    "label": "Screen Size",
+    "value": "15.6\""
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Triple Monitor Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

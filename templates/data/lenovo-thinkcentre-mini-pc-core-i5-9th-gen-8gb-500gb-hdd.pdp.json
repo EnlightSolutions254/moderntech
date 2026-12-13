@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD in Nairobi. KES 25,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD | Zanatechnologies",
+  "description": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD, KES 25,000. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd/",
+  "name": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD",
+  "full_name": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD",
+  "sku": "ZT-LENOVO-THINKCENTRE-MINI-PC-CORE-I5-9TH-G",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "25,000",
+  "price_raw": "25000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "mini pc",
+  "type_label_cap": "Mini PC",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre mini PC, front view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd-alt.webp",
+    "alt": "Lenovo ThinkCentre mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre mini PC with an Intel Core i5 9th Gen processor, 8GB RAM and a 500GB hard drive. KES 25,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2025%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC (ThinkCentre)"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (9th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

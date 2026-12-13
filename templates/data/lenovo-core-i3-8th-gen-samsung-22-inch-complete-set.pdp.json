@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "Lenovo Core i3 8th Gen + Samsung 22 Inch Complete Desktop Set | Price in Kenya | Zanatechnologies",
+  "description": "Complete desktop set: Lenovo Core i3 8th Gen, 8GB RAM, 500GB HDD with a Samsung 22-inch framed monitor and accessories. KSh 25,000. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo Core i3 8th Gen + Samsung 22\" Complete Set | Zanatechnologies",
+  "description": "Core i3 8th Gen, 8GB / 500GB HDD, Samsung 22-inch framed monitor, accessories. KSh 25,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
+  "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+  "full_name": "Complete Desktop Set — Lenovo Intel Core i3 8th Gen, 8GB RAM, 500GB HDD with Samsung 22-inch Framed Monitor and Accessories",
+  "sku": "SET-LENOVO-I3-8G-SAMSUNG-22",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "25,000",
+  "price_raw": "25000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set.webp",
+    "alt": "Lenovo desktop with Samsung 22-inch framed monitor, complete set"
+   },
+   {
+    "src": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set-alt.webp",
+    "alt": "Lenovo Core i3 desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Complete desktop set: Lenovo desktop with an Intel Core i3 8th Gen processor, 8GB RAM and a 500GB HDD, paired with a Samsung 22-inch framed monitor, plus accessories. Ready for office, school or home use. KES 25,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20Lenovo%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20(SKU%3A%20SET-LENOVO-I3-8G-SAMSUNG-22)%20%E2%80%94%20KES%2025%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20Core%20i3%208th%20Gen%20%2B%20Samsung%2022-inch%20complete%20set%3F",
+  "specs": [
+   {
+    "label": "CPU Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i3 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Monitor",
+    "value": "Samsung 22-inch framed"
+   },
+   {
+    "label": "Includes",
+    "value": "Accessories"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "A Lenovo desktop with an Intel Core i3 8th Gen processor, 8GB RAM and a 500GB HDD, a Samsung 22-inch framed monitor, and accessories. Ask us on WhatsApp to confirm the exact items."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

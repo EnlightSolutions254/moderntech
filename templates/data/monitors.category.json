@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "title": "Monitors for Sale in Nairobi | Desktop & Portable Monitors | Zanatechnologies",
+    "description": "Desktop, portable and triple-screen monitors in stock in Nairobi. Pricing in KES, order on WhatsApp, delivery across Kenya."
+  },
+  "og": {
+    "title": "Monitors | Zanatechnologies",
+    "description": "Desktop, portable and triple-screen monitors. Order on WhatsApp."
+  },
+  "category": {
+    "slug": "monitors",
+    "url": "/shop/monitors/",
+    "name": "Monitors",
+    "name_lower": "monitors",
+    "description": "Desktop, portable and triple-screen monitors in stock in Nairobi, ready for delivery across Kenya.",
+    "result_count": 10
+  },
+  "empty_state": {
+    "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20monitor%20you%20may%20not%20have%20listed."
+  },
+  "technician_cta": {
+    "heading": "Buying for a Business or Repair Shop? Ask About Trade Pricing.",
+    "body": "Bulk orders and trade pricing for repair shops and businesses.",
+    "cta_label": "Chat About Bulk Pricing",
+    "whatsapp_text": "Hi%2C%20I%27m%20interested%20in%20bulk%20pricing%20on%20monitors."
+  },
+  "faq_heading": "Monitor Questions",
+  "faqs": [
+    {
+      "question": "Can you confirm the monitor is in stock before I order?",
+      "answer": "Yes. Message us on WhatsApp and we'll confirm availability, the ports and what is included before you order."
+    },
+    {
+      "question": "Will a portable monitor work with my laptop?",
+      "answer": "Most portable monitors connect by USB-C or mini HDMI. Tell us your laptop model on WhatsApp and we'll confirm it works."
+    },
+    {
+      "question": "How long does delivery take?",
+      "answer": "Same-day delivery in Nairobi and 1–2 days to major towns."
+    },
+    {
+      "question": "How can I pay?",
+      "answer": "You can pay by M-Pesa or cash on delivery."
+    }
+  ],
+  "products": [
+    {
+      "url": "/shop/monitors/hp-24-inch-framed-monitor-webcam-speakers/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-24-inch-framed-monitor-webcam-speakers.webp",
+      "alt": "HP 24-inch framed monitor with webcam, front view",
+      "name": "HP 24\" Framed Monitor – Built-in Webcam & Speakers",
+      "tags": [
+        "24 Inch",
+        "Webcam",
+        "Speakers"
+      ],
+      "price": "10,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2024%22%20Framed%20Monitor%20%E2%80%93%20Built-in%20Webcam%20%26%20Speakers%20%E2%80%94%20KES%2010%2C500"
+    },
+    {
+      "url": "/shop/monitors/lenovo-thinkvision-e24-28-24-inch-monitor/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/lenovo-thinkvision-e24-28-24-inch-monitor.webp",
+      "alt": "Lenovo ThinkVision E24-28 24-inch monitor, front view",
+      "name": "Lenovo ThinkVision E24-28 24\" Monitor – Full HD, Speakers",
+      "tags": [
+        "24 Inch",
+        "Full HD",
+        "60Hz",
+        "Speakers"
+      ],
+      "price": "10,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20E24-28%2024%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Speakers%20%E2%80%94%20KES%2010%2C500"
+    },
+    {
+      "url": "/shop/monitors/hp-23-inch-edge-monitor/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+      "alt": "HP 23 inch Edge monitor, front view",
+      "name": "HP 23\" Edge Monitor",
+      "tags": [
+        "HP",
+        "23 Inch",
+        "Monitor"
+      ],
+      "price": "12,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+    },
+    {
+      "brand_slug": "asus",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/monitors/asus-be249qlb-24-inch-monitor/",
+      "image": "assets/images/products/asus-be249qlb-24-inch-monitor.webp",
+      "alt": "ASUS BE249QLB 24 inch monitor, front view",
+      "name": "ASUS BE249QLB 24\" Monitor – DP / VGA",
+      "tags": [
+        "24\"",
+        "DisplayPort",
+        "VGA"
+      ],
+      "price": "7,500",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20BE249QLB%2024%22%20Monitor%20%E2%80%93%20DP%20%2F%20VGA%20%E2%80%94%20KES%207%2C500"
+    },
+    {
+      "brand_slug": "dell",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/monitors/dell-ultrasharp-u3417w-34-inch-curved-monitor/",
+      "image": "assets/images/products/dell-ultrasharp-u3417w-34-inch-curved-monitor.webp",
+      "alt": "Dell UltraSharp U3417W 34 inch curved ultra-wide monitor, front view",
+      "name": "Dell UltraSharp U3417W 34\" Curved Monitor – QHD Ultra-Wide",
+      "tags": [
+        "34\" Curved",
+        "QHD",
+        "Ultra-Wide"
+      ],
+      "price": "50,000",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20UltraSharp%20U3417W%2034%22%20Curved%20Monitor%20%E2%80%93%20QHD%20Ultra-Wide%20%E2%80%94%20KES%2050%2C000"
+    },
+    {
+      "brand_slug": "lg",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "url": "/shop/monitors/lg-24bk550y-24-inch-monitor/",
+      "image": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
+      "alt": "LG 24BK550Y 24 inch monitor, front view",
+      "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
+      "tags": [
+        "24\"",
+        "HDMI",
+        "VGA",
+        "DisplayPort"
+      ],
+      "price": "7,500",
+      "cta_label": "Order on WhatsApp",
+      "cta_class": "btn--whatsapp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
+    },
+    {
+      "url": "/shop/monitors/arzopa-s1-table-portable-monitor-15-6/",
+      "brand_slug": "arzopa",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/arzopa-s1-table-portable-monitor-15-6.webp",
+      "alt": "ARZOPA S1 Table 15.6\" Portable Monitor, front view",
+      "name": "ARZOPA S1 Table 15.6\" Portable Monitor",
+      "tags": [
+        "15.6\"",
+        "Full HD",
+        "IPS"
+      ],
+      "price": "23,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20S1%20Table%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
+    },
+    {
+      "url": "/shop/monitors/arzopa-z3fc-portable-monitor-16-1/",
+      "brand_slug": "arzopa",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/arzopa-z3fc-portable-monitor-16-1.webp",
+      "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, front view",
+      "name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
+      "tags": [
+        "16.1\"",
+        "2.5K",
+        "180Hz"
+      ],
+      "price": "30,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%20%E2%80%94%20KES%2030%2C000"
+    },
+    {
+      "url": "/shop/monitors/v2com-p4-portable-monitor-15-6/",
+      "brand_slug": "v2com",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/v2com-p4-portable-monitor-15-6.webp",
+      "alt": "V2COM P4 15.6\" Portable Monitor, front view",
+      "name": "V2COM P4 15.6\" Portable Monitor",
+      "tags": [
+        "15.6\"",
+        "Full HD",
+        "IPS"
+      ],
+      "price": "23,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20P4%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
+    },
+    {
+      "url": "/shop/monitors/v2com-tc2-touchscreen-portable-monitor-15-6/",
+      "brand_slug": "v2com",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/v2com-tc2-touchscreen-portable-monitor-15-6.webp",
+      "alt": "V2COM TC2 15.6\" Touchscreen Portable Monitor, front view",
+      "name": "V2COM TC2 15.6\" Touchscreen Portable Monitor",
+      "tags": [
+        "15.6\"",
+        "Touchscreen",
+        "Full HD"
+      ],
+      "price": "29,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20TC2%2015.6%22%20Touchscreen%20Portable%20Monitor%20%E2%80%94%20KES%2029%2C000"
+    },
+    {
+      "url": "/shop/monitors/v2com-s6-triple-screen-extender-15-6/",
+      "brand_slug": "v2com",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/v2com-s6-triple-screen-extender-15-6.webp",
+      "alt": "V2COM S6 15.6\" Triple Screen Extender, front view",
+      "name": "V2COM S6 15.6\" Triple Screen Extender",
+      "tags": [
+        "Triple Screen",
+        "15.6\""
+      ],
+      "price": "50,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000"
+    }
+  ]
+}

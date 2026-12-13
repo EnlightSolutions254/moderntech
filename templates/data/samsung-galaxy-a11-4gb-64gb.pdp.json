@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "Samsung Galaxy Tab A11 4GB 64GB SIM | Price in Kenya | Zanatechnologies",
+  "description": "Brand new Samsung Galaxy Tab A11 tablet, 4GB RAM, 64GB storage, SIM card enabled. KES 24,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Samsung Galaxy Tab A11 – 4GB / 64GB | Zanatechnologies",
+  "description": "Brand new Galaxy Tab A11, 4GB / 64GB, SIM enabled. KES 24,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "phones-tablets",
+  "url": "/shop/phones-tablets/",
+  "name": "Phones &amp; Tablets"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/phones-tablets/samsung-galaxy-a11-4gb-64gb/",
+  "name": "Samsung Galaxy Tab A11 – 4GB / 64GB, SIM Enabled",
+  "full_name": "Samsung Galaxy Tab A11 Tablet — 4GB RAM, 64GB Storage, SIM Card Enabled (Brand New)",
+  "sku": "ZT-SAMSUNG-GALAXY-A11-4GB-64GB",
+  "brand_name": "Samsung",
+  "brand_slug": "samsung",
+  "price": "24,000",
+  "price_raw": "24000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "tablet",
+  "type_label_cap": "Tablet",
+  "images": [
+   {
+    "src": "assets/images/products/samsung-galaxy-a11-4gb-64gb.webp",
+    "alt": "Samsung Galaxy Tab A11 tablet in box, brand new"
+   },
+   {
+    "src": "assets/images/products/samsung-galaxy-a11-4gb-64gb-alt.webp",
+    "alt": "Samsung Galaxy Tab A11 tablet, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Brand New"
+   }
+  ],
+  "description": "Brand new Samsung Galaxy Tab A11 tablet with 4GB RAM and 64GB storage, SIM card enabled for calls and mobile data. KES 24,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm the colour and what's in the box before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Samsung%20Galaxy%20Tab%20A11%20%E2%80%93%204GB%20%2F%2064GB%2C%20SIM%20Enabled%20%E2%80%94%20KES%2024%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Samsung%20Galaxy%20Tab%20A11%20%E2%80%93%204GB%20%2F%2064GB%2C%20SIM%20Enabled%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Samsung"
+   },
+   {
+    "label": "Model",
+    "value": "Galaxy Tab A11"
+   },
+   {
+    "label": "Type",
+    "value": "Tablet"
+   },
+   {
+    "label": "RAM",
+    "value": "4GB"
+   },
+   {
+    "label": "Storage",
+    "value": "64GB"
+   },
+   {
+    "label": "SIM",
+    "value": "SIM card enabled"
+   },
+   {
+    "label": "Condition",
+    "value": "Brand New"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Tablet Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD in Nairobi. KES 26,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD | Zanatechnologies",
+  "description": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD, KES 26,000. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen/",
+  "name": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD",
+  "full_name": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD",
+  "sku": "ZT-LENOVO-COMPLETE-SET-24-INCH-MONITOR-CORE",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "26,000",
+  "price_raw": "26000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen.webp",
+    "alt": "Lenovo complete desktop set with 24-inch framed monitor"
+   },
+   {
+    "src": "assets/images/products/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen-alt.webp",
+    "alt": "Lenovo complete desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Complete Lenovo desktop set: 24-inch framed monitor and a Core i3 8th Gen CPU with 8GB RAM and 500GB HDD, plus accessories. KES 26,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2026%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Type",
+    "value": "Complete desktop set"
+   },
+   {
+    "label": "Monitor",
+    "value": "24-inch framed monitor"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i3 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Includes",
+    "value": "Accessories"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

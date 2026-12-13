@@ -1,637 +1,977 @@
 {
-  "meta": {
-    "title": "Laptop Accessories — Mouse, Mouse Pad, RAM, External Cases | Zanatechnologies",
-    "description": "Wired mice, mouse pads, laptop RAM upgrades and external drive cases in Nairobi. In-stock pricing in KES, order on WhatsApp."
+ "meta": {
+  "title": "Laptop Accessories — Mouse, Mouse Pad, RAM, External Cases | Zanatechnologies",
+  "description": "Wired mice, mouse pads, laptop RAM upgrades and external drive cases in Nairobi. In-stock pricing in KES, order on WhatsApp."
+ },
+ "og": {
+  "title": "Laptop Accessories | Zanatechnologies",
+  "description": "Mice, mouse pads, RAM and external drive cases in stock. Order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories",
+  "name_lower": "accessories",
+  "description": "Mice, mouse pads, laptop RAM upgrades, external drive cases, surveillance hard drives and other everyday laptop accessories.",
+  "result_count": 31
+ },
+ "empty_state": {
+  "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20laptop%20accessory%20you%20may%20not%20have%20listed."
+ },
+ "technician_cta": {
+  "heading": "Repair Technician? Get Bulk Pricing on Accessories.",
+  "body": "Volume pricing on mice, RAM and external cases for repair shops and resellers.",
+  "cta_label": "Chat About Bulk Pricing",
+  "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing%20on%20accessories."
+ },
+ "faq_heading": "Accessory Questions",
+ "faqs": [
+  {
+   "question": "Will a mouse work with any laptop brand?",
+   "answer": "Our mice work across brands via standard USB — check the specs on each listing for exact compatibility."
   },
-  "og": {
-    "title": "Laptop Accessories | Zanatechnologies",
-    "description": "Mice, mouse pads, RAM and external drive cases in stock. Order on WhatsApp."
+  {
+   "question": "Will an external case fit my drive?",
+   "answer": "Each case listing states the drive size and interface it supports. If you're unsure, send us your drive's size on WhatsApp and we'll confirm."
   },
-  "category": {
-    "slug": "accessories",
-    "url": "/shop/accessories/",
-    "name": "Accessories",
-    "name_lower": "accessories",
-    "description": "Mice, mouse pads, laptop RAM upgrades, external drive cases, surveillance hard drives and other everyday laptop accessories.",
-    "result_count": 31
+  {
+   "question": "Will a RAM module fit my laptop?",
+   "answer": "Check the type (DDR4 vs DDR5) and form factor on the listing, then send us your laptop model on WhatsApp and we'll confirm compatibility before you order."
   },
-  "empty_state": {
-    "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20laptop%20accessory%20you%20may%20not%20have%20listed."
+  {
+   "question": "What's the difference between a surveillance HDD and a normal one?",
+   "answer": "Surveillance drives like WD Purple are built for continuous 24/7 recording from CCTV/NVR/DVR systems, which is a heavier sustained workload than typical desktop use."
+  }
+ ],
+ "products": [
+  {
+   "url": "/shop/accessories/hp-desktop-core-i5-2nd-gen-4gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-desktop-core-i5-2nd-gen-4gb-500gb-hdd.webp",
+   "alt": "HP desktop CPU, front view",
+   "name": "HP Desktop – Core i5 2nd Gen, 4GB / 500GB HDD",
+   "tags": [
+    "Core i5 2nd Gen",
+    "4GB RAM",
+    "500GB HDD"
+   ],
+   "price": "10,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Desktop%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2010%2C000"
   },
-  "technician_cta": {
-    "heading": "Repair Technician? Get Bulk Pricing on Accessories.",
-    "body": "Volume pricing on mice, RAM and external cases for repair shops and resellers.",
-    "cta_label": "Chat About Bulk Pricing",
-    "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing%20on%20accessories."
+  {
+   "url": "/shop/accessories/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
+   "brand_slug": "nec",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set.webp",
+   "alt": "NEC desktop with Dell P2419H 24-inch frameless monitor, complete set",
+   "name": "Complete Desktop Set – NEC Core i5 9th Gen, 8GB / 500GB HDD + Dell P2419H 24\" Monitor",
+   "tags": [
+    "Core i5 9th Gen",
+    "8GB / 500GB",
+    "Dell 24\" Monitor",
+    "Accessories"
+   ],
+   "price": "37,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2037%2C000"
   },
-  "faq_heading": "Accessory Questions",
-  "faqs": [
-    {
-      "question": "Will a mouse work with any laptop brand?",
-      "answer": "Our mice work across brands via standard USB — check the specs on each listing for exact compatibility."
-    },
-    {
-      "question": "Will an external case fit my drive?",
-      "answer": "Each case listing states the drive size and interface it supports. If you're unsure, send us your drive's size on WhatsApp and we'll confirm."
-    },
-    {
-      "question": "Will a RAM module fit my laptop?",
-      "answer": "Check the type (DDR4 vs DDR5) and form factor on the listing, then send us your laptop model on WhatsApp and we'll confirm compatibility before you order."
-    },
-    {
-      "question": "What's the difference between a surveillance HDD and a normal one?",
-      "answer": "Surveillance drives like WD Purple are built for continuous 24/7 recording from CCTV/NVR/DVR systems, which is a heavier sustained workload than typical desktop use."
-    }
-  ],
-  "products": [
-    {
-      "url": "/shop/accessories/dell-ms111-usb-optical-mouse/",
-      "brand_slug": "dell",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/dell-mouse-ms111.webp",
-      "alt": "Dell MS111 USB Optical Mouse — wired black",
-      "name": "Dell MS111 USB Optical Mouse",
-      "tags": [
-        "Wired USB",
-        "Optical"
-      ],
-      "price": "450",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20MS111%20USB%20Optical%20Mouse%20%E2%80%94%20KES%20450"
-    },
-    {
-      "url": "/shop/accessories/mouse-pad/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/mouse-pad.webp",
-      "alt": "Mouse pad with smooth surface, top view",
-      "name": "Mouse Pad",
-      "tags": [
-        "Smooth Surface",
-        "Non-slip Base"
-      ],
-      "price": "2,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mouse%20Pad%20%E2%80%94%20KES%202%2C000"
-    },
-    {
-      "url": "/shop/accessories/25-hdd-ssd-external-case-usb-2-0/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hdd-ssd-external-case.webp",
-      "alt": "2.5 inch HDD/SSD external case, USB 2.0",
-      "name": "2.5\" HDD/SSD External Case",
-      "tags": [
-        "USB 2.0",
-        "Tool-free"
-      ],
-      "price": "500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%202.5%22%20HDD%2FSSD%20External%20Case%20%E2%80%94%20KES%20500"
-    },
-    {
-      "url": "/shop/accessories/sk-hynix-32gb-ddr5-5600-sodimm/",
-      "brand_slug": "sk-hynix",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/sk-hynix-32gb-ddr5-5600-sodimm.webp",
-      "alt": "SK Hynix 32GB DDR5-5600 SODIMM laptop RAM, label view",
-      "name": "SK Hynix 32GB DDR5-5600 SODIMM",
-      "tags": [
-        "DDR5",
-        "32GB",
-        "SODIMM"
-      ],
-      "price": "50,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20SK%20Hynix%2032GB%20DDR5-5600%20SODIMM%20Laptop%20RAM%20%E2%80%94%20KES%2050%2C000"
-    },
-    {
-      "url": "/shop/accessories/wd-purple-surveillance-hdd/",
-      "brand_slug": "wd",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/wd-purple-surveillance-hdd.webp",
-      "alt": "Western Digital WD Purple surveillance hard drive, label view",
-      "name": "WD Purple Surveillance HDD (1TB–6TB)",
-      "tags": [
-        "Surveillance HDD",
-        "3.5\"",
-        "1TB–6TB"
-      ],
-      "price": "4,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20a%20WD%20Purple%20Surveillance%20HDD%20%E2%80%94%20please%20let%20me%20know%20availability%20for%20my%20chosen%20capacity"
-    },
-    {
-      "url": "/shop/accessories/edp-30-pin-lcd-cable-dc02c00a300/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/lcd-cable-edp-30-pin-dc02c00a300.webp",
-      "alt": "eDP 30-pin laptop LCD display cable, code DC02C00A300, label view",
-      "name": "eDP 30 Pin LCD Display Cable (DC02C00A300)",
-      "tags": [
-        "eDP 30-Pin",
-        "DC02C00A300"
-      ],
-      "price": "1,200",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20eDP%2030%20Pin%20LCD%20Display%20Cable%20%28DC02C00A300%29%20%E2%80%94%20KES%201%2C200"
-    },
-    {
-      "url": "/shop/accessories/usb-type-c-laptop-charging-port/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/usb-type-c-charging-port.webp",
-      "alt": "USB Type-C laptop charging port replacement, front view",
-      "name": "Laptop Charging Port",
-      "tags": [
-        "Big Pin",
-        "Small Pin",
-        "USB",
-        "Type-C"
-      ],
-      "price": "1,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20a%20laptop%20charging%20port%20%E2%80%94%20type%20%28big%20pin%2C%20small%20pin%2C%20USB%20or%20Type-C%29%3A%20%0AMy%20laptop%20model%20is%3A%20"
-    },
-    {
-      "url": "/shop/accessories/thermal-paper-rolls/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/thermal-paper-rolls-79x80.webp",
-      "alt": "Thermal paper rolls 79x80mm, box of 50",
-      "name": "Thermal Paper Rolls (79x80 / 57x40)",
-      "tags": [
-        "79x80mm",
-        "57x40mm",
-        "Sold by the box"
-      ],
-      "price": "4,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20thermal%20paper%20rolls%20%E2%80%94%20please%20let%20me%20know%20availability%20for%3A%2079x80%20%28box%20of%2050%29%20or%2057x40%20%28box%20of%20100%29"
-    },
-    {
-      "url": "/shop/accessories/ex-uk-usb-mouse/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/ex-uk-usb-mouse.webp",
-      "alt": "Ex-UK used USB mouse, top view",
-      "name": "Ex-UK USB Mouse",
-      "tags": [
-        "Ex-UK",
-        "USB"
-      ],
-      "price": "650",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Ex-UK%20USB%20Mouse%20%E2%80%94%20KES%20650"
-    },
-    {
-      "url": "/shop/accessories/m2-nvme-ssd-external-case/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/m2-nvme-ssd-external-case.webp",
-      "alt": "M.2 NVMe SSD external case, top view",
-      "name": "M.2 NVMe SSD External Case",
-      "tags": [
-        "M.2 NVMe",
-        "USB Type-C"
-      ],
-      "price": "1,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20NVMe%20SSD%20External%20Case%20%E2%80%94%20KES%201%2C500"
-    },
-    {
-      "url": "/shop/accessories/starlink-mini-kit/",
-      "brand_slug": "starlink",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/starlink-mini-kit.webp",
-      "alt": "Starlink Mini kit dish and router",
-      "name": "Starlink Mini Kit",
-      "tags": [
-        "Mini",
-        "Compact",
-        "Satellite Internet"
-      ],
-      "price": "38,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Starlink%20Mini%20Kit%20%E2%80%94%20KES%2038%2C000"
-    },
-    {
-      "url": "/shop/accessories/apc-easy-ups-battery-backup/",
-      "brand_slug": "apc",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/apc-easy-ups-battery-backup.webp",
-      "alt": "APC Easy UPS battery backup by Schneider Electric, front view",
-      "name": "APC Easy UPS Battery Backup",
-      "tags": [
-        "Easy UPS",
-        "Battery Backup",
-        "Schneider Electric"
-      ],
-      "price": "21,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20APC%20Easy%20UPS%20Battery%20Backup%20%E2%80%94%20KES%2021%2C500"
-    },
-    {
-      "url": "/shop/accessories/mercury-maverick-850-ups/",
-      "brand_slug": "mercury",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/mercury-maverick-850-ups.webp",
-      "alt": "Mercury Maverick 850 UPS, front view",
-      "name": "Mercury Maverick 850 UPS",
-      "tags": [
-        "Maverick 850",
-        "UPS"
-      ],
-      "price": "65,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mercury%20Maverick%20850%20UPS%20%E2%80%94%20KES%2065%2C000"
-    },
-    {
-      "url": "/shop/accessories/elimutab-et04pro-prime-edition-tablet/",
-      "brand_slug": "elimutab",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/elimutab-et04pro-prime-edition-tablet.webp",
-      "alt": "ElimuTab ET04PRO Prime Edition tablet, front view",
-      "name": "ElimuTab ET04PRO Prime Edition Tablet",
-      "tags": [
-        "ET04PRO",
-        "Prime Edition",
-        "Tablet"
-      ],
-      "price": "13,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ElimuTab%20ET04PRO%20Prime%20Edition%20Tablet%20%E2%80%94%20KES%2013%2C500"
-    },
-    {
-      "url": "/shop/accessories/handboss-universal-foam-cleaning-agent-650ml/",
-      "brand_slug": "handboss",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/handboss-universal-foam-cleaning-agent-650ml.webp",
-      "alt": "Handboss Universal Foam Cleaning Agent 650ml can, front view",
-      "name": "Handboss Universal Foam Cleaning Agent (650ml)",
-      "tags": [
-        "Foam Cleaner",
-        "650ml"
-      ],
-      "price": "450",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Handboss%20Universal%20Foam%20Cleaning%20Agent%20%28650ml%29%20%E2%80%94%20KES%20450"
-    },
-    {
-      "url": "/shop/accessories/xprint-thermal-paper-rolls/",
-      "brand_slug": "xprint",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/xprint-thermal-paper-rolls.webp",
-      "alt": "XPRINT thermal paper rolls for receipt and POS printers",
-      "name": "XPRINT Thermal Paper Rolls",
-      "tags": [
-        "XPRINT",
-        "Thermal Paper",
-        "Sold per roll"
-      ],
-      "price": "165",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20XPRINT%20Thermal%20Paper%20Rolls%20%E2%80%94%20KES%20165%20each.%20Size%20and%20quantity%3A%20"
-    },
-    {
-      "url": "/shop/accessories/custom-gaming-ai-modelling-pc/",
-      "brand_slug": "zanatechnologies",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/custom-gaming-ai-modelling-pc.webp",
-      "alt": "Custom gaming and AI modelling PC with white case and RGB lighting, front view",
-      "name": "Custom Gaming / AI Modelling PC",
-      "tags": [
-        "Ryzen 5 5600X",
-        "RX 5600 XT 6GB",
-        "16GB DDR4",
-        "512GB NVMe"
-      ],
-      "price": "105,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Custom%20Gaming%20%2F%20AI%20Modelling%20PC%20%E2%80%94%20KES%20105%2C000"
-    },
-    {
-      "url": "/shop/accessories/beelink-gti-14-ultra-mini-pc/",
-      "brand_slug": "beelink",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/beelink-gti-14-ultra-mini-pc.webp",
-      "alt": "Beelink GTi 14 Ultra mini PC with eGPU dock, front view",
-      "name": "Beelink GTi 14 Ultra Mini PC",
-      "tags": [
-        "Core Ultra 9 185H",
-        "32GB DDR5",
-        "1TB NVMe",
-        "eGPU Dock Included"
-      ],
-      "price": "160,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28without%20GPU%29%20%E2%80%94%20KES%20160%2C000"
-    },
-    {
-      "url": "/shop/accessories/macbook-hard-shell-protective-case/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/macbook-hard-shell-protective-case.webp",
-      "alt": "MacBook hard shell protective case, top view",
-      "name": "MacBook Hard Shell Protective Case",
-      "tags": [
-        "Hard Shell",
-        "Lightweight",
-        "Ventilated"
-      ],
-      "price": "5,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Hard%20Shell%20Protective%20Case%20%E2%80%94%20KES%205%2C000%0AMy%20MacBook%20model%20is%3A%20"
-    },
-    {
-      "url": "/shop/accessories/bosgame-m2-mini-pc-ryzen-9-7940hs/",
-      "brand_slug": "bosgame",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/bosgame-m2-mini-pc-ryzen-9-7940hs.webp",
-      "alt": "Bosgame M2 mini PC with AMD Ryzen 9 7940HS, front view",
-      "name": "Bosgame M2 Mini PC (Ryzen 9 7940HS)",
-      "tags": [
-        "Ryzen 9 7940HS",
-        "24GB DDR5",
-        "1TB NVMe",
-        "Wi-Fi 6E"
-      ],
-      "price": "100,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bosgame%20M2%20Mini%20PC%20%28Ryzen%209%207940HS%29%20%E2%80%94%20KES%20100%2C000"
-    },
-    {
-      "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
-      "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
-      "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
-      "tags": [
-        "HDMI 2.0",
-        "4K UHD",
-        "5 Metres",
-        "Gold-plated"
-      ],
-      "price": "1,200",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
-    },
-    {
-      "url": "/shop/accessories/bluetooth-rechargeable-keyboard-mouse-combo/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/bluetooth-rechargeable-keyboard-mouse-combo.webp",
-      "alt": "Bluetooth rechargeable wireless keyboard and mouse combo, slim compact design",
-      "name": "Bluetooth Rechargeable Keyboard + Mouse Combo – Multi-Device",
-      "tags": [
-        "Bluetooth",
-        "Rechargeable",
-        "Multi-Device",
-        "5 Colours"
-      ],
-      "price": "2,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bluetooth%20Rechargeable%20Keyboard%20%2B%20Mouse%20Combo%20%E2%80%93%20Multi-Device%20%E2%80%94%20KES%202%2C500%0APreferred%20colour%20%28Black%2C%20Orange%2C%20Green%2C%20Yellow%20or%20Purple%29%3A%20"
-    },
-    {
-      "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
-      "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
-      "name": "Type-C 8-in-1 USB-C Hub",
-      "tags": [
-        "8-in-1",
-        "4K HDMI",
-        "PD Charging",
-        "RJ45 Ethernet"
-      ],
-      "price": "2,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
-    },
-    {
-      "url": "/shop/accessories/faux-leather-waterproof-laptop-sleeve-12-13-inch/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/faux-leather-waterproof-laptop-sleeve-12-13-inch.webp",
-      "alt": "Brown faux leather waterproof laptop sleeve, 12 and 13 inch",
-      "name": "Faux Leather Waterproof Laptop Sleeve (12 / 13 Inch)",
-      "tags": [
-        "12 & 13 Inch",
-        "Faux Leather",
-        "Waterproof",
-        "Brown / Pink"
-      ],
-      "price": "2,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Faux%20Leather%20Waterproof%20Laptop%20Sleeve%20%2812%20%2F%2013%20Inch%29%20%E2%80%94%20KES%202%2C000%0ASize%20%2812%20inch%20or%2013%20inch%29%3A%20%0AColour%20%28Brown%20or%20Pink%29%3A%20"
-    },
-    {
-      "url": "/shop/accessories/laptop-sleeve-up-to-14-inch/",
-      "brand_slug": "universal",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/laptop-sleeve-up-to-14-inch.webp",
-      "alt": "Black laptop sleeve for laptops up to 14 inches",
-      "name": "Laptop Sleeve (Up to 14 Inch)",
-      "tags": [
-        "Up to 14 Inch",
-        "4 Colours"
-      ],
-      "price": "2,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
-    },
-    {
-      "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
-      "brand_slug": "dell",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
-      "alt": "Dell OptiPlex 3060 desktop computer, front view",
-      "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
-      "tags": [
-        "Core i3 8th Gen",
-        "8GB RAM",
-        "500GB"
-      ],
-      "price": "16,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
-    },
-    {
-      "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
-      "brand_slug": "lenovo",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
-      "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view",
-      "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
-      "tags": [
-        "Core i5 4th Gen",
-        "8GB RAM",
-        "500GB HDD"
-      ],
-      "price": "12,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2012%2C000"
-    },
-    {
-      "url": "/shop/accessories/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd/",
-      "brand_slug": "hp",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd.webp",
-      "alt": "HP mini PC with Intel Core i5 8th generation processor, front view",
-      "name": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD",
-      "tags": [
-        "Core i5 8th Gen",
-        "8GB RAM",
-        "500GB HDD"
-      ],
-      "price": "23,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Mini%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C500"
-    },
-    {
-      "url": "/shop/accessories/transcend-1tb-portable-external-hard-drive/",
-      "brand_slug": "transcend",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/transcend-1tb-portable-external-hard-drive.webp",
-      "alt": "Transcend 1TB portable external hard drive, top view",
-      "name": "Transcend 1TB Portable External Hard Drive",
-      "tags": [
-        "Transcend",
-        "1TB",
-        "Portable HDD"
-      ],
-      "price": "14,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Transcend%201TB%20Portable%20External%20Hard%20Drive%20%E2%80%94%20KES%2014%2C500"
-    },
-    {
-      "url": "/shop/accessories/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd/",
-      "brand_slug": "dell",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd.webp",
-      "alt": "Dell OptiPlex 3070 and 5060 desktop computer, front view",
-      "name": "Dell OptiPlex 3070 / 5060 – Core i5 8th Gen, 8GB / 500GB HDD",
-      "tags": [
-        "Core i5 8th Gen",
-        "8GB RAM",
-        "500GB HDD"
-      ],
-      "price": "23,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203070%20%2F%205060%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
-    },
-    {
-      "url": "/shop/accessories/amd-ryzen-mini-pc-8gb-128gb-ssd/",
-      "brand_slug": "amd",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/amd-ryzen-mini-pc-8gb-128gb-ssd.webp",
-      "alt": "AMD Ryzen mini PC, front view",
-      "name": "AMD Ryzen Mini PC – 8GB RAM / 128GB SSD",
-      "tags": [
-        "AMD Ryzen",
-        "8GB RAM",
-        "128GB SSD",
-        "Wi-Fi"
-      ],
-      "price": "15,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20AMD%20Ryzen%20Mini%20PC%20%E2%80%93%208GB%20RAM%20%2F%20128GB%20SSD%20%E2%80%94%20KES%2015%2C000"
-    }
-  ]
+  {
+   "url": "/shop/accessories/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set.webp",
+   "alt": "Dell Precision 3431 workstation with Dell P2419H 24-inch monitor, complete set",
+   "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
+   "tags": [
+    "Intel Xeon",
+    "4GB NVIDIA",
+    "8GB / 500GB",
+    "Dell 24\" Monitor"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203431%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%204GB%20NVIDIA%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/accessories/asus-prime-h310m-tower-pc-8gb-500gb-hdd/",
+   "brand_slug": "asus",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/asus-prime-h310m-tower-pc-8gb-500gb-hdd.webp",
+   "alt": "Asus Prime H310M tower PC, front view",
+   "name": "Asus Prime H310M Tower PC – 8GB / 500GB HDD",
+   "tags": [
+    "Tower",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "27,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Asus%20Prime%20H310M%20Tower%20PC%20%E2%80%93%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2027%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd.webp",
+   "alt": "Lenovo ThinkCentre M75q Gen 2 mini PC, front view",
+   "name": "Lenovo ThinkCentre M75q Gen 2 Mini PC – AMD Ryzen (5650GE), 8GB / 500GB HDD",
+   "tags": [
+    "AMD Ryzen 5650GE",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "28,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2028%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-precision-3630-xeon-16gb-1tb-hdd-nvidia-p1000-4gb/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-precision-3630-xeon-16gb-1tb-hdd-nvidia-p1000-4gb.webp",
+   "alt": "Dell Precision 3630 tower workstation, front view",
+   "name": "Dell Precision 3630 Workstation – Intel Xeon, 16GB / 1TB HDD, NVIDIA P1000 4GB",
+   "tags": [
+    "Intel Xeon",
+    "16GB / 1TB",
+    "NVIDIA P1000 4GB"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203630%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%2016GB%20%2F%201TB%20HDD%2C%20NVIDIA%20P1000%204GB%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-xps-8900-core-i7-6th-gen-8gb-500gb-hdd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-xps-8900-core-i7-6th-gen-8gb-500gb-hdd.webp",
+   "alt": "Dell XPS 8900 tower desktop, front view",
+   "name": "Dell XPS 8900 Desktop – Core i7 6th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i7 6th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%208900%20Desktop%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set.webp",
+   "alt": "Lenovo desktop with Samsung 22-inch framed monitor, complete set",
+   "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+   "tags": [
+    "Core i3 8th Gen",
+    "8GB / 500GB",
+    "Samsung 22\" Monitor",
+    "Accessories"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20Lenovo%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/accessories/logitech-h111-stereo-headset/",
+   "brand_slug": "logitech",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/logitech-h111-stereo-headset.webp",
+   "alt": "Logitech H111 stereo headset with microphone",
+   "name": "Logitech H111 Stereo Headset",
+   "tags": [
+    "Wired",
+    "Microphone",
+    "3.5mm"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H111%20Stereo%20Headset%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/logitech-h390-usb-headset-noise-cancelling/",
+   "brand_slug": "logitech",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/logitech-h390-usb-headset-noise-cancelling.webp",
+   "alt": "Logitech H390 USB headset with noise-cancelling microphone",
+   "name": "Logitech H390 USB Headset – Noise-Cancelling Mic",
+   "tags": [
+    "USB",
+    "Noise-Cancelling Mic"
+   ],
+   "price": "6,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H390%20USB%20Headset%20%E2%80%93%20Noise-Cancelling%20Mic%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-pixma-g3410-ink-tank-printer/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-pixma-g3410-ink-tank-printer.webp",
+   "alt": "Canon PIXMA G3410 ink tank printer, front view",
+   "name": "Canon PIXMA G3410 Printer – Print, Copy & Scan",
+   "tags": [
+    "Print",
+    "Copy",
+    "Scan",
+    "Ink Tank"
+   ],
+   "price": "23,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20PIXMA%20G3410%20Printer%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%20%E2%80%94%20KES%2023%2C500"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-7040-7050-core-i7-6th-gen-8gb-500gb-hdd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7040-7050-core-i7-6th-gen-8gb-500gb-hdd.webp",
+   "alt": "Dell OptiPlex 7040 / 7050 desktop, front view",
+   "name": "Dell OptiPlex 7040 / 7050 – Core i7 6th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i7 6th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "18,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207040%20%2F%207050%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-ms111-usb-optical-mouse/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-mouse-ms111.webp",
+   "alt": "Dell MS111 USB Optical Mouse — wired black",
+   "name": "Dell MS111 USB Optical Mouse",
+   "tags": [
+    "Wired USB",
+    "Optical"
+   ],
+   "price": "450",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20MS111%20USB%20Optical%20Mouse%20%E2%80%94%20KES%20450"
+  },
+  {
+   "url": "/shop/accessories/mouse-pad/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/mouse-pad.webp",
+   "alt": "Mouse pad with smooth surface, top view",
+   "name": "Mouse Pad",
+   "tags": [
+    "Smooth Surface",
+    "Non-slip Base"
+   ],
+   "price": "2,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mouse%20Pad%20%E2%80%94%20KES%202%2C000"
+  },
+  {
+   "url": "/shop/accessories/25-hdd-ssd-external-case-usb-2-0/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hdd-ssd-external-case.webp",
+   "alt": "2.5 inch HDD/SSD external case, USB 2.0",
+   "name": "2.5\" HDD/SSD External Case",
+   "tags": [
+    "USB 2.0",
+    "Tool-free"
+   ],
+   "price": "500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%202.5%22%20HDD%2FSSD%20External%20Case%20%E2%80%94%20KES%20500"
+  },
+  {
+   "url": "/shop/accessories/sk-hynix-32gb-ddr5-5600-sodimm/",
+   "brand_slug": "sk-hynix",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/sk-hynix-32gb-ddr5-5600-sodimm.webp",
+   "alt": "SK Hynix 32GB DDR5-5600 SODIMM laptop RAM, label view",
+   "name": "SK Hynix 32GB DDR5-5600 SODIMM",
+   "tags": [
+    "DDR5",
+    "32GB",
+    "SODIMM"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20SK%20Hynix%2032GB%20DDR5-5600%20SODIMM%20Laptop%20RAM%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/accessories/wd-purple-surveillance-hdd/",
+   "brand_slug": "wd",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/wd-purple-surveillance-hdd.webp",
+   "alt": "Western Digital WD Purple surveillance hard drive, label view",
+   "name": "WD Purple Surveillance HDD (1TB–6TB)",
+   "tags": [
+    "Surveillance HDD",
+    "3.5\"",
+    "1TB–6TB"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20a%20WD%20Purple%20Surveillance%20HDD%20%E2%80%94%20please%20let%20me%20know%20availability%20for%20my%20chosen%20capacity"
+  },
+  {
+   "url": "/shop/accessories/edp-30-pin-lcd-cable-dc02c00a300/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lcd-cable-edp-30-pin-dc02c00a300.webp",
+   "alt": "eDP 30-pin laptop LCD display cable, code DC02C00A300, label view",
+   "name": "eDP 30 Pin LCD Display Cable (DC02C00A300)",
+   "tags": [
+    "eDP 30-Pin",
+    "DC02C00A300"
+   ],
+   "price": "1,200",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20eDP%2030%20Pin%20LCD%20Display%20Cable%20%28DC02C00A300%29%20%E2%80%94%20KES%201%2C200"
+  },
+  {
+   "url": "/shop/accessories/usb-type-c-laptop-charging-port/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/usb-type-c-charging-port.webp",
+   "alt": "USB Type-C laptop charging port replacement, front view",
+   "name": "Laptop Charging Port",
+   "tags": [
+    "Big Pin",
+    "Small Pin",
+    "USB",
+    "Type-C"
+   ],
+   "price": "1,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20a%20laptop%20charging%20port%20%E2%80%94%20type%20%28big%20pin%2C%20small%20pin%2C%20USB%20or%20Type-C%29%3A%20%0AMy%20laptop%20model%20is%3A%20"
+  },
+  {
+   "url": "/shop/accessories/thermal-paper-rolls/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/thermal-paper-rolls-79x80.webp",
+   "alt": "Thermal paper rolls 79x80mm, box of 50",
+   "name": "Thermal Paper Rolls (79x80 / 57x40)",
+   "tags": [
+    "79x80mm",
+    "57x40mm",
+    "Sold by the box"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20thermal%20paper%20rolls%20%E2%80%94%20please%20let%20me%20know%20availability%20for%3A%2079x80%20%28box%20of%2050%29%20or%2057x40%20%28box%20of%20100%29"
+  },
+  {
+   "url": "/shop/accessories/ex-uk-usb-mouse/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/ex-uk-usb-mouse.webp",
+   "alt": "Ex-UK used USB mouse, top view",
+   "name": "Ex-UK USB Mouse",
+   "tags": [
+    "Ex-UK",
+    "USB"
+   ],
+   "price": "650",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Ex-UK%20USB%20Mouse%20%E2%80%94%20KES%20650"
+  },
+  {
+   "url": "/shop/accessories/m2-nvme-ssd-external-case/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/m2-nvme-ssd-external-case.webp",
+   "alt": "M.2 NVMe SSD external case, top view",
+   "name": "M.2 NVMe SSD External Case",
+   "tags": [
+    "M.2 NVMe",
+    "USB Type-C"
+   ],
+   "price": "1,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20NVMe%20SSD%20External%20Case%20%E2%80%94%20KES%201%2C500"
+  },
+  {
+   "url": "/shop/accessories/starlink-mini-kit/",
+   "brand_slug": "starlink",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/starlink-mini-kit.webp",
+   "alt": "Starlink Mini kit dish and router",
+   "name": "Starlink Mini Kit",
+   "tags": [
+    "Mini",
+    "Compact",
+    "Satellite Internet"
+   ],
+   "price": "38,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Starlink%20Mini%20Kit%20%E2%80%94%20KES%2038%2C000"
+  },
+  {
+   "url": "/shop/accessories/apc-easy-ups-battery-backup/",
+   "brand_slug": "apc",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/apc-easy-ups-battery-backup.webp",
+   "alt": "APC Easy UPS battery backup by Schneider Electric, front view",
+   "name": "APC Easy UPS Battery Backup",
+   "tags": [
+    "Easy UPS",
+    "Battery Backup",
+    "Schneider Electric"
+   ],
+   "price": "21,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20APC%20Easy%20UPS%20Battery%20Backup%20%E2%80%94%20KES%2021%2C500"
+  },
+  {
+   "url": "/shop/accessories/mercury-maverick-850-ups/",
+   "brand_slug": "mercury",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/mercury-maverick-850-ups.webp",
+   "alt": "Mercury Maverick 850 UPS, front view",
+   "name": "Mercury Maverick 850 UPS",
+   "tags": [
+    "Maverick 850",
+    "UPS"
+   ],
+   "price": "65,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mercury%20Maverick%20850%20UPS%20%E2%80%94%20KES%2065%2C000"
+  },
+  {
+   "url": "/shop/accessories/handboss-universal-foam-cleaning-agent-650ml/",
+   "brand_slug": "handboss",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/handboss-universal-foam-cleaning-agent-650ml.webp",
+   "alt": "Handboss Universal Foam Cleaning Agent 650ml can, front view",
+   "name": "Handboss Universal Foam Cleaning Agent (650ml)",
+   "tags": [
+    "Foam Cleaner",
+    "650ml"
+   ],
+   "price": "450",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Handboss%20Universal%20Foam%20Cleaning%20Agent%20%28650ml%29%20%E2%80%94%20KES%20450"
+  },
+  {
+   "url": "/shop/accessories/xprint-thermal-paper-rolls/",
+   "brand_slug": "xprint",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/xprint-thermal-paper-rolls.webp",
+   "alt": "XPRINT thermal paper rolls for receipt and POS printers",
+   "name": "XPRINT Thermal Paper Rolls",
+   "tags": [
+    "XPRINT",
+    "Thermal Paper",
+    "Sold per roll"
+   ],
+   "price": "165",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20XPRINT%20Thermal%20Paper%20Rolls%20%E2%80%94%20KES%20165%20each.%20Size%20and%20quantity%3A%20"
+  },
+  {
+   "url": "/shop/accessories/custom-gaming-ai-modelling-pc/",
+   "brand_slug": "zanatechnologies",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/custom-gaming-ai-modelling-pc.webp",
+   "alt": "Custom gaming and AI modelling PC with white case and RGB lighting, front view",
+   "name": "Custom Gaming / AI Modelling PC",
+   "tags": [
+    "Ryzen 5 5600X",
+    "RX 5600 XT 6GB",
+    "16GB DDR4",
+    "512GB NVMe"
+   ],
+   "price": "105,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Custom%20Gaming%20%2F%20AI%20Modelling%20PC%20%E2%80%94%20KES%20105%2C000"
+  },
+  {
+   "url": "/shop/accessories/beelink-gti-14-ultra-mini-pc/",
+   "brand_slug": "beelink",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/beelink-gti-14-ultra-mini-pc.webp",
+   "alt": "Beelink GTi 14 Ultra mini PC with eGPU dock, front view",
+   "name": "Beelink GTi 14 Ultra Mini PC",
+   "tags": [
+    "Core Ultra 9 185H",
+    "32GB DDR5",
+    "1TB NVMe",
+    "eGPU Dock Included"
+   ],
+   "price": "160,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28without%20GPU%29%20%E2%80%94%20KES%20160%2C000"
+  },
+  {
+   "url": "/shop/accessories/macbook-hard-shell-protective-case/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-hard-shell-protective-case.webp",
+   "alt": "MacBook hard shell protective case, top view",
+   "name": "MacBook Hard Shell Protective Case",
+   "tags": [
+    "Hard Shell",
+    "Lightweight",
+    "Ventilated"
+   ],
+   "price": "5,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Hard%20Shell%20Protective%20Case%20%E2%80%94%20KES%205%2C000%0AMy%20MacBook%20model%20is%3A%20"
+  },
+  {
+   "url": "/shop/accessories/bosgame-m2-mini-pc-ryzen-9-7940hs/",
+   "brand_slug": "bosgame",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/bosgame-m2-mini-pc-ryzen-9-7940hs.webp",
+   "alt": "Bosgame M2 mini PC with AMD Ryzen 9 7940HS, front view",
+   "name": "Bosgame M2 Mini PC (Ryzen 9 7940HS)",
+   "tags": [
+    "Ryzen 9 7940HS",
+    "24GB DDR5",
+    "1TB NVMe",
+    "Wi-Fi 6E"
+   ],
+   "price": "100,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bosgame%20M2%20Mini%20PC%20%28Ryzen%209%207940HS%29%20%E2%80%94%20KES%20100%2C000"
+  },
+  {
+   "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+   "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+   "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+   "tags": [
+    "HDMI 2.0",
+    "4K UHD",
+    "5 Metres",
+    "Gold-plated"
+   ],
+   "price": "1,200",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+  },
+  {
+   "url": "/shop/accessories/bluetooth-rechargeable-keyboard-mouse-combo/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/bluetooth-rechargeable-keyboard-mouse-combo.webp",
+   "alt": "Bluetooth rechargeable wireless keyboard and mouse combo, slim compact design",
+   "name": "Bluetooth Rechargeable Keyboard + Mouse Combo – Multi-Device",
+   "tags": [
+    "Bluetooth",
+    "Rechargeable",
+    "Multi-Device",
+    "5 Colours"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bluetooth%20Rechargeable%20Keyboard%20%2B%20Mouse%20Combo%20%E2%80%93%20Multi-Device%20%E2%80%94%20KES%202%2C500%0APreferred%20colour%20%28Black%2C%20Orange%2C%20Green%2C%20Yellow%20or%20Purple%29%3A%20"
+  },
+  {
+   "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+   "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+   "name": "Type-C 8-in-1 USB-C Hub",
+   "tags": [
+    "8-in-1",
+    "4K HDMI",
+    "PD Charging",
+    "RJ45 Ethernet"
+   ],
+   "price": "2,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+  },
+  {
+   "url": "/shop/accessories/faux-leather-waterproof-laptop-sleeve-12-13-inch/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/faux-leather-waterproof-laptop-sleeve-12-13-inch.webp",
+   "alt": "Brown faux leather waterproof laptop sleeve, 12 and 13 inch",
+   "name": "Faux Leather Waterproof Laptop Sleeve (12 / 13 Inch)",
+   "tags": [
+    "12 & 13 Inch",
+    "Faux Leather",
+    "Waterproof",
+    "Brown / Pink"
+   ],
+   "price": "2,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Faux%20Leather%20Waterproof%20Laptop%20Sleeve%20%2812%20%2F%2013%20Inch%29%20%E2%80%94%20KES%202%2C000%0ASize%20%2812%20inch%20or%2013%20inch%29%3A%20%0AColour%20%28Brown%20or%20Pink%29%3A%20"
+  },
+  {
+   "url": "/shop/accessories/laptop-sleeve-up-to-14-inch/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/laptop-sleeve-up-to-14-inch.webp",
+   "alt": "Black laptop sleeve for laptops up to 14 inches",
+   "name": "Laptop Sleeve (Up to 14 Inch)",
+   "tags": [
+    "Up to 14 Inch",
+    "4 Colours"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+   "alt": "Dell OptiPlex 3060 desktop computer, front view",
+   "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+   "tags": [
+    "Core i3 8th Gen",
+    "8GB RAM",
+    "500GB"
+   ],
+   "price": "16,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-mini-pc-core-i5-4th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo mini PC with Intel Core i5 4th generation processor, front view",
+   "name": "Lenovo Mini PC – Core i5 4th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 4th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Mini%20PC%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "HP mini PC with Intel Core i5 8th generation processor, front view",
+   "name": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "23,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Mini%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C500"
+  },
+  {
+   "url": "/shop/accessories/transcend-1tb-portable-external-hard-drive/",
+   "brand_slug": "transcend",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/transcend-1tb-portable-external-hard-drive.webp",
+   "alt": "Transcend 1TB portable external hard drive, top view",
+   "name": "Transcend 1TB Portable External Hard Drive",
+   "tags": [
+    "Transcend",
+    "1TB",
+    "Portable HDD"
+   ],
+   "price": "14,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Transcend%201TB%20Portable%20External%20Hard%20Drive%20%E2%80%94%20KES%2014%2C500"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-3070-5060-core-i5-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "Dell OptiPlex 3070 and 5060 desktop computer, front view",
+   "name": "Dell OptiPlex 3070 / 5060 – Core i5 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203070%20%2F%205060%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/amd-ryzen-mini-pc-8gb-128gb-ssd/",
+   "brand_slug": "amd",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/amd-ryzen-mini-pc-8gb-128gb-ssd.webp",
+   "alt": "AMD Ryzen mini PC, front view",
+   "name": "AMD Ryzen Mini PC – 8GB RAM / 128GB SSD",
+   "tags": [
+    "AMD Ryzen",
+    "8GB RAM",
+    "128GB SSD",
+    "Wi-Fi"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20AMD%20Ryzen%20Mini%20PC%20%E2%80%93%208GB%20RAM%20%2F%20128GB%20SSD%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD, front view",
+   "name": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 9th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen.webp",
+   "alt": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD, front view",
+   "name": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "24\" Monitor",
+    "Core i3 8th Gen",
+    "8GB / 500GB"
+   ],
+   "price": "26,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2026%2C000"
+  },
+  {
+   "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
+   "brand_slug": "kyocera",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
+   "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view",
+   "name": "Kyocera ECOSYS FS-1025MFP Printer",
+   "tags": [
+    "Multifunction",
+    "Laser"
+   ],
+   "price": "47,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000"
+  },
+  {
+   "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
+   "brand_slug": "xmini",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
+   "alt": "Xmini Printer – LAN + USB, front view",
+   "name": "Xmini Printer – LAN + USB",
+   "tags": [
+    "LAN",
+    "USB"
+   ],
+   "price": "7,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-gt53xl-black-ink/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gt53xl-black-ink.webp",
+   "alt": "HP GT53XL Black Ink, front view",
+   "name": "HP GT53XL Black Ink",
+   "tags": [
+    "Black",
+    "GT53XL"
+   ],
+   "price": "2,100",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT53XL%20Black%20Ink%20%E2%80%94%20KES%202%2C100"
+  },
+  {
+   "url": "/shop/accessories/hp-gt52-colour-ink/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gt52-colour-ink.webp",
+   "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), front view",
+   "name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
+   "tags": [
+    "Cyan",
+    "Yellow",
+    "Magenta"
+   ],
+   "price": "1,900",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%20%E2%80%94%20KES%201%2C900"
+  },
+  {
+   "url": "/shop/accessories/hp-wired-speaker-bar/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-wired-speaker-bar.webp",
+   "alt": "HP Wired Speaker Bar, front view",
+   "name": "HP Wired Speaker Bar",
+   "tags": [
+    "Wired"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Wired%20Speaker%20Bar%20%E2%80%94%20KES%202%2C500"
+  }
+ ]
 }

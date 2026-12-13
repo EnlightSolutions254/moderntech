@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "title": "Dell Precision 3431 Xeon + Dell P2419H 24 Inch Workstation Set | Price in Kenya | Zanatechnologies",
+  "description": "Dell Precision 3431 with Intel Xeon, 8GB RAM, 500GB HDD and 4GB NVIDIA graphics, plus a Dell P2419H 24-inch frameless monitor and accessories. KSh 50,000."
+ },
+ "og": {
+  "title": "Dell Precision 3431 Xeon + Dell P2419H 24\" Workstation Set | Zanatechnologies",
+  "description": "Intel Xeon, 8GB / 500GB HDD, 4GB NVIDIA graphics, Dell P2419H 24-inch frameless monitor, all accessories. KSh 50,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
+  "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
+  "full_name": "Complete Workstation Set — Dell Precision 3431 Intel Xeon, 8GB RAM, 500GB HDD, 4GB NVIDIA Graphics with Dell P2419H 24-inch Frameless Monitor and Accessories",
+  "sku": "SET-DELL-PRECISION-3431-XEON-P2419H",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "50,000",
+  "price_raw": "50000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "workstation set",
+  "type_label_cap": "Workstation Set",
+  "images": [
+   {
+    "src": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set.webp",
+    "alt": "Dell Precision 3431 workstation with Dell P2419H 24-inch monitor, complete set"
+   },
+   {
+    "src": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set-alt.webp",
+    "alt": "Dell Precision 3431 workstation set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Complete workstation set: Dell Precision 3431 with an Intel Xeon processor, 8GB RAM, a 500GB HDD and a 4GB NVIDIA graphics card, paired with a Dell P2419H 24-inch frameless monitor, with all accessories included. Suited to design, CAD and heavier office work. KES 50,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203431%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%204GB%20NVIDIA%20%2B%20Dell%20P2419H%2024%22%20Monitor%20(SKU%3A%20SET-DELL-PRECISION-3431-XEON-P2419H)%20%E2%80%94%20KES%2050%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Precision%203431%20Xeon%20%2B%20Dell%20P2419H%20workstation%20set%3F",
+  "specs": [
+   {
+    "label": "Workstation",
+    "value": "Dell Precision 3431"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Xeon"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Graphics",
+    "value": "4GB NVIDIA"
+   },
+   {
+    "label": "Monitor",
+    "value": "Dell P2419H, 24-inch frameless"
+   },
+   {
+    "label": "Includes",
+    "value": "All accessories"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Workstation Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "A Dell Precision 3431 workstation with an Intel Xeon processor, 8GB RAM, a 500GB HDD and a 4GB NVIDIA graphics card, a Dell P2419H 24-inch frameless monitor, and all accessories. Ask us on WhatsApp to confirm the exact items."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

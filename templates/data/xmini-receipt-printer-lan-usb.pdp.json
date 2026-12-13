@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "Xmini Printer – LAN + USB | Price in Kenya | Zanatechnologies",
+  "description": "Xmini Printer – LAN + USB in Nairobi. KES 7,500. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Xmini Printer – LAN + USB | Zanatechnologies",
+  "description": "Xmini Printer – LAN + USB, KES 7,500. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
+  "name": "Xmini Printer – LAN + USB",
+  "full_name": "Xmini Printer – LAN + USB",
+  "sku": "ZT-XMINI-RECEIPT-PRINTER-LAN-USB",
+  "brand_name": "Xmini",
+  "brand_slug": "xmini",
+  "price": "7,500",
+  "price_raw": "7500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
+    "alt": "Xmini Printer – LAN + USB, front view"
+   },
+   {
+    "src": "assets/images/products/xmini-receipt-printer-lan-usb-alt.webp",
+    "alt": "Xmini Printer – LAN + USB, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Xmini printer with LAN and USB connectivity. Message us on WhatsApp to confirm it suits your POS setup. KES 7,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Xmini"
+   },
+   {
+    "label": "Type",
+    "value": "Receipt / POS printer"
+   },
+   {
+    "label": "Connectivity",
+    "value": "LAN + USB"
+   },
+   {
+    "label": "Condition",
+    "value": "New stock"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

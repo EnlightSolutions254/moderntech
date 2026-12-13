@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "Kyocera ECOSYS FS-1025MFP Printer | Price in Kenya | Zanatechnologies",
+  "description": "Kyocera ECOSYS FS-1025MFP Printer in Nairobi. KES 47,000. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Kyocera ECOSYS FS-1025MFP Printer | Zanatechnologies",
+  "description": "Kyocera ECOSYS FS-1025MFP Printer, KES 47,000. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
+  "name": "Kyocera ECOSYS FS-1025MFP Printer",
+  "full_name": "Kyocera ECOSYS FS-1025MFP Printer",
+  "sku": "ZT-KYOCERA-ECOSYS-FS-1025MFP-PRINTER",
+  "brand_name": "Kyocera",
+  "brand_slug": "kyocera",
+  "price": "47,000",
+  "price_raw": "47000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
+    "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view"
+   },
+   {
+    "src": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer-alt.webp",
+    "alt": "Kyocera ECOSYS FS-1025MFP Printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Kyocera ECOSYS FS-1025MFP multifunction laser printer. Message us on WhatsApp for full specifications. KES 47,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp before ordering to confirm what's in the box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Kyocera"
+   },
+   {
+    "label": "Model",
+    "value": "ECOSYS FS-1025MFP"
+   },
+   {
+    "label": "Type",
+    "value": "Multifunction laser printer"
+   },
+   {
+    "label": "Condition",
+    "value": "New arrival"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

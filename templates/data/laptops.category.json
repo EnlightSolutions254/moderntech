@@ -41,6 +41,198 @@
   ],
   "products": [
     {
+      "url": "/shop/laptops/hp-elitebook-830-g7-core-i5-10th-gen-8gb-256gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "New Stock",
+      "image": "assets/images/products/hp-elitebook-830-g7-core-i5-10th-gen-8gb-256gb-ssd.webp",
+      "alt": "HP EliteBook 830 G7 laptop, open view",
+      "name": "HP EliteBook 830 G7 – Core i5 10th Gen, 8GB / 256GB SSD",
+      "tags": [
+        "Core i5 10th Gen",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "35,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G7%20%E2%80%93%20Core%20i5%2010th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2035%2C000"
+    },
+    {
+      "url": "/shop/laptops/lenovo-thinkpad-x280-core-i5-8th-gen-8gb-256gb-ssd/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "New Stock",
+      "image": "assets/images/products/lenovo-thinkpad-x280-core-i5-8th-gen-8gb-256gb-ssd.webp",
+      "alt": "Lenovo ThinkPad X280 laptop, open view",
+      "name": "Lenovo ThinkPad X280 – Core i5 8th Gen, 8GB / 256GB SSD",
+      "tags": [
+        "Core i5 8th Gen",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "25,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20X280%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2025%2C000"
+    },
+    {
+      "url": "/shop/laptops/hp-elitebook-840-g2-core-i5-5th-gen-8gb-500gb-hdd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-elitebook-840-g2-core-i5-5th-gen-8gb-500gb-hdd.webp",
+      "alt": "HP EliteBook 840 G2 laptop, open view",
+      "name": "HP EliteBook 840 G2 – Core i5 5th Gen, 8GB / 500GB HDD",
+      "tags": [
+        "Core i5 5th Gen",
+        "8GB RAM",
+        "500GB HDD"
+      ],
+      "price": "21,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G2%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2021%2C000"
+    },
+    {
+      "url": "/shop/laptops/lenovo-300e-celeron-4gb-128gb-ssd/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/lenovo-300e-celeron-4gb-128gb-ssd.webp",
+      "alt": "Lenovo 300e laptop, open view",
+      "name": "Lenovo 300e – Intel Celeron, 4GB / 128GB SSD",
+      "tags": [
+        "Intel Celeron",
+        "4GB RAM",
+        "128GB SSD"
+      ],
+      "price": "16,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20300e%20%E2%80%93%20Intel%20Celeron%2C%204GB%20%2F%20128GB%20SSD%20%E2%80%94%20KES%2016%2C000"
+    },
+    {
+      "url": "/shop/laptops/hp-probook-640-g1-core-i5-4th-gen-8gb-500gb-hdd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-probook-640-g1-core-i5-4th-gen-8gb-500gb-hdd.webp",
+      "alt": "HP ProBook 640 G1 laptop, open view",
+      "name": "HP ProBook 640 G1 – Core i5 4th Gen, 8GB / 500GB HDD",
+      "tags": [
+        "Core i5 4th Gen",
+        "8GB RAM",
+        "500GB HDD"
+      ],
+      "price": "18,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20640%20G1%20%E2%80%93%20Core%20i5%204th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
+    },
+    {
+      "url": "/shop/laptops/hp-elitebook-x360-1040-g9-core-i7-12th-gen-16gb-512gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-elitebook-x360-1040-g9-core-i7-12th-gen-16gb-512gb-ssd.webp",
+      "alt": "HP EliteBook x360 1040 G9 laptop, open view",
+      "name": "HP EliteBook x360 1040 G9 – Core i7 12th Gen, 16GB / 512GB SSD, Touch",
+      "tags": [
+        "Core i7 12th Gen",
+        "16GB RAM",
+        "512GB SSD",
+        "Touch x360"
+      ],
+      "price": "70,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20x360%201040%20G9%20%E2%80%93%20Core%20i7%2012th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2070%2C000"
+    },
+    {
+      "url": "/shop/laptops/hp-elitebook-830-g9-core-i5-12th-gen-16gb-256gb-ssd-touch/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-elitebook-830-g9-core-i5-12th-gen-16gb-256gb-ssd-touch.webp",
+      "alt": "HP EliteBook 830 G9 touchscreen laptop, open view",
+      "name": "HP EliteBook 830 G9 – Core i5 12th Gen, 16GB / 256GB SSD, Touch",
+      "tags": [
+        "Core i5 12th Gen",
+        "16GB RAM",
+        "256GB SSD",
+        "Touch"
+      ],
+      "price": "46,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G9%20%E2%80%93%20Core%20i5%2012th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2046%2C000"
+    },
+    {
+      "url": "/shop/laptops/hp-probook-430-g7-core-i5-10th-gen-8gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Offer",
+      "image": "assets/images/products/hp-probook-430-g7-core-i5-10th-gen-8gb-ssd.webp",
+      "alt": "HP ProBook 430 G7 laptop, open view",
+      "name": "HP ProBook 430 G7 – Core i5 10th Gen, 8GB / 128GB or 256GB SSD",
+      "tags": [
+        "Core i5 10th Gen",
+        "8GB RAM",
+        "128GB / 256GB SSD"
+      ],
+      "price": "26,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20ProBook%20430%20G7%20Core%20i5%2010th%20Gen%20%E2%80%94%208GB%2F128GB%20(KES%2026%2C000)%20or%208GB%2F256GB%20(KES%2032%2C500)%3F"
+    },
+    {
+      "url": "/shop/laptops/hp-elitebook-840-g6-core-i5-8th-gen-8gb-256gb-ssd/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Offer",
+      "image": "assets/images/products/hp-elitebook-840-g6-core-i5-8th-gen-8gb-256gb-ssd.webp",
+      "alt": "HP EliteBook 840 G6 laptop, open view",
+      "name": "HP EliteBook 840 G6 – Core i5 8th Gen, 8GB / 256GB SSD",
+      "tags": [
+        "Core i5 8th Gen",
+        "8GB RAM",
+        "256GB SSD"
+      ],
+      "price": "30,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2030%2C500"
+    },
+    {
+      "url": "/shop/laptops/hp-chromebook-x360-touchscreen-4gb-32gb/",
+      "brand_slug": "hp",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/hp-chromebook-x360-touchscreen-4gb-32gb.webp",
+      "alt": "HP Chromebook x360 touchscreen laptop, open view",
+      "name": "HP Chromebook x360 – Touchscreen, 4GB / 32GB",
+      "tags": [
+        "Chromebook",
+        "Touch x360",
+        "4GB / 32GB"
+      ],
+      "price": "10,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Chromebook%20x360%20%E2%80%93%20Touchscreen%2C%204GB%20%2F%2032GB%20%E2%80%94%20KES%2010%2C500"
+    },
+    {
       "url": "/shop/laptops/macbook-air-m1-2020-8gb-256gb-ssd/",
       "brand_slug": "macbook",
       "stock": "in_stock",
