@@ -1,0 +1,125 @@
+{
+ "hidden": true,
+ "meta": {
+  "title": "NEC Chromebook Intel Celeron 4GB 32GB | Price in Kenya | Zanatechnologies",
+  "description": "NEC Chromebook with Intel Celeron, 4GB RAM and 32GB storage. KSh 11,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "NEC Chromebook – Celeron, 4GB / 32GB | Zanatechnologies",
+  "description": "Intel Celeron, 4GB RAM, 32GB storage, Chrome OS. KSh 11,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/nec-chromebook-intel-celeron-4gb-32gb/",
+  "name": "NEC Chromebook – Intel Celeron, 4GB / 32GB",
+  "full_name": "NEC Chromebook — Intel Celeron, 4GB RAM, 32GB Storage",
+  "sku": "LAPTOP-NEC-CHROMEBOOK-CELERON-4GB-32GB",
+  "brand_name": "NEC",
+  "brand_slug": "nec",
+  "price": "11,500",
+  "price_raw": "11500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/nec-chromebook-intel-celeron-4gb-32gb.webp",
+    "alt": "NEC Chromebook laptop, open view"
+   },
+   {
+    "src": "assets/images/products/nec-chromebook-intel-celeron-4gb-32gb-alt.webp",
+    "alt": "NEC Chromebook laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "NEC Chromebook with an Intel Celeron processor, 4GB of RAM and 32GB of storage. Runs Chrome OS, great for students, browsing, Google Docs and online classes. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20Chromebook%20%E2%80%93%20Intel%20Celeron%2C%204GB%20%2F%2032GB%20(SKU%3A%20LAPTOP-NEC-CHROMEBOOK-CELERON-4GB-32GB)%20%E2%80%94%20KES%2011%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20NEC%20Chromebook%2C%20Celeron%204GB%20%2F%2032GB%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "NEC"
+   },
+   {
+    "label": "Model",
+    "value": "Chromebook"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Celeron"
+   },
+   {
+    "label": "Operating System",
+    "value": "Chrome OS"
+   },
+   {
+    "label": "RAM",
+    "value": "4GB"
+   },
+   {
+    "label": "Storage",
+    "value": "32GB"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+    "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+    "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Type-C 8-in-1 USB-C Hub",
+    "tags": [
+     "8-in-1",
+     "4K HDMI",
+     "PD Charging",
+     "RJ45 Ethernet"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+   },
+   {
+    "url": "/shop/accessories/laptop-sleeve-up-to-14-inch/",
+    "image": "assets/images/products/laptop-sleeve-up-to-14-inch.webp",
+    "alt": "Black laptop sleeve for laptops up to 14 inches",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Laptop Sleeve (Up to 14 Inch)",
+    "tags": [
+     "Up to 14 Inch",
+     "4 Colours"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
+   }
+  ]
+ },
+ "faq_heading": "Chromebook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an NEC Chromebook with an Intel Celeron processor, 4GB of RAM and 32GB of storage. It runs Chrome OS, not Windows."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "title": "HP ZBook 14 G8 Core i7 11th Gen 16GB 256GB Touch | Price in Kenya | Zanatechnologies",
+  "description": "HP ZBook 14 G8 with Core i7 11th Gen, 16GB RAM, 256GB SSD and touchscreen. KSh 50,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP ZBook 14 G8 – Core i7 11th Gen, 16GB / 256GB, Touch | Zanatechnologies",
+  "description": "Intel Core i7 11th Gen, 16GB RAM, 256GB SSD, touchscreen. KSh 50,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-zbook-14-g8-core-i7-11th-gen-16gb-256gb-ssd-touch/",
+  "name": "HP ZBook 14 G8 – Core i7 11th Gen, 16GB / 256GB SSD, Touch",
+  "full_name": "HP ZBook 14 G8 Mobile Workstation — Intel Core i7 11th Gen, 16GB RAM, 256GB SSD, Touchscreen",
+  "sku": "LAPTOP-HP-ZBOOK-14-G8-I7-11G-16GB-256GB-T",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "50,000",
+  "price_raw": "50000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-zbook-14-g8-core-i7-11th-gen-16gb-256gb-ssd-touch.webp",
+    "alt": "HP ZBook 14 G8 touchscreen laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-zbook-14-g8-core-i7-11th-gen-16gb-256gb-ssd-touch-alt.webp",
+    "alt": "HP ZBook 14 G8 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The HP ZBook 14 G8 mobile workstation with an Intel Core i7 11th Gen processor, 16GB of RAM, a 256GB SSD and a touchscreen display. Available now. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ZBook%2014%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%2C%20Touch%20(SKU%3A%20LAPTOP-HP-ZBOOK-14-G8-I7-11G-16GB-256GB-T)%20%E2%80%94%20KES%2050%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20ZBook%2014%20G8%2C%20Core%20i7%2011th%20Gen%2016GB%20%2F%20256GB%20Touch%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "ZBook 14 G8"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (11th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "Touchscreen"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+    "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+    "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Type-C 8-in-1 USB-C Hub",
+    "tags": [
+     "8-in-1",
+     "4K HDMI",
+     "PD Charging",
+     "RJ45 Ethernet"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+   },
+   {
+    "url": "/shop/accessories/laptop-sleeve-up-to-14-inch/",
+    "image": "assets/images/products/laptop-sleeve-up-to-14-inch.webp",
+    "alt": "Black laptop sleeve for laptops up to 14 inches",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Laptop Sleeve (Up to 14 Inch)",
+    "tags": [
+     "Up to 14 Inch",
+     "4 Colours"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
+   }
+  ]
+ },
+ "faq_heading": "ZBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP ZBook 14 G8 with an Intel Core i7 11th generation processor, 16GB of RAM, a 256GB SSD and a touchscreen."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

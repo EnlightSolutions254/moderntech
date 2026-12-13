@@ -276,6 +276,104 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207040%20%2F%207050%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
   },
   {
+   "url": "/shop/accessories/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-complete-set-24-inch-frameless-core-i7-6th-gen.webp",
+   "alt": "Dell desktop with 24-inch frameless monitor, complete set",
+   "name": "Dell Complete Desktop Set – Core i7 6th Gen, 8GB / 500GB HDD + 24\" Frameless Monitor",
+   "tags": [
+    "Core i7 6th Gen",
+    "8GB / 500GB",
+    "24\" Frameless",
+    "Accessories"
+   ],
+   "price": "29,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Complete%20Desktop%20Set%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%2024%22%20Frameless%20Monitor%20%E2%80%94%20KES%2029%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+   "alt": "HP desktop with 22-inch frameless monitor and speaker bar, complete set",
+   "name": "HP Complete Desktop Set – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD + 22\" Frameless Monitor & Speaker Bar",
+   "tags": [
+    "Ryzen 3 / Ryzen 5",
+    "8GB / 500GB",
+    "22\" Frameless",
+    "Speaker Bar"
+   ],
+   "price": "33,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20Complete%20Set%20%E2%80%94%20Ryzen%203%202200G%20(KES%2033%2C000)%20or%20Ryzen%205%202400G%20(KES%2036%2C000)%3F"
+  },
+  {
+   "url": "/shop/accessories/hp-elitedesk-800-g4-core-i7-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitedesk-800-g4-core-i7-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "HP EliteDesk 800 G4 desktop, front view",
+   "name": "HP EliteDesk 800 G4 – Core i7 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Core i7 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "32,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteDesk%20800%20G4%20%E2%80%93%20Core%20i7%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2032%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-prodesk-pro-a-g2-amd-ryzen-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-prodesk-pro-a-g2-amd-ryzen-8gb-500gb-hdd.webp",
+   "alt": "HP ProDesk Pro A G2 desktop, front view",
+   "name": "HP ProDesk Pro A G2 – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD",
+   "tags": [
+    "Ryzen 3 / Ryzen 5",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "22,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20ProDesk%20Pro%20A%20G2%20%E2%80%94%20Ryzen%203%202200G%20(KES%2022%2C500)%20or%20Ryzen%205%202400G%20(KES%2025%2C500)%3F"
+  },
+  {
+   "url": "/shop/accessories/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
+   "brand_slug": "apple",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd.webp",
+   "alt": "Apple iMac A1418 21.5-inch all-in-one, front view",
+   "name": "Apple iMac A1418 21.5\" – Core i5 5th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 5th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "All-in-One"
+   ],
+   "price": "34,999",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Apple%20iMac%20A1418%2021.5%22%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2034%2C999"
+  },
+  {
    "url": "/shop/accessories/dell-ms111-usb-optical-mouse/",
    "brand_slug": "dell",
    "stock": "in_stock",
@@ -882,79 +980,6 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2026%2C000"
-  },
-  {
-   "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
-   "brand_slug": "kyocera",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
-   "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view",
-   "name": "Kyocera ECOSYS FS-1025MFP Printer",
-   "tags": [
-    "Multifunction",
-    "Laser"
-   ],
-   "price": "47,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000"
-  },
-  {
-   "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
-   "brand_slug": "xmini",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
-   "alt": "Xmini Printer – LAN + USB, front view",
-   "name": "Xmini Printer – LAN + USB",
-   "tags": [
-    "LAN",
-    "USB"
-   ],
-   "price": "7,500",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
-  },
-  {
-   "url": "/shop/accessories/hp-gt53xl-black-ink/",
-   "brand_slug": "hp",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/hp-gt53xl-black-ink.webp",
-   "alt": "HP GT53XL Black Ink, front view",
-   "name": "HP GT53XL Black Ink",
-   "tags": [
-    "Black",
-    "GT53XL"
-   ],
-   "price": "2,100",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT53XL%20Black%20Ink%20%E2%80%94%20KES%202%2C100"
-  },
-  {
-   "url": "/shop/accessories/hp-gt52-colour-ink/",
-   "brand_slug": "hp",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/hp-gt52-colour-ink.webp",
-   "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), front view",
-   "name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
-   "tags": [
-    "Cyan",
-    "Yellow",
-    "Magenta"
-   ],
-   "price": "1,900",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%20%E2%80%94%20KES%201%2C900"
   },
   {
    "url": "/shop/accessories/hp-wired-speaker-bar/",

@@ -1,11 +1,11 @@
 {
  "meta": {
-  "title": "HP 23 Inch Edge Monitor | Price in Kenya | Zanatechnologies",
-  "description": "HP 23 inch Edge monitor. KSh 12,000. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+  "title": "HP E233 23 Inch Frameless Monitor Full HD | Price in Kenya | Zanatechnologies",
+  "description": "HP E233 23-inch frameless (edge-to-edge) monitor, Full HD 1920x1080. KES 12,000. In stock in Nairobi. Order via WhatsApp."
  },
  "og": {
-  "title": "HP 23\" Edge Monitor | Zanatechnologies",
-  "description": "HP 23 inch Edge monitor. KSh 12,000. In stock in Nairobi."
+  "title": "HP E233 23\" Frameless Monitor | Zanatechnologies",
+  "description": "23-inch frameless, Full HD 1080p. KES 12,000. In stock in Nairobi."
  },
  "category": {
   "slug": "monitors",
@@ -15,8 +15,8 @@
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
   "url": "/shop/monitors/hp-23-inch-edge-monitor/",
-  "name": "HP 23\" Edge Monitor",
-  "full_name": "HP 23\" Edge Monitor",
+  "name": "HP E233 23\" Frameless Monitor – Full HD 1080p",
+  "full_name": "HP E233 23-inch Frameless Monitor — Full HD 1920x1080",
   "sku": "MON-HP-23-EDGE",
   "brand_name": "HP",
   "brand_slug": "hp",
@@ -28,11 +28,11 @@
   "images": [
    {
     "src": "assets/images/products/hp-23-inch-edge-monitor.webp",
-    "alt": "HP 23 inch Edge monitor, front view"
+    "alt": "HP E233 23-inch frameless monitor, front view"
    },
    {
     "src": "assets/images/products/hp-23-inch-edge-monitor-alt.webp",
-    "alt": "HP 23 inch Edge monitor, rear view showing ports"
+    "alt": "HP E233 monitor, second view"
    }
   ],
   "badges": [
@@ -42,7 +42,7 @@
    }
   ],
   "description": "The HP 23 inch Edge monitor, in stock and ready for delivery. Message us on WhatsApp to confirm the ports and connections before you order, so you know it works with your computer.",
-  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%28SKU%3A%20MON-HP-23-EDGE%29%20%E2%80%94%20KES%2012%2C000",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20E233%2023%22%20Frameless%20Monitor%20%E2%80%93%20Full%20HD%201080p%20%E2%80%94%20KES%2012%2C000",
   "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%2023%22%20Edge%20Monitor%20and%20the%20ports%20it%20has%3F",
   "specs": [
    {
@@ -50,16 +50,20 @@
     "value": "HP"
    },
    {
-    "label": "Product",
-    "value": "Monitor"
-   },
-   {
     "label": "Model",
-    "value": "23\" Edge"
+    "value": "E233"
    },
    {
     "label": "Screen Size",
-    "value": "23 inch"
+    "value": "23 inches"
+   },
+   {
+    "label": "Design",
+    "value": "Frameless (edge-to-edge)"
+   },
+   {
+    "label": "Resolution",
+    "value": "1920 x 1080 (Full HD)"
    }
   ],
   "compatible_models": [

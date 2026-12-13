@@ -84,23 +84,99 @@
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20E24-28%2024%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Speakers%20%E2%80%94%20KES%2010%2C500"
     },
     {
+      "url": "/shop/monitors/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Boxed",
+      "image": "assets/images/products/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed.webp",
+      "alt": "Lenovo ThinkVision T22i-10 22-inch monitor, boxed",
+      "name": "Lenovo ThinkVision T22i-10 22\" Monitor – Full HD, Boxed",
+      "tags": [
+        "22 Inch",
+        "Full HD",
+        "Boxed"
+      ],
+      "price": "12,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T22i-10%2022%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Boxed%20%E2%80%94%20KES%2012%2C000"
+    },
+    {
+      "url": "/shop/monitors/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Boxed",
+      "image": "assets/images/products/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed.webp",
+      "alt": "Lenovo ThinkVision T24i-30 24-inch monitor, boxed",
+      "name": "Lenovo ThinkVision T24i-30 24\" Monitor – DisplayPort, HDMI & VGA, Boxed",
+      "tags": [
+        "24 Inch",
+        "DP / HDMI / VGA",
+        "Boxed"
+      ],
+      "price": "13,500",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T24i-30%2024%22%20Monitor%20%E2%80%93%20DisplayPort%2C%20HDMI%20%26%20VGA%2C%20Boxed%20%E2%80%94%20KES%2013%2C500"
+    },
+    {
+      "url": "/shop/monitors/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed/",
+      "brand_slug": "lenovo",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "Boxed",
+      "image": "assets/images/products/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed.webp",
+      "alt": "Lenovo ThinkVision P24h-2L 24-inch 2K monitor, boxed",
+      "name": "Lenovo ThinkVision P24h-2L 24\" 2K Monitor – USB Type-C, Boxed",
+      "tags": [
+        "24 Inch",
+        "2K",
+        "USB-C",
+        "Boxed"
+      ],
+      "price": "16,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20P24h-2L%2024%22%202K%20Monitor%20%E2%80%93%20USB%20Type-C%2C%20Boxed%20%E2%80%94%20KES%2016%2C000"
+    },
+    {
+      "url": "/shop/monitors/dell-p2422he-24-inch-usb-c-monitor/",
+      "brand_slug": "dell",
+      "stock": "in_stock",
+      "badge_class": "badge--in-stock",
+      "badge_label": "In Stock",
+      "image": "assets/images/products/dell-p2422he-24-inch-usb-c-monitor.webp",
+      "alt": "Dell P2422HE 24-inch USB-C monitor, front view",
+      "name": "Dell P2422HE 24\" Monitor – USB Type-C",
+      "tags": [
+        "24 Inch",
+        "USB-C"
+      ],
+      "price": "15,000",
+      "cta_class": "btn--whatsapp",
+      "cta_label": "Order on WhatsApp",
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2422HE%2024%22%20Monitor%20%E2%80%93%20USB%20Type-C%20%E2%80%94%20KES%2015%2C000"
+    },
+    {
       "url": "/shop/monitors/hp-23-inch-edge-monitor/",
       "brand_slug": "hp",
       "stock": "in_stock",
       "badge_class": "badge--in-stock",
       "badge_label": "In Stock",
       "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
-      "alt": "HP 23 inch Edge monitor, front view",
-      "name": "HP 23\" Edge Monitor",
+      "alt": "HP E233 23-inch frameless monitor, front view",
+      "name": "HP E233 23\" Frameless Monitor – Full HD 1080p",
       "tags": [
-        "HP",
         "23 Inch",
-        "Monitor"
+        "Frameless",
+        "Full HD"
       ],
       "price": "12,000",
       "cta_class": "btn--whatsapp",
       "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20E233%2023%22%20Frameless%20Monitor%20%E2%80%93%20Full%20HD%201080p%20%E2%80%94%20KES%2012%2C000"
     },
     {
       "brand_slug": "asus",
@@ -159,100 +235,6 @@
       "cta_label": "Order on WhatsApp",
       "cta_class": "btn--whatsapp",
       "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
-    },
-    {
-      "url": "/shop/monitors/arzopa-s1-table-portable-monitor-15-6/",
-      "brand_slug": "arzopa",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/arzopa-s1-table-portable-monitor-15-6.webp",
-      "alt": "ARZOPA S1 Table 15.6\" Portable Monitor, front view",
-      "name": "ARZOPA S1 Table 15.6\" Portable Monitor",
-      "tags": [
-        "15.6\"",
-        "Full HD",
-        "IPS"
-      ],
-      "price": "23,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20S1%20Table%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
-    },
-    {
-      "url": "/shop/monitors/arzopa-z3fc-portable-monitor-16-1/",
-      "brand_slug": "arzopa",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/arzopa-z3fc-portable-monitor-16-1.webp",
-      "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, front view",
-      "name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
-      "tags": [
-        "16.1\"",
-        "2.5K",
-        "180Hz"
-      ],
-      "price": "30,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%20%E2%80%94%20KES%2030%2C000"
-    },
-    {
-      "url": "/shop/monitors/v2com-p4-portable-monitor-15-6/",
-      "brand_slug": "v2com",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/v2com-p4-portable-monitor-15-6.webp",
-      "alt": "V2COM P4 15.6\" Portable Monitor, front view",
-      "name": "V2COM P4 15.6\" Portable Monitor",
-      "tags": [
-        "15.6\"",
-        "Full HD",
-        "IPS"
-      ],
-      "price": "23,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20P4%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
-    },
-    {
-      "url": "/shop/monitors/v2com-tc2-touchscreen-portable-monitor-15-6/",
-      "brand_slug": "v2com",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/v2com-tc2-touchscreen-portable-monitor-15-6.webp",
-      "alt": "V2COM TC2 15.6\" Touchscreen Portable Monitor, front view",
-      "name": "V2COM TC2 15.6\" Touchscreen Portable Monitor",
-      "tags": [
-        "15.6\"",
-        "Touchscreen",
-        "Full HD"
-      ],
-      "price": "29,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20TC2%2015.6%22%20Touchscreen%20Portable%20Monitor%20%E2%80%94%20KES%2029%2C000"
-    },
-    {
-      "url": "/shop/monitors/v2com-s6-triple-screen-extender-15-6/",
-      "brand_slug": "v2com",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/v2com-s6-triple-screen-extender-15-6.webp",
-      "alt": "V2COM S6 15.6\" Triple Screen Extender, front view",
-      "name": "V2COM S6 15.6\" Triple Screen Extender",
-      "tags": [
-        "Triple Screen",
-        "15.6\""
-      ],
-      "price": "50,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000"
     }
   ]
 }

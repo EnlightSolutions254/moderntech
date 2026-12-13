@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkVision P24h-2L 24 Inch 2K USB-C Monitor (Boxed) | Price in Kenya | Zanatechnologies",
+  "description": "Boxed Lenovo ThinkVision P24h-2L 24-inch 2K (QHD) monitor with USB Type-C. KES 16,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo P24h-2L 24\" 2K USB-C Monitor (Boxed) | Zanatechnologies",
+  "description": "24-inch, 2K resolution, USB Type-C port, boxed. KES 16,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed/",
+  "name": "Lenovo ThinkVision P24h-2L 24\" 2K Monitor – USB Type-C, Boxed",
+  "full_name": "Lenovo ThinkVision P24h-2L 24-inch 2K (QHD) Monitor with USB Type-C (Boxed)",
+  "sku": "MON-LENOVO-P24H-2L",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "16,000",
+  "price_raw": "16000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed.webp",
+    "alt": "Lenovo ThinkVision P24h-2L 24-inch 2K monitor, boxed"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed-alt.webp",
+    "alt": "Lenovo ThinkVision P24h-2L monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Boxed"
+   }
+  ],
+  "description": "Boxed Lenovo ThinkVision P24h-2L 24-inch monitor with sharp 2K (QHD) resolution and a USB Type-C port for connecting modern laptops. Great for design, spreadsheets and multitasking. Message us on WhatsApp to confirm what is in the box before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20P24h-2L%2024%22%202K%20Monitor%20%E2%80%93%20USB%20Type-C%2C%20Boxed%20(SKU%3A%20MON-LENOVO-P24H-2L)%20%E2%80%94%20KES%2016%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lenovo%20P24h-2L%20USB-C%20monitor%20work%20with%20my%20laptop%3F%20My%20laptop%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkVision P24h-2L"
+   },
+   {
+    "label": "Screen Size",
+    "value": "24 inches"
+   },
+   {
+    "label": "Resolution",
+    "value": "2K (QHD)"
+   },
+   {
+    "label": "Ports",
+    "value": "USB Type-C"
+   },
+   {
+    "label": "Condition",
+    "value": "Boxed"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+    "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+    "alt": "Dell OptiPlex 3060 desktop computer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+    "tags": [
+     "Core i3 8th Gen",
+     "8GB RAM",
+     "500GB"
+    ],
+    "price": "16,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a boxed Lenovo ThinkVision P24h-2L 24-inch monitor with 2K (QHD) resolution and a USB Type-C port."
+  },
+  {
+   "question": "Can I connect my laptop with one USB-C cable?",
+   "answer": "The P24h-2L has a USB Type-C port. Tell us your laptop model on WhatsApp and we'll confirm it supports display over USB-C."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

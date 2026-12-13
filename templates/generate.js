@@ -266,7 +266,10 @@ function generatePdp(dataFile) {
 function loadAllPdpPages() {
   return fs.readdirSync(DATA_DIR)
     .filter(f => f.endsWith('.pdp.json'))
-    .map(f => loadJson(path.join(DATA_DIR, f)));
+    .map(f => loadJson(path.join(DATA_DIR, f)))
+    // "hidden": true keeps a product off brand pages, search and related
+    // links until it is ready (e.g. photos still missing).
+    .filter(p => !p.hidden);
 }
 
 function stockInfoFromBadges(badges) {

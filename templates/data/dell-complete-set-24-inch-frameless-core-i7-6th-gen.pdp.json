@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "Dell Complete Desktop Set Core i7 6th Gen + 24 Inch Frameless Monitor | Price in Kenya | Zanatechnologies",
+  "description": "Dell complete desktop set: Core i7 6th Gen, 8GB RAM, 500GB HDD with a 24-inch frameless monitor and all accessories. KSh 29,000. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Dell Complete Set – Core i7 6th Gen + 24\" Frameless | Zanatechnologies",
+  "description": "Core i7 6th Gen, 8GB / 500GB HDD, 24-inch frameless monitor, all accessories. KSh 29,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
+  "name": "Dell Complete Desktop Set – Core i7 6th Gen, 8GB / 500GB HDD + 24\" Frameless Monitor",
+  "full_name": "Dell Complete Desktop Set — Intel Core i7 6th Gen, 8GB RAM, 500GB HDD with 24-inch Frameless Monitor and Accessories",
+  "sku": "SET-DELL-I7-6G-24-FRAMELESS",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "29,000",
+  "price_raw": "29000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/dell-complete-set-24-inch-frameless-core-i7-6th-gen.webp",
+    "alt": "Dell desktop with 24-inch frameless monitor, complete set"
+   },
+   {
+    "src": "assets/images/products/dell-complete-set-24-inch-frameless-core-i7-6th-gen-alt.webp",
+    "alt": "Dell Core i7 desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dell complete desktop set: Dell desktop with an Intel Core i7 6th Gen processor, 8GB RAM and a 500GB HDD, paired with a 24-inch frameless monitor, with all accessories included. Ready to set up for office or home use. KES 29,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Complete%20Desktop%20Set%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%2024%22%20Frameless%20Monitor%20(SKU%3A%20SET-DELL-I7-6G-24-FRAMELESS)%20%E2%80%94%20KES%2029%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Core%20i7%206th%20Gen%20%2B%2024-inch%20frameless%20complete%20set%3F",
+  "specs": [
+   {
+    "label": "CPU Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (6th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Monitor",
+    "value": "24-inch frameless"
+   },
+   {
+    "label": "Includes",
+    "value": "All accessories"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "A Dell desktop with an Intel Core i7 6th Gen processor, 8GB RAM and a 500GB HDD, a 24-inch frameless monitor, and all accessories. Ask us on WhatsApp to confirm the exact items."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

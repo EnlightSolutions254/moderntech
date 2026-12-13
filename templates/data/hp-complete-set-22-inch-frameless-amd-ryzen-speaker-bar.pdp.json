@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "title": "HP Complete Desktop Set AMD Ryzen 3 / Ryzen 5 + 22 Inch Frameless Monitor | Price in Kenya | Zanatechnologies",
+  "description": "HP complete set with 22-inch frameless monitor and HP speaker bar. Ryzen 3 2200G KSh 33,000 or Ryzen 5 2400G KSh 36,000, 8GB / 500GB HDD. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP Complete Set – AMD Ryzen + 22\" Frameless + Speaker Bar | Zanatechnologies",
+  "description": "Ryzen 3 2200G KSh 33,000 · Ryzen 5 2400G KSh 36,000. 8GB / 500GB HDD, 22-inch frameless monitor, HP speaker bar."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar/",
+  "name": "HP Complete Desktop Set – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD + 22\" Frameless Monitor & Speaker Bar",
+  "full_name": "HP Complete Desktop Set — AMD Ryzen 3 2200G or Ryzen 5 2400G, 8GB RAM, 500GB HDD with 22-inch Frameless Monitor and HP Speaker Bar",
+  "sku": "SET-HP-RYZEN-22-FRAMELESS-SPK",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "33,000",
+  "price_raw": "33000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+    "alt": "HP desktop with 22-inch frameless monitor and speaker bar, complete set"
+   },
+   {
+    "src": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar-alt.webp",
+    "alt": "HP AMD Ryzen desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP complete desktop set with a 22-inch frameless monitor and an HP speaker bar. Choose AMD Ryzen 3 2200G at KES 33,000 or AMD Ryzen 5 2400G at KES 36,000, both with 8GB RAM and a 500GB HDD. In stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20Complete%20Set%20(SKU%3A%20SET-HP-RYZEN-22-FRAMELESS-SPK)%20%E2%80%94%20please%20confirm%3A%20Ryzen%203%202200G%20(KES%2033%2C000)%20or%20Ryzen%205%202400G%20(KES%2036%2C000)",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20AMD%20Ryzen%20complete%20set%20with%20the%2022-inch%20monitor%20and%20speaker%20bar%3F",
+  "specs": [
+   {
+    "label": "CPU Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD Ryzen 3 2200G (KES 33,000) or Ryzen 5 2400G (KES 36,000)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Monitor",
+    "value": "22-inch frameless"
+   },
+   {
+    "label": "Includes",
+    "value": "HP speaker bar"
+   }
+  ],
+  "compatible_models": [],
+  "related": [],
+  "part_options": [
+   {
+    "label": "Ryzen 3 2200G",
+    "name": "AMD Ryzen 3 2200G, 8GB / 500GB HDD",
+    "description": "HP desktop with AMD Ryzen 3 2200G, 8GB RAM and 500GB HDD, plus 22-inch frameless monitor and HP speaker bar.",
+    "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+    "alt": "HP complete set with AMD Ryzen 3 2200G",
+    "price": "33,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Complete%20Set%20with%20AMD%20Ryzen%203%202200G%2C%208GB%2F500GB%2C%2022-inch%20frameless%20monitor%20%2B%20speaker%20bar%20%E2%80%94%20KES%2033%2C000"
+   },
+   {
+    "label": "Ryzen 5 2400G",
+    "name": "AMD Ryzen 5 2400G, 8GB / 500GB HDD",
+    "description": "HP desktop with AMD Ryzen 5 2400G, 8GB RAM and 500GB HDD, plus 22-inch frameless monitor and HP speaker bar.",
+    "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+    "alt": "HP complete set with AMD Ryzen 5 2400G",
+    "price": "36,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Complete%20Set%20with%20AMD%20Ryzen%205%202400G%2C%208GB%2F500GB%2C%2022-inch%20frameless%20monitor%20%2B%20speaker%20bar%20%E2%80%94%20KES%2036%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "An HP desktop with 8GB RAM and a 500GB HDD, a 22-inch frameless monitor and an HP speaker bar. Choose AMD Ryzen 3 2200G (KES 33,000) or AMD Ryzen 5 2400G (KES 36,000)."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}
