@@ -664,6 +664,26 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G3%20%E2%80%93%20Core%20i5%206th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2026%2C500"
+  },
+  {
+   "url": "/shop/laptops/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New",
+   "image": "assets/images/products/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb.webp",
+   "alt": "HP HyperX OMEN 15 gaming laptop, open view",
+   "name": "HP HyperX OMEN 15 – Core Ultra 7, 16GB / 1TB SSD, RTX 5060 8GB",
+   "tags": [
+    "Core Ultra 7",
+    "RTX 5060 8GB",
+    "16GB RAM",
+    "1TB SSD"
+   ],
+   "price": "235,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20HyperX%20OMEN%2015%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20RTX%205060%208GB%20%E2%80%94%20KES%20235%2C000"
   }
  ]
 }

@@ -97,45 +97,7 @@
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000"
    }
   ],
-  "accessories.category.json": [
-   {
-    "url": "/shop/accessories/hp-gt53xl-black-ink/",
-    "brand_slug": "hp",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/hp-gt53xl-black-ink.webp",
-    "alt": "HP GT53XL Black Ink, front view",
-    "name": "HP GT53XL Black Ink",
-    "tags": [
-     "Black",
-     "GT53XL"
-    ],
-    "price": "2,100",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT53XL%20Black%20Ink%20%E2%80%94%20KES%202%2C100"
-   },
-   {
-    "url": "/shop/accessories/hp-gt52-colour-ink/",
-    "brand_slug": "hp",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/hp-gt52-colour-ink.webp",
-    "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), front view",
-    "name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
-    "tags": [
-     "Cyan",
-     "Yellow",
-     "Magenta"
-    ],
-    "price": "1,900",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%20%E2%80%94%20KES%201%2C900"
-   }
-  ],
+  "accessories.category.json": [],
   "laptops.category.json": [
    {
     "url": "/shop/laptops/nec-chromebook-intel-celeron-4gb-32gb/",

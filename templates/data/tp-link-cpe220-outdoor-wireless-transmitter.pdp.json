@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "title": "TP-Link CPE220 Outdoor Wireless Transmitter | Price in Kenya | Zanatechnologies",
+  "description": "TP-Link CPE220 outdoor wireless transmitter (CPE) for point-to-point Wi-Fi links. KES 8,800. Plenty in stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "TP-Link CPE220 Outdoor Wireless Transmitter | Zanatechnologies",
+  "description": "TP-Link CPE220 outdoor wireless transmitter. KES 8,800. Plenty in stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/tp-link-cpe220-outdoor-wireless-transmitter/",
+  "name": "TP-Link CPE220 Outdoor Wireless Transmitter",
+  "full_name": "TP-Link CPE220 Outdoor Wireless CPE Transmitter for Point-to-Point Links",
+  "sku": "NET-TPLINK-CPE220",
+  "brand_name": "TP-Link",
+  "brand_slug": "tp-link",
+  "price": "8,800",
+  "price_raw": "8800",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "wireless transmitter",
+  "type_label_cap": "Wireless Transmitter",
+  "images": [
+   {
+    "src": "assets/images/products/tp-link-cpe220-outdoor-wireless-transmitter.webp",
+    "alt": "TP-Link CPE220 outdoor wireless transmitter, front view"
+   },
+   {
+    "src": "assets/images/products/tp-link-cpe220-outdoor-wireless-transmitter-alt.webp",
+    "alt": "TP-Link CPE220 outdoor wireless transmitter, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "TP-Link CPE220 outdoor wireless transmitter (CPE). Mount it outdoors to beam internet from one building to another without running cables: link a gate house, a second office, a hostel block or outdoor CCTV to your main network. New stock, plenty available. KES 8,800, delivery countrywide. Message us on WhatsApp to plan your link before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20TP-Link%20CPE220%20Outdoor%20Wireless%20Transmitter%20%E2%80%94%20KES%208%2C800",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20link%20two%20buildings%20with%20the%20TP-Link%20CPE220.%20The%20distance%20is%20about%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "TP-Link"
+   },
+   {
+    "label": "Model",
+    "value": "CPE220"
+   },
+   {
+    "label": "Type",
+    "value": "Outdoor wireless CPE / transmitter"
+   },
+   {
+    "label": "Use",
+    "value": "Point-to-point and point-to-multipoint wireless links"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/cat6-outdoor-network-cable/",
+    "image": "assets/images/products/cat6-outdoor-network-cable.webp",
+    "alt": "Cat6 Outdoor Network Cable, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Cat6 Outdoor Network Cable",
+    "tags": [
+     "Cat6",
+     "Outdoor"
+    ],
+    "price": "8,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Outdoor%20Network%20Cable%20%E2%80%94%20KES%208%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Wireless Transmitter Questions",
+ "faqs": [
+  {
+   "question": "How many do I need?",
+   "answer": "A point-to-point link uses two units, one at each end. Tell us your setup on WhatsApp and we'll confirm what you need."
+  },
+  {
+   "question": "Is the price per unit?",
+   "answer": "Message us on WhatsApp and we'll confirm the price per unit or per pair before you order."
+  },
+  {
+   "question": "Can you help with installation?",
+   "answer": "Ask us on WhatsApp and we'll advise on mounting and setup for your site."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

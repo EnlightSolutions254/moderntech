@@ -1559,6 +1559,97 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-gt53xl-black-ink/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gt53xl-black-ink.webp",
+   "alt": "HP GT53XL Black Ink, front view",
+   "name": "HP GT53XL Black Ink",
+   "tags": [
+    "Black",
+    "GT53XL"
+   ],
+   "price": "2,100",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT53XL%20Black%20Ink%20%E2%80%94%20KES%202%2C100"
+  },
+  {
+   "url": "/shop/accessories/hp-gt52-colour-ink/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gt52-colour-ink.webp",
+   "alt": "HP GT52 Colour Ink (Cyan / Yellow / Magenta), front view",
+   "name": "HP GT52 Colour Ink (Cyan / Yellow / Magenta)",
+   "tags": [
+    "Cyan",
+    "Yellow",
+    "Magenta"
+   ],
+   "price": "1,900",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GT52%20Colour%20Ink%20(Cyan%20%2F%20Yellow%20%2F%20Magenta)%20%E2%80%94%20KES%201%2C900"
+  },
+  {
+   "url": "/shop/accessories/cat6-indoor-network-cable/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/cat6-indoor-network-cable.webp",
+   "alt": "Cat6 Indoor Network Cable, front view",
+   "name": "Cat6 Indoor Network Cable",
+   "tags": [
+    "Cat6",
+    "Indoor"
+   ],
+   "price": "7,200",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Indoor%20Network%20Cable%20%E2%80%94%20KES%207%2C200"
+  },
+  {
+   "url": "/shop/accessories/cat6-outdoor-network-cable/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/cat6-outdoor-network-cable.webp",
+   "alt": "Cat6 Outdoor Network Cable, front view",
+   "name": "Cat6 Outdoor Network Cable",
+   "tags": [
+    "Cat6",
+    "Outdoor"
+   ],
+   "price": "8,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Outdoor%20Network%20Cable%20%E2%80%94%20KES%208%2C500"
+  },
+  {
+   "url": "/shop/accessories/tp-link-cpe220-outdoor-wireless-transmitter/",
+   "brand_slug": "tp-link",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/tp-link-cpe220-outdoor-wireless-transmitter.webp",
+   "alt": "TP-Link CPE220 outdoor wireless transmitter, front view",
+   "name": "TP-Link CPE220 Outdoor Wireless Transmitter",
+   "tags": [
+    "Outdoor",
+    "Point-to-Point"
+   ],
+   "price": "8,800",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20TP-Link%20CPE220%20Outdoor%20Wireless%20Transmitter%20%E2%80%94%20KES%208%2C800"
   }
  ]
 }

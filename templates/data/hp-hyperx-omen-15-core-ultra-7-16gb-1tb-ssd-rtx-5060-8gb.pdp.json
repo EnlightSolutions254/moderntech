@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "HP HyperX OMEN 15 Core Ultra 7 16GB 1TB SSD RTX 5060 Gaming Laptop | Price in Kenya | Zanatechnologies",
+  "description": "New HP HyperX OMEN 15 gaming laptop: Intel Core Ultra 7, 16GB RAM, 1TB SSD, 15.3-inch display, NVIDIA GeForce RTX 5060 8GB. KSh 235,000. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP HyperX OMEN 15 – Core Ultra 7, 16GB / 1TB SSD, RTX 5060 8GB | Zanatechnologies",
+  "description": "New gaming laptop: Core Ultra 7, 16GB RAM, 1TB SSD, RTX 5060 8GB, 15.3-inch. KSh 235,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb/",
+  "name": "HP HyperX OMEN 15 – Core Ultra 7, 16GB / 1TB SSD, RTX 5060 8GB",
+  "full_name": "HP HyperX OMEN 15 Gaming Laptop — Intel Core Ultra 7, 16GB RAM, 1TB SSD, 15.3-inch, NVIDIA GeForce RTX 5060 8GB",
+  "sku": "LAPTOP-HP-HYPERX-OMEN-15-ULTRA7-16GB-1TB-RTX5060",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "235,000",
+  "price_raw": "235000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP HyperX OMEN 15 gaming laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb-alt.webp",
+    "alt": "HP HyperX OMEN 15 gaming laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New"
+   }
+  ],
+  "description": "New in town: the HP HyperX OMEN 15 gaming laptop. An Intel Core Ultra 7 processor and NVIDIA GeForce RTX 5060 graphics with 8GB of dedicated memory handle modern games, video editing, 3D work and AI tasks, with 16GB of RAM and a roomy 1TB SSD on a 15.3-inch display. Message us on WhatsApp to confirm what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20HyperX%20OMEN%2015%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20RTX%205060%208GB%20%28SKU%3A%20LAPTOP-HP-HYPERX-OMEN-15-ULTRA7-16GB-1TB-RTX5060%29%20%E2%80%94%20KES%20235%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20HyperX%20OMEN%2015%2C%20Core%20Ultra%207%20RTX%205060%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "HyperX OMEN 15"
+   },
+   {
+    "label": "Condition",
+    "value": "New"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core Ultra 7"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA GeForce RTX 5060 (8GB)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "1TB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "15.3 inches"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": []
+ },
+ "faq_heading": "Gaming Laptop Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a new HP HyperX OMEN 15 with an Intel Core Ultra 7 processor, NVIDIA GeForce RTX 5060 8GB graphics, 16GB of RAM, a 1TB SSD and a 15.3-inch display."
+  },
+  {
+   "question": "Is it good for gaming and editing?",
+   "answer": "Yes. The RTX 5060 with 8GB of dedicated memory runs modern games and speeds up video editing, 3D rendering and AI work."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

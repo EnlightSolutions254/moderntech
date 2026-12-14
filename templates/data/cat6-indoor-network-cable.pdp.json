@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "title": "Cat6 Indoor Network Cable | Price in Kenya | Zanatechnologies",
+  "description": "Cat6 Indoor Network Cable for networking and CCTV. KES 7,200. Plenty in stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Cat6 Indoor Network Cable | Zanatechnologies",
+  "description": "Cat6 Indoor Network Cable. KES 7,200. Plenty in stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/cat6-indoor-network-cable/",
+  "name": "Cat6 Indoor Network Cable",
+  "full_name": "Cat6 Indoor Ethernet Network Cable",
+  "sku": "NET-CAT6-INDOOR",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "7,200",
+  "price_raw": "7200",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "network cable",
+  "type_label_cap": "Network Cable",
+  "images": [
+   {
+    "src": "assets/images/products/cat6-indoor-network-cable.webp",
+    "alt": "Cat6 Indoor Network Cable, front view"
+   },
+   {
+    "src": "assets/images/products/cat6-indoor-network-cable-alt.webp",
+    "alt": "Cat6 Indoor Network Cable, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Cat6 indoor network (Ethernet) cable for wiring offices, homes, cyber cafés and CCTV systems inside buildings. Supports fast, stable Gigabit networking. Plenty in stock. KES 7,200, delivery countrywide. Message us on WhatsApp to confirm the length before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Indoor%20Network%20Cable%20%E2%80%94%20KES%207%2C200",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Cat6%20Indoor%20Network%20Cable%3F%20What%20length%20is%20it%3F",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Cat6 Ethernet network cable"
+   },
+   {
+    "label": "Use",
+    "value": "Indoor"
+   },
+   {
+    "label": "Speed",
+    "value": "Gigabit networking"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/cat6-outdoor-network-cable/",
+    "image": "assets/images/products/cat6-outdoor-network-cable.webp",
+    "alt": "Cat6 Outdoor Network Cable, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Cat6 Outdoor Network Cable",
+    "tags": [
+     "Cat6",
+     "Outdoor"
+    ],
+    "price": "8,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Outdoor%20Network%20Cable%20%E2%80%94%20KES%208%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Network Cable Questions",
+ "faqs": [
+  {
+   "question": "What length is it?",
+   "answer": "Message us on WhatsApp and we'll confirm the length of the roll or box before you order."
+  },
+  {
+   "question": "Indoor or outdoor — which do I need?",
+   "answer": "Use indoor cable inside buildings. Use outdoor cable for any run exposed to sun or rain, such as between buildings or to outdoor CCTV cameras."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}
