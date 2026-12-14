@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "Epson L3250 3-in-1 Ink Tank Printer Open Box | Price in Kenya | Zanatechnologies",
+  "description": "Open box Epson L3250 3-in-1 ink tank printer: print, copy and scan. KES 20,000. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Epson L3250 3-in-1 Ink Tank Printer (Open Box) | Zanatechnologies",
+  "description": "Open box Epson L3250: print, copy, scan. KES 20,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer-open-box/",
+  "name": "Epson L3250 3-in-1 Ink Tank Printer (Open Box)",
+  "full_name": "Epson EcoTank L3250 3-in-1 Ink Tank Printer — Print, Copy, Scan (Open Box)",
+  "sku": "PRN-EPSON-L3250-OPENBOX",
+  "brand_name": "Epson",
+  "brand_slug": "epson",
+  "price": "20,000",
+  "price_raw": "20000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer-open-box.webp",
+    "alt": "Epson L3250 3-in-1 ink tank printer, front view"
+   },
+   {
+    "src": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer-open-box-alt.webp",
+    "alt": "Epson L3250 3-in-1 ink tank printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Open Box"
+   }
+  ],
+  "description": "Open box Epson L3250, a 3-in-1 ink tank printer that prints, copies and scans. Refillable ink tanks keep the cost per page low, making it a good fit for homes, schools, cyber cafés and small offices. Open box means it has been unboxed but is in like-new condition. KES 20,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%28Open%20Box%29%20%E2%80%94%20KES%2020%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20open%20box%20Epson%20L3250%20printer%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Epson"
+   },
+   {
+    "label": "Model",
+    "value": "L3250"
+   },
+   {
+    "label": "Type",
+    "value": "Ink tank printer"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, Copy, Scan"
+   },
+   {
+    "label": "Condition",
+    "value": "Open box"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "What does open box mean?",
+   "answer": "The printer has been taken out of its original box, but it is in like-new condition. Ask us on WhatsApp for more photos or details."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

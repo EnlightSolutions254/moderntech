@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "title": "Deli ET105 A3 Laminator | Price in Kenya | Zanatechnologies",
+  "description": "Deli ET105 A3 Laminator. KES 8,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Deli ET105 A3 Laminator | Zanatechnologies",
+  "description": "Deli ET105 A3 Laminator. KES 8,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/deli-et105-a3-laminator/",
+  "name": "Deli ET105 A3 Laminator",
+  "full_name": "Deli ET105 A3 Laminator",
+  "sku": "OFF-DELI-ET105-A3-LAMINATOR",
+  "brand_name": "Deli",
+  "brand_slug": "deli",
+  "price": "8,500",
+  "price_raw": "8500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laminator",
+  "type_label_cap": "Laminator",
+  "images": [
+   {
+    "src": "assets/images/products/deli-et105-a3-laminator.webp",
+    "alt": "Deli ET105 A3 Laminator, front view"
+   },
+   {
+    "src": "assets/images/products/deli-et105-a3-laminator-alt.webp",
+    "alt": "Deli ET105 A3 Laminator, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Deli ET105 laminator for documents up to A3 size, so you can laminate posters, charts and certificates as well as A4 pages. Protects them from water and wear. KES 8,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20ET105%20A3%20Laminator%20%E2%80%94%20KES%208%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Deli%20ET105%20A3%20Laminator%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Deli"
+   },
+   {
+    "label": "Type",
+    "value": "Laminator"
+   },
+   {
+    "label": "Model",
+    "value": "ET105"
+   },
+   {
+    "label": "Paper size",
+    "value": "Up to A3"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/deli-et106-a4-laminator/",
+    "image": "assets/images/products/deli-et106-a4-laminator.webp",
+    "alt": "Deli ET106 A4 Laminator, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Deli ET106 A4 Laminator",
+    "tags": [
+     "A4"
+    ],
+    "price": "6,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20ET106%20A4%20Laminator%20%E2%80%94%20KES%206%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Laminator Questions",
+ "faqs": [
+  {
+   "question": "Do you sell laminating pouches?",
+   "answer": "Ask us on WhatsApp for the pouch sizes we have in stock."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and what is included."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

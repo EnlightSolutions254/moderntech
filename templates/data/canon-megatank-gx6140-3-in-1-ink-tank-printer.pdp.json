@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "title": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer | Price in Kenya | Zanatechnologies",
+  "description": "Canon MegaTank GX6140: print, scan, copy with duplex, ADF, Wi-Fi and Ethernet. KES 85,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer | Zanatechnologies",
+  "description": "Canon GX6140: 3-in-1, duplex, ADF, Wi-Fi, Ethernet. KES 85,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-megatank-gx6140-3-in-1-ink-tank-printer/",
+  "name": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer",
+  "full_name": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer — Print, Scan, Copy, Duplex, ADF, Wi-Fi",
+  "sku": "PRN-CANON-GX6140",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "85,000",
+  "price_raw": "85000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/canon-megatank-gx6140-3-in-1-ink-tank-printer.webp",
+    "alt": "Canon MegaTank GX6140 ink tank printer, front view"
+   },
+   {
+    "src": "assets/images/products/canon-megatank-gx6140-3-in-1-ink-tank-printer-alt.webp",
+    "alt": "Canon MegaTank GX6140 ink tank printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "The Canon MegaTank GX6140 is a business-class 3-in-1 ink tank printer that prints, scans and copies. Refillable ink tanks keep running costs low, automatic duplex printing saves paper, and the automatic document feeder (ADF) handles multi-page scanning and copying. Connect by USB, Wi-Fi or Ethernet, and print from phones with Canon PRINT or Apple AirPrint. Ideal for busy offices, schools and print shops.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20MegaTank%20GX6140%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2085%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Canon%20MegaTank%20GX6140%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "MegaTank GX6140"
+   },
+   {
+    "label": "Type",
+    "value": "Refillable ink tank printer"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, Scan, Copy"
+   },
+   {
+    "label": "Duplex",
+    "value": "Automatic two-sided printing"
+   },
+   {
+    "label": "ADF",
+    "value": "Yes, for scanning and copying"
+   },
+   {
+    "label": "Connection",
+    "value": "USB, Wi-Fi, Ethernet"
+   },
+   {
+    "label": "Mobile printing",
+    "value": "Canon PRINT, Apple AirPrint"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Can I print from my phone?",
+   "answer": "Yes. It supports the Canon PRINT app and Apple AirPrint over Wi-Fi. It also connects by USB or Ethernet, and we can help you set it up."
+  },
+  {
+   "question": "Can it print on both sides?",
+   "answer": "Yes. It has automatic duplex printing, and its ADF lets you scan and copy multi-page documents without feeding pages one by one."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

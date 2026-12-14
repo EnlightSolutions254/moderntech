@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "title": "HP EliteBook 830 G5 Core i7 8th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Coming soon: HP EliteBook 830 G5 with Core i7 8th Gen, 8GB RAM and 256GB SSD. KSh 35,000. Reserve yours on WhatsApp."
+ },
+ "og": {
+  "title": "HP EliteBook 830 G5 – Core i7 8th Gen, 8GB / 256GB SSD | Zanatechnologies",
+  "description": "Coming soon: Intel Core i7 8th Gen, 8GB RAM, 256GB SSD. KSh 35,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-elitebook-830-g5-core-i7-8th-gen-8gb-256gb-ssd/",
+  "name": "HP EliteBook 830 G5 – Core i7 8th Gen, 8GB / 256GB SSD",
+  "full_name": "HP EliteBook 830 G5 — Intel Core i7 8th Gen, 8GB RAM, 256GB SSD",
+  "sku": "LAPTOP-HP-ELITEBOOK-830-G5-I7-8G-8GB-256GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "35,000",
+  "price_raw": "35000",
+  "schema_availability": "https://schema.org/PreOrder",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-elitebook-830-g5-core-i7-8th-gen-8gb-256gb-ssd.webp",
+    "alt": "HP EliteBook 830 G5 laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-elitebook-830-g5-core-i7-8th-gen-8gb-256gb-ssd-alt.webp",
+    "alt": "HP EliteBook 830 G5 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--low-stock",
+    "label": "Coming Soon"
+   }
+  ],
+  "description": "Coming soon: the HP EliteBook 830 G5, a compact 13.3-inch business laptop with an Intel Core i7 8th Gen processor, 8GB of RAM and a fast 256GB SSD. Message us on WhatsApp to reserve one and we'll let you know as soon as it lands.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20reserve%3A%20HP%20EliteBook%20830%20G5%20%E2%80%93%20Core%20i7%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20LAPTOP-HP-ELITEBOOK-830-G5-I7-8G-8GB-256GB%29%20%E2%80%94%20KES%2035%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20when%20will%20the%20HP%20EliteBook%20830%20G5%2C%20Core%20i7%208th%20Gen%208GB%20%2F%20256GB%20SSD%20be%20available%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "EliteBook 830 G5"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+    "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+    "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Type-C 8-in-1 USB-C Hub",
+    "tags": [
+     "8-in-1",
+     "4K HDMI",
+     "PD Charging",
+     "RJ45 Ethernet"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+   },
+   {
+    "url": "/shop/accessories/laptop-sleeve-up-to-14-inch/",
+    "image": "assets/images/products/laptop-sleeve-up-to-14-inch.webp",
+    "alt": "Black laptop sleeve for laptops up to 14 inches",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Laptop Sleeve (Up to 14 Inch)",
+    "tags": [
+     "Up to 14 Inch",
+     "4 Colours"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Sleeve%20%28Up%20to%2014%20Inch%29%20%E2%80%94%20KES%202%2C500%0AColour%20%28Black%2C%20Jungle%20Green%2C%20Pink%20or%20Gray%29%3A%20"
+   }
+  ]
+ },
+ "faq_heading": "EliteBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP EliteBook 830 G5 with an Intel Core i7 8th generation processor, 8GB of RAM and a 256GB SSD."
+  },
+  {
+   "question": "When will it be available?",
+   "answer": "It is coming soon. Message us on WhatsApp to reserve one and we'll tell you as soon as it arrives."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  }
+ ]
+}

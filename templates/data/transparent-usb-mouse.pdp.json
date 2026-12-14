@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "title": "Transparent USB Mouse | Price in Kenya | Zanatechnologies",
+  "description": "Transparent see-through USB mouse for laptops and desktops. KES 550. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Transparent USB Mouse | Zanatechnologies",
+  "description": "Transparent USB mouse, KES 550. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/transparent-usb-mouse/",
+  "name": "Transparent USB Mouse",
+  "full_name": "Transparent See-Through USB Mouse for Laptops and Desktops",
+  "sku": "ACC-MOUSE-TRANSPARENT-USB",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "550",
+  "price_raw": "550",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "mouse",
+  "type_label_cap": "Mouse",
+  "images": [
+   {
+    "src": "assets/images/products/transparent-usb-mouse.webp",
+    "alt": "Transparent USB mouse, top view"
+   },
+   {
+    "src": "assets/images/products/transparent-usb-mouse-alt.webp",
+    "alt": "Transparent USB mouse, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Transparent USB mouse with a clear see-through shell that shows the parts inside. Plug-and-play on laptops and desktops, no drivers needed. KES 550, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Transparent%20USB%20Mouse%20%E2%80%94%20KES%20550",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Transparent%20USB%20Mouse%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "USB mouse"
+   },
+   {
+    "label": "Design",
+    "value": "Transparent see-through shell"
+   },
+   {
+    "label": "Connection",
+    "value": "USB"
+   },
+   {
+    "label": "Setup",
+    "value": "Plug-and-play, no drivers needed"
+   }
+  ],
+  "compatible_models": [
+   "Laptops and desktops with a free USB port"
+  ],
+  "related": []
+ },
+ "faq_heading": "Mouse Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my laptop?",
+   "answer": "It connects through a standard USB port, so it works with laptops and desktops that have a free USB port. If your laptop only has USB Type-C ports, you will need a USB-C adapter."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

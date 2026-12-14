@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "title": "Wireless Keyboard | Price in Kenya | Zanatechnologies",
+  "description": "Wireless keyboard for laptops, desktops and smart TVs. KES 3,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Wireless Keyboard | Zanatechnologies",
+  "description": "Wireless keyboard, KES 3,500. In stock in Nairobi, order on WhatsApp."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/wireless-keyboard/",
+  "name": "Wireless Keyboard",
+  "full_name": "Wireless Keyboard for Laptops and Desktops",
+  "sku": "ACC-KEYBOARD-WIRELESS",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "3,500",
+  "price_raw": "3500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "keyboard",
+  "type_label_cap": "Keyboard",
+  "images": [
+   {
+    "src": "assets/images/products/wireless-keyboard.webp",
+    "alt": "Wireless keyboard, top view"
+   },
+   {
+    "src": "assets/images/products/wireless-keyboard-alt.webp",
+    "alt": "Wireless keyboard, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Wireless keyboard for laptops and desktops, so you can type from a comfortable distance without a cable on your desk. KES 3,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm the model and connection type before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Keyboard%20%E2%80%94%20KES%203%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Wireless%20Keyboard%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Keyboard"
+   },
+   {
+    "label": "Connection",
+    "value": "Wireless"
+   },
+   {
+    "label": "Works with",
+    "value": "Laptops and desktops (confirm on WhatsApp)"
+   }
+  ],
+  "compatible_models": [
+   "Laptops and desktops"
+  ],
+  "related": []
+ },
+ "faq_heading": "Keyboard Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my computer?",
+   "answer": "It works with most laptops and desktops. Send us your computer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,276 +1,333 @@
 {
-  "meta": {
-    "title": "Monitors for Sale in Nairobi | Desktop & Portable Monitors | Zanatechnologies",
-    "description": "Desktop, portable and triple-screen monitors in stock in Nairobi. Pricing in KES, order on WhatsApp, delivery across Kenya."
+ "meta": {
+  "title": "Monitors for Sale in Nairobi | Desktop & Portable Monitors | Zanatechnologies",
+  "description": "Desktop, portable and triple-screen monitors in stock in Nairobi. Pricing in KES, order on WhatsApp, delivery across Kenya."
+ },
+ "og": {
+  "title": "Monitors | Zanatechnologies",
+  "description": "Desktop, portable and triple-screen monitors. Order on WhatsApp."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors",
+  "name_lower": "monitors",
+  "description": "Desktop, portable and triple-screen monitors in stock in Nairobi, ready for delivery across Kenya.",
+  "result_count": 10
+ },
+ "empty_state": {
+  "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20monitor%20you%20may%20not%20have%20listed."
+ },
+ "technician_cta": {
+  "heading": "Buying for a Business or Repair Shop? Ask About Trade Pricing.",
+  "body": "Bulk orders and trade pricing for repair shops and businesses.",
+  "cta_label": "Chat About Bulk Pricing",
+  "whatsapp_text": "Hi%2C%20I%27m%20interested%20in%20bulk%20pricing%20on%20monitors."
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "Can you confirm the monitor is in stock before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability, the ports and what is included before you order."
   },
-  "og": {
-    "title": "Monitors | Zanatechnologies",
-    "description": "Desktop, portable and triple-screen monitors. Order on WhatsApp."
+  {
+   "question": "Will a portable monitor work with my laptop?",
+   "answer": "Most portable monitors connect by USB-C or mini HDMI. Tell us your laptop model on WhatsApp and we'll confirm it works."
   },
-  "category": {
-    "slug": "monitors",
-    "url": "/shop/monitors/",
-    "name": "Monitors",
-    "name_lower": "monitors",
-    "description": "Desktop, portable and triple-screen monitors in stock in Nairobi, ready for delivery across Kenya.",
-    "result_count": 10
+  {
+   "question": "How long does delivery take?",
+   "answer": "Same-day delivery in Nairobi and 1–2 days to major towns."
   },
-  "empty_state": {
-    "whatsapp_text": "Hi%2C%20I%27m%20looking%20for%20a%20monitor%20you%20may%20not%20have%20listed."
+  {
+   "question": "How can I pay?",
+   "answer": "You can pay by M-Pesa or cash on delivery."
+  }
+ ],
+ "products": [
+  {
+   "url": "/shop/monitors/hp-24-inch-framed-monitor-webcam-speakers/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-24-inch-framed-monitor-webcam-speakers.webp",
+   "alt": "HP 24-inch framed monitor with webcam, front view",
+   "name": "HP 24\" Framed Monitor – Built-in Webcam & Speakers",
+   "tags": [
+    "24 Inch",
+    "Webcam",
+    "Speakers"
+   ],
+   "price": "10,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2024%22%20Framed%20Monitor%20%E2%80%93%20Built-in%20Webcam%20%26%20Speakers%20%E2%80%94%20KES%2010%2C500"
   },
-  "technician_cta": {
-    "heading": "Buying for a Business or Repair Shop? Ask About Trade Pricing.",
-    "body": "Bulk orders and trade pricing for repair shops and businesses.",
-    "cta_label": "Chat About Bulk Pricing",
-    "whatsapp_text": "Hi%2C%20I%27m%20interested%20in%20bulk%20pricing%20on%20monitors."
+  {
+   "url": "/shop/monitors/lenovo-thinkvision-e24-28-24-inch-monitor/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkvision-e24-28-24-inch-monitor.webp",
+   "alt": "Lenovo ThinkVision E24-28 24-inch monitor, front view",
+   "name": "Lenovo ThinkVision E24-28 24\" Monitor – Full HD, Speakers",
+   "tags": [
+    "24 Inch",
+    "Full HD",
+    "60Hz",
+    "Speakers"
+   ],
+   "price": "10,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20E24-28%2024%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Speakers%20%E2%80%94%20KES%2010%2C500"
   },
-  "faq_heading": "Monitor Questions",
-  "faqs": [
-    {
-      "question": "Can you confirm the monitor is in stock before I order?",
-      "answer": "Yes. Message us on WhatsApp and we'll confirm availability, the ports and what is included before you order."
-    },
-    {
-      "question": "Will a portable monitor work with my laptop?",
-      "answer": "Most portable monitors connect by USB-C or mini HDMI. Tell us your laptop model on WhatsApp and we'll confirm it works."
-    },
-    {
-      "question": "How long does delivery take?",
-      "answer": "Same-day delivery in Nairobi and 1–2 days to major towns."
-    },
-    {
-      "question": "How can I pay?",
-      "answer": "You can pay by M-Pesa or cash on delivery."
-    }
-  ],
-  "products": [
-    {
-      "url": "/shop/monitors/hp-24-inch-framed-monitor-webcam-speakers/",
-      "brand_slug": "hp",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hp-24-inch-framed-monitor-webcam-speakers.webp",
-      "alt": "HP 24-inch framed monitor with webcam, front view",
-      "name": "HP 24\" Framed Monitor – Built-in Webcam & Speakers",
-      "tags": [
-        "24 Inch",
-        "Webcam",
-        "Speakers"
-      ],
-      "price": "10,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2024%22%20Framed%20Monitor%20%E2%80%93%20Built-in%20Webcam%20%26%20Speakers%20%E2%80%94%20KES%2010%2C500"
-    },
-    {
-      "url": "/shop/monitors/lenovo-thinkvision-e24-28-24-inch-monitor/",
-      "brand_slug": "lenovo",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/lenovo-thinkvision-e24-28-24-inch-monitor.webp",
-      "alt": "Lenovo ThinkVision E24-28 24-inch monitor, front view",
-      "name": "Lenovo ThinkVision E24-28 24\" Monitor – Full HD, Speakers",
-      "tags": [
-        "24 Inch",
-        "Full HD",
-        "60Hz",
-        "Speakers"
-      ],
-      "price": "10,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20E24-28%2024%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Speakers%20%E2%80%94%20KES%2010%2C500"
-    },
-    {
-      "url": "/shop/monitors/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed/",
-      "brand_slug": "lenovo",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "Boxed",
-      "image": "assets/images/products/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed.webp",
-      "alt": "Lenovo ThinkVision T22i-10 22-inch monitor, boxed",
-      "name": "Lenovo ThinkVision T22i-10 22\" Monitor – Full HD, Boxed",
-      "tags": [
-        "22 Inch",
-        "Full HD",
-        "Boxed"
-      ],
-      "price": "12,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T22i-10%2022%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Boxed%20%E2%80%94%20KES%2012%2C000"
-    },
-    {
-      "url": "/shop/monitors/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed/",
-      "brand_slug": "lenovo",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "Boxed",
-      "image": "assets/images/products/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed.webp",
-      "alt": "Lenovo ThinkVision T24i-30 24-inch monitor, boxed",
-      "name": "Lenovo ThinkVision T24i-30 24\" Monitor – DisplayPort, HDMI & VGA, Boxed",
-      "tags": [
-        "24 Inch",
-        "DP / HDMI / VGA",
-        "Boxed"
-      ],
-      "price": "13,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T24i-30%2024%22%20Monitor%20%E2%80%93%20DisplayPort%2C%20HDMI%20%26%20VGA%2C%20Boxed%20%E2%80%94%20KES%2013%2C500"
-    },
-    {
-      "url": "/shop/monitors/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed/",
-      "brand_slug": "lenovo",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "Boxed",
-      "image": "assets/images/products/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed.webp",
-      "alt": "Lenovo ThinkVision P24h-2L 24-inch 2K monitor, boxed",
-      "name": "Lenovo ThinkVision P24h-2L 24\" 2K Monitor – USB Type-C, Boxed",
-      "tags": [
-        "24 Inch",
-        "2K",
-        "USB-C",
-        "Boxed"
-      ],
-      "price": "16,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20P24h-2L%2024%22%202K%20Monitor%20%E2%80%93%20USB%20Type-C%2C%20Boxed%20%E2%80%94%20KES%2016%2C000"
-    },
-    {
-      "url": "/shop/monitors/dell-p2422he-24-inch-usb-c-monitor/",
-      "brand_slug": "dell",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/dell-p2422he-24-inch-usb-c-monitor.webp",
-      "alt": "Dell P2422HE 24-inch USB-C monitor, front view",
-      "name": "Dell P2422HE 24\" Monitor – USB Type-C",
-      "tags": [
-        "24 Inch",
-        "USB-C"
-      ],
-      "price": "15,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2422HE%2024%22%20Monitor%20%E2%80%93%20USB%20Type-C%20%E2%80%94%20KES%2015%2C000"
-    },
-    {
-      "url": "/shop/monitors/hp-23-inch-edge-monitor/",
-      "brand_slug": "hp",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
-      "alt": "HP E233 23-inch frameless monitor, front view",
-      "name": "HP E233 23\" Frameless Monitor – Full HD 1080p",
-      "tags": [
-        "23 Inch",
-        "Frameless",
-        "Full HD"
-      ],
-      "price": "12,000",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20E233%2023%22%20Frameless%20Monitor%20%E2%80%93%20Full%20HD%201080p%20%E2%80%94%20KES%2012%2C000"
-    },
-    {
-      "brand_slug": "asus",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "url": "/shop/monitors/asus-be249qlb-24-inch-monitor/",
-      "image": "assets/images/products/asus-be249qlb-24-inch-monitor.webp",
-      "alt": "ASUS BE249QLB 24 inch monitor, front view",
-      "name": "ASUS BE249QLB 24\" Monitor – DP / VGA",
-      "tags": [
-        "24\"",
-        "DisplayPort",
-        "VGA"
-      ],
-      "price": "7,500",
-      "cta_label": "Order on WhatsApp",
-      "cta_class": "btn--whatsapp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20BE249QLB%2024%22%20Monitor%20%E2%80%93%20DP%20%2F%20VGA%20%E2%80%94%20KES%207%2C500"
-    },
-    {
-      "brand_slug": "dell",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "url": "/shop/monitors/dell-ultrasharp-u3417w-34-inch-curved-monitor/",
-      "image": "assets/images/products/dell-ultrasharp-u3417w-34-inch-curved-monitor.webp",
-      "alt": "Dell UltraSharp U3417W 34 inch curved ultra-wide monitor, front view",
-      "name": "Dell UltraSharp U3417W 34\" Curved Monitor – QHD Ultra-Wide",
-      "tags": [
-        "34\" Curved",
-        "QHD",
-        "Ultra-Wide"
-      ],
-      "price": "50,000",
-      "cta_label": "Order on WhatsApp",
-      "cta_class": "btn--whatsapp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20UltraSharp%20U3417W%2034%22%20Curved%20Monitor%20%E2%80%93%20QHD%20Ultra-Wide%20%E2%80%94%20KES%2050%2C000"
-    },
-    {
-      "brand_slug": "lg",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "url": "/shop/monitors/lg-24bk550y-24-inch-monitor/",
-      "image": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
-      "alt": "LG 24BK550Y 24 inch monitor, front view",
-      "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
-      "tags": [
-        "24\"",
-        "HDMI",
-        "VGA",
-        "DisplayPort"
-      ],
-      "price": "7,500",
-      "cta_label": "Order on WhatsApp",
-      "cta_class": "btn--whatsapp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
-    },
-    {
-      "url": "/shop/monitors/hp-20-inch-wide-monitor-hdmi/",
-      "brand_slug": "hp",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hp-20-inch-wide-monitor-hdmi.webp",
-      "alt": "HP 20-inch wide monitor, front view",
-      "name": "HP 20\" Wide Monitor – HDMI",
-      "tags": [
-        "20 Inch",
-        "HDMI"
-      ],
-      "price": "7,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2020%22%20Wide%20Monitor%20%E2%80%93%20HDMI%20%E2%80%94%20KES%207%2C500"
-    },
-    {
-      "url": "/shop/monitors/hp-22-inch-edge-to-edge-monitor/",
-      "brand_slug": "hp",
-      "stock": "in_stock",
-      "badge_class": "badge--in-stock",
-      "badge_label": "In Stock",
-      "image": "assets/images/products/hp-22-inch-edge-to-edge-monitor.webp",
-      "alt": "HP 22-inch edge-to-edge monitor, front view",
-      "name": "HP 22\" Edge-to-Edge Monitor",
-      "tags": [
-        "22 Inch",
-        "Frameless"
-      ],
-      "price": "9,500",
-      "cta_class": "btn--whatsapp",
-      "cta_label": "Order on WhatsApp",
-      "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2022%22%20Edge-to-Edge%20Monitor%20%E2%80%94%20KES%209%2C500"
-    }
-  ]
+  {
+   "url": "/shop/monitors/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Boxed",
+   "image": "assets/images/products/lenovo-thinkvision-t22i-10-22-inch-monitor-boxed.webp",
+   "alt": "Lenovo ThinkVision T22i-10 22-inch monitor, boxed",
+   "name": "Lenovo ThinkVision T22i-10 22\" Monitor – Full HD, Boxed",
+   "tags": [
+    "22 Inch",
+    "Full HD",
+    "Boxed"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T22i-10%2022%22%20Monitor%20%E2%80%93%20Full%20HD%2C%20Boxed%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "url": "/shop/monitors/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Boxed",
+   "image": "assets/images/products/lenovo-thinkvision-t24i-30-24-inch-monitor-boxed.webp",
+   "alt": "Lenovo ThinkVision T24i-30 24-inch monitor, boxed",
+   "name": "Lenovo ThinkVision T24i-30 24\" Monitor – DisplayPort, HDMI & VGA, Boxed",
+   "tags": [
+    "24 Inch",
+    "DP / HDMI / VGA",
+    "Boxed"
+   ],
+   "price": "13,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20T24i-30%2024%22%20Monitor%20%E2%80%93%20DisplayPort%2C%20HDMI%20%26%20VGA%2C%20Boxed%20%E2%80%94%20KES%2013%2C500"
+  },
+  {
+   "url": "/shop/monitors/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Boxed",
+   "image": "assets/images/products/lenovo-thinkvision-p24h-2l-24-inch-2k-usb-c-monitor-boxed.webp",
+   "alt": "Lenovo ThinkVision P24h-2L 24-inch 2K monitor, boxed",
+   "name": "Lenovo ThinkVision P24h-2L 24\" 2K Monitor – USB Type-C, Boxed",
+   "tags": [
+    "24 Inch",
+    "2K",
+    "USB-C",
+    "Boxed"
+   ],
+   "price": "16,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkVision%20P24h-2L%2024%22%202K%20Monitor%20%E2%80%93%20USB%20Type-C%2C%20Boxed%20%E2%80%94%20KES%2016%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-p2422he-24-inch-usb-c-monitor/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-p2422he-24-inch-usb-c-monitor.webp",
+   "alt": "Dell P2422HE 24-inch USB-C monitor, front view",
+   "name": "Dell P2422HE 24\" Monitor – USB Type-C",
+   "tags": [
+    "24 Inch",
+    "USB-C"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2422HE%2024%22%20Monitor%20%E2%80%93%20USB%20Type-C%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-23-inch-edge-monitor/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+   "alt": "HP E233 23-inch frameless monitor, front view",
+   "name": "HP E233 23\" Frameless Monitor – Full HD 1080p",
+   "tags": [
+    "23 Inch",
+    "Frameless",
+    "Full HD"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20E233%2023%22%20Frameless%20Monitor%20%E2%80%93%20Full%20HD%201080p%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "brand_slug": "asus",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "url": "/shop/monitors/asus-be249qlb-24-inch-monitor/",
+   "image": "assets/images/products/asus-be249qlb-24-inch-monitor.webp",
+   "alt": "ASUS BE249QLB 24 inch monitor, front view",
+   "name": "ASUS BE249QLB 24\" Monitor – DP / VGA",
+   "tags": [
+    "24\"",
+    "DisplayPort",
+    "VGA"
+   ],
+   "price": "7,500",
+   "cta_label": "Order on WhatsApp",
+   "cta_class": "btn--whatsapp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20BE249QLB%2024%22%20Monitor%20%E2%80%93%20DP%20%2F%20VGA%20%E2%80%94%20KES%207%2C500"
+  },
+  {
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "url": "/shop/monitors/dell-ultrasharp-u3417w-34-inch-curved-monitor/",
+   "image": "assets/images/products/dell-ultrasharp-u3417w-34-inch-curved-monitor.webp",
+   "alt": "Dell UltraSharp U3417W 34 inch curved ultra-wide monitor, front view",
+   "name": "Dell UltraSharp U3417W 34\" Curved Monitor – QHD Ultra-Wide",
+   "tags": [
+    "34\" Curved",
+    "QHD",
+    "Ultra-Wide"
+   ],
+   "price": "50,000",
+   "cta_label": "Order on WhatsApp",
+   "cta_class": "btn--whatsapp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20UltraSharp%20U3417W%2034%22%20Curved%20Monitor%20%E2%80%93%20QHD%20Ultra-Wide%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "brand_slug": "lg",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "url": "/shop/monitors/lg-24bk550y-24-inch-monitor/",
+   "image": "assets/images/products/lg-24bk550y-24-inch-monitor.webp",
+   "alt": "LG 24BK550Y 24 inch monitor, front view",
+   "name": "LG 24BK550Y 24\" Monitor – HDMI / VGA / DP",
+   "tags": [
+    "24\"",
+    "HDMI",
+    "VGA",
+    "DisplayPort"
+   ],
+   "price": "7,500",
+   "cta_label": "Order on WhatsApp",
+   "cta_class": "btn--whatsapp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2024BK550Y%2024%22%20Monitor%20%E2%80%93%20HDMI%20%2F%20VGA%20%2F%20DP%20%E2%80%94%20KES%207%2C500"
+  },
+  {
+   "url": "/shop/monitors/hp-20-inch-wide-monitor-hdmi/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-20-inch-wide-monitor-hdmi.webp",
+   "alt": "HP 20-inch wide monitor, front view",
+   "name": "HP 20\" Wide Monitor – HDMI",
+   "tags": [
+    "20 Inch",
+    "HDMI"
+   ],
+   "price": "7,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2020%22%20Wide%20Monitor%20%E2%80%93%20HDMI%20%E2%80%94%20KES%207%2C500"
+  },
+  {
+   "url": "/shop/monitors/hp-22-inch-edge-to-edge-monitor/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-22-inch-edge-to-edge-monitor.webp",
+   "alt": "HP 22-inch edge-to-edge monitor, front view",
+   "name": "HP 22\" Edge-to-Edge Monitor",
+   "tags": [
+    "22 Inch",
+    "Frameless"
+   ],
+   "price": "9,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2022%22%20Edge-to-Edge%20Monitor%20%E2%80%94%20KES%209%2C500"
+  },
+  {
+   "url": "/shop/monitors/dell-24-inch-wide-monitor/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-24-inch-wide-monitor.webp",
+   "alt": "Dell 24-inch wide monitor, front view",
+   "name": "Dell 24\" Wide Monitor",
+   "tags": [
+    "24\"",
+    "Widescreen"
+   ],
+   "price": "8,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%2024%22%20Wide%20Monitor%20%E2%80%94%20KES%208%2C500"
+  },
+  {
+   "url": "/shop/monitors/jsnovaedge-veon-40-inch-5k-120hz-monitor/",
+   "brand_slug": "jsnovaedge",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/jsnovaedge-veon-40-inch-5k-120hz-monitor.webp",
+   "alt": "JSNovaEdge Veon 40-inch 5K monitor, front view",
+   "name": "JSNovaEdge Veon 40\" 5K Monitor – 120Hz",
+   "tags": [
+    "40\"",
+    "5K",
+    "120Hz",
+    "FreeSync Premium"
+   ],
+   "price": "98,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNovaEdge%20Veon%2040%22%205K%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2098%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-p2719hc-27-inch-edge-monitor/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-p2719hc-27-inch-edge-monitor.webp",
+   "alt": "Dell P2719HC 27-inch edge monitor, front view",
+   "name": "Dell P2719HC 27\" Edge Monitor – Adjustable Stand",
+   "tags": [
+    "27\"",
+    "Edge-to-Edge",
+    "Adjustable Stand"
+   ],
+   "price": "17,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2719HC%2027%22%20Edge%20Monitor%20%E2%80%93%20Adjustable%20Stand%20%E2%80%94%20KES%2017%2C000"
+  }
+ ]
 }

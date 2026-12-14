@@ -99,42 +99,6 @@
   ],
   "accessories.category.json": [
    {
-    "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
-    "brand_slug": "kyocera",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
-    "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view",
-    "name": "Kyocera ECOSYS FS-1025MFP Printer",
-    "tags": [
-     "Multifunction",
-     "Laser"
-    ],
-    "price": "47,000",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000"
-   },
-   {
-    "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
-    "brand_slug": "xmini",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
-    "alt": "Xmini Printer – LAN + USB, front view",
-    "name": "Xmini Printer – LAN + USB",
-    "tags": [
-     "LAN",
-     "USB"
-    ],
-    "price": "7,500",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
-   },
-   {
     "url": "/shop/accessories/hp-gt53xl-black-ink/",
     "brand_slug": "hp",
     "stock": "in_stock",

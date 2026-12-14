@@ -1131,6 +1131,434 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Wired%20Speaker%20Bar%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/transparent-usb-mouse/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/transparent-usb-mouse.webp",
+   "alt": "Transparent USB mouse, top view",
+   "name": "Transparent USB Mouse",
+   "tags": [
+    "Transparent",
+    "USB"
+   ],
+   "price": "550",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Transparent%20USB%20Mouse%20%E2%80%94%20KES%20550"
+  },
+  {
+   "url": "/shop/accessories/wireless-keyboard/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/wireless-keyboard.webp",
+   "alt": "Wireless keyboard, top view",
+   "name": "Wireless Keyboard",
+   "tags": [
+    "Wireless"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Keyboard%20%E2%80%94%20KES%203%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-elitedesk-800-g1-core-i5-4th-gen-4gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitedesk-800-g1-core-i5-4th-gen-4gb-500gb-hdd.webp",
+   "alt": "HP EliteDesk 800 G1 desktop, front view",
+   "name": "HP EliteDesk 800 G1 – Core i5 4th Gen, 4GB / 500GB HDD",
+   "tags": [
+    "Core i5 4th Gen",
+    "4GB RAM",
+    "500GB HDD"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteDesk%20800%20G1%20%E2%80%93%20Core%20i5%204th%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/accessories/wired-handheld-barcode-scanner-with-stand/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/wired-handheld-barcode-scanner-with-stand.webp",
+   "alt": "Wired handheld barcode scanner with stand, front view",
+   "name": "Wired Handheld Barcode Scanner with Stand",
+   "tags": [
+    "Wired",
+    "With Stand"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wired%20Handheld%20Barcode%20Scanner%20with%20Stand%20%E2%80%94%20KES%204%2C500"
+  },
+  {
+   "url": "/shop/accessories/wireless-handheld-barcode-scanner-with-stand/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/wireless-handheld-barcode-scanner-with-stand.webp",
+   "alt": "Wireless handheld barcode scanner with stand, front view",
+   "name": "Wireless Handheld Barcode Scanner with Stand",
+   "tags": [
+    "Wireless",
+    "With Stand"
+   ],
+   "price": "6,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Handheld%20Barcode%20Scanner%20with%20Stand%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/circular-desktop-barcode-scanner/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/circular-desktop-barcode-scanner.webp",
+   "alt": "Circular desktop barcode scanner, front view",
+   "name": "Circular Desktop Barcode Scanner",
+   "tags": [
+    "Table Mount",
+    "Hands-free"
+   ],
+   "price": "8,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Circular%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%208%2C500"
+  },
+  {
+   "url": "/shop/accessories/box-desktop-barcode-scanner/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/box-desktop-barcode-scanner.webp",
+   "alt": "Box-shaped desktop barcode scanner, front view",
+   "name": "Box Desktop Barcode Scanner",
+   "tags": [
+    "Table Mount",
+    "Box Shape",
+    "Hands-free"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Box%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "37,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2037%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "38,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Non-Touch",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "34,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2034%2C000"
+  },
+  {
+   "url": "/shop/accessories/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd.webp",
+   "alt": "Dell all-in-one PC, front view",
+   "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "47,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd.webp",
+   "alt": "Lenovo ThinkCentre M72 mini PC, front view",
+   "name": "Lenovo ThinkCentre M72 Mini PC – Core i5 2nd Gen, 4GB / 500GB HDD",
+   "tags": [
+    "Mini PC",
+    "Core i5 2nd Gen",
+    "4GB RAM",
+    "500GB HDD"
+   ],
+   "price": "10,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M72%20Mini%20PC%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2010%2C500"
+  },
+  {
+   "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer-open-box/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Open Box",
+   "image": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer-open-box.webp",
+   "alt": "Epson L3250 3-in-1 ink tank printer, front view",
+   "name": "Epson L3250 3-in-1 Ink Tank Printer (Open Box)",
+   "tags": [
+    "3-in-1",
+    "Ink Tank",
+    "Open Box"
+   ],
+   "price": "20,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%28Open%20Box%29%20%E2%80%94%20KES%2020%2C000"
+  },
+  {
+   "url": "/shop/accessories/epson-l3350-wireless-3-in-1-ink-tank-printer/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/epson-l3350-wireless-3-in-1-ink-tank-printer.webp",
+   "alt": "Epson L3350 wireless 3-in-1 ink tank printer, front view",
+   "name": "Epson L3350 Wireless 3-in-1 Ink Tank Printer",
+   "tags": [
+    "3-in-1",
+    "Wireless",
+    "Ink Tank"
+   ],
+   "price": "27,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3350%20Wireless%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2027%2C500"
+  },
+  {
+   "url": "/shop/accessories/comb-binding-machine-t314-heavy-duty-450-sheets/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/comb-binding-machine-t314-heavy-duty-450-sheets.webp",
+   "alt": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets, front view",
+   "name": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets",
+   "tags": [
+    "Comb Binding",
+    "Heavy Duty",
+    "450 Sheets"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Comb%20Binding%20Machine%20T314%20%E2%80%93%20Heavy%20Duty%2C%20450%20Sheets%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/comb-binding-machine-3872-steel-15-sheets/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/comb-binding-machine-3872-steel-15-sheets.webp",
+   "alt": "Comb Binding Machine 3872 – Steel, 15 Sheets, front view",
+   "name": "Comb Binding Machine 3872 – Steel, 15 Sheets",
+   "tags": [
+    "Comb Binding",
+    "Steel",
+    "15 Sheets"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Comb%20Binding%20Machine%203872%20%E2%80%93%20Steel%2C%2015%20Sheets%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "url": "/shop/accessories/deli-e8012-a3-metal-paper-trimmer/",
+   "brand_slug": "deli",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/deli-e8012-a3-metal-paper-trimmer.webp",
+   "alt": "Deli E8012 A3 Metal Paper Trimmer, front view",
+   "name": "Deli E8012 A3 Metal Paper Trimmer",
+   "tags": [
+    "A3",
+    "Metal"
+   ],
+   "price": "8,600",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20E8012%20A3%20Metal%20Paper%20Trimmer%20%E2%80%94%20KES%208%2C600"
+  },
+  {
+   "url": "/shop/accessories/deli-a4-a5-paper-trimmer-5-sheets/",
+   "brand_slug": "deli",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/deli-a4-a5-paper-trimmer-5-sheets.webp",
+   "alt": "Deli A4/A5 Paper Trimmer – Cuts up to 5 Sheets, front view",
+   "name": "Deli A4/A5 Paper Trimmer – Cuts up to 5 Sheets",
+   "tags": [
+    "A4 / A5",
+    "5 Sheets"
+   ],
+   "price": "2,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20A4%2FA5%20Paper%20Trimmer%20%E2%80%93%20Cuts%20up%20to%205%20Sheets%20%E2%80%94%20KES%202%2C000"
+  },
+  {
+   "url": "/shop/accessories/deli-et106-a4-laminator/",
+   "brand_slug": "deli",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/deli-et106-a4-laminator.webp",
+   "alt": "Deli ET106 A4 Laminator, front view",
+   "name": "Deli ET106 A4 Laminator",
+   "tags": [
+    "A4"
+   ],
+   "price": "6,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20ET106%20A4%20Laminator%20%E2%80%94%20KES%206%2C000"
+  },
+  {
+   "url": "/shop/accessories/deli-et105-a3-laminator/",
+   "brand_slug": "deli",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/deli-et105-a3-laminator.webp",
+   "alt": "Deli ET105 A3 Laminator, front view",
+   "name": "Deli ET105 A3 Laminator",
+   "tags": [
+    "A3"
+   ],
+   "price": "8,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20ET105%20A3%20Laminator%20%E2%80%94%20KES%208%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-megatank-gx6140-3-in-1-ink-tank-printer/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/canon-megatank-gx6140-3-in-1-ink-tank-printer.webp",
+   "alt": "Canon MegaTank GX6140 ink tank printer, front view",
+   "name": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer",
+   "tags": [
+    "3-in-1",
+    "Duplex",
+    "ADF",
+    "Wi-Fi"
+   ],
+   "price": "85,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20MegaTank%20GX6140%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2085%2C000"
+  },
+  {
+   "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
+   "brand_slug": "kyocera",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
+   "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view",
+   "name": "Kyocera ECOSYS FS-1025MFP Printer",
+   "tags": [
+    "Multifunction",
+    "Laser"
+   ],
+   "price": "47,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000"
+  },
+  {
+   "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
+   "brand_slug": "xmini",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
+   "alt": "Xmini Printer – LAN + USB, front view",
+   "name": "Xmini Printer – LAN + USB",
+   "tags": [
+    "LAN",
+    "USB"
+   ],
+   "price": "7,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
   }
  ]
 }

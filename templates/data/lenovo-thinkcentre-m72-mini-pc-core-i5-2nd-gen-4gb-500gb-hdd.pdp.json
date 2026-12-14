@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre M72 Mini PC Core i5 2nd Gen 4GB 500GB HDD | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre M72 mini PC with Core i5 2nd Gen, 4GB RAM and 500GB HDD. KES 10,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre M72 Mini PC – Core i5 2nd Gen, 4GB / 500GB HDD | Zanatechnologies",
+  "description": "Intel Core i5 2nd Gen, 4GB RAM, 500GB HDD. KES 10,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd/",
+  "name": "Lenovo ThinkCentre M72 Mini PC – Core i5 2nd Gen, 4GB / 500GB HDD",
+  "full_name": "Lenovo ThinkCentre M72 Mini PC — Intel Core i5 2nd Gen, 4GB RAM, 500GB HDD",
+  "sku": "DESKTOP-LENOVO-M72-MINI-I5-2G-4GB-500GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "10,500",
+  "price_raw": "10500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M72 mini PC, front view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd-alt.webp",
+    "alt": "Lenovo ThinkCentre M72 mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre M72 mini PC with an Intel Core i5 2nd Gen processor, 4GB of RAM and a 500GB hard drive. Small enough to fit on any desk, and a budget-friendly choice for office work, school, cyber cafés and POS. Message us on WhatsApp to confirm what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M72%20Mini%20PC%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%28SKU%3A%20DESKTOP-LENOVO-M72-MINI-I5-2G-4GB-500GB%29%20%E2%80%94%20KES%2010%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkCentre%20M72%20mini%20PC%2C%20Core%20i5%202nd%20Gen%204GB%20%2F%20500GB%20HDD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkCentre M72"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (2nd Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "4GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/monitors/hp-23-inch-edge-monitor/",
+    "image": "assets/images/products/hp-23-inch-edge-monitor.webp",
+    "alt": "HP 23 inch Edge monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP 23\" Edge Monitor",
+    "tags": [
+     "HP",
+     "23 Inch",
+     "Monitor"
+    ],
+    "price": "12,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2023%22%20Edge%20Monitor%20%E2%80%94%20KES%2012%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkCentre M72 mini PC with an Intel Core i5 2nd generation processor, 4GB of RAM and a 500GB hard drive (HDD)."
+  },
+  {
+   "question": "Does it come with a monitor, keyboard or mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "title": "Deli E8012 A3 Metal Paper Trimmer | Price in Kenya | Zanatechnologies",
+  "description": "Deli E8012 A3 Metal Paper Trimmer. KES 8,600. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Deli E8012 A3 Metal Paper Trimmer | Zanatechnologies",
+  "description": "Deli E8012 A3 Metal Paper Trimmer. KES 8,600. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/deli-e8012-a3-metal-paper-trimmer/",
+  "name": "Deli E8012 A3 Metal Paper Trimmer",
+  "full_name": "Deli E8012 A3 Metal Paper Trimmer",
+  "sku": "OFF-DELI-E8012-A3-METAL-PAPER-TRIMMER",
+  "brand_name": "Deli",
+  "brand_slug": "deli",
+  "price": "8,600",
+  "price_raw": "8600",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "paper trimmer",
+  "type_label_cap": "Paper Trimmer",
+  "images": [
+   {
+    "src": "assets/images/products/deli-e8012-a3-metal-paper-trimmer.webp",
+    "alt": "Deli E8012 A3 Metal Paper Trimmer, front view"
+   },
+   {
+    "src": "assets/images/products/deli-e8012-a3-metal-paper-trimmer-alt.webp",
+    "alt": "Deli E8012 A3 Metal Paper Trimmer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Deli E8012 metal paper trimmer for cutting paper up to A3 size cleanly and straight. A sturdy trimmer for print shops, schools and offices. KES 8,600, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20E8012%20A3%20Metal%20Paper%20Trimmer%20%E2%80%94%20KES%208%2C600",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Deli%20E8012%20A3%20Metal%20Paper%20Trimmer%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Deli"
+   },
+   {
+    "label": "Type",
+    "value": "Paper trimmer"
+   },
+   {
+    "label": "Model",
+    "value": "E8012"
+   },
+   {
+    "label": "Paper size",
+    "value": "Up to A3"
+   },
+   {
+    "label": "Build",
+    "value": "Metal"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/deli-a4-a5-paper-trimmer-5-sheets/",
+    "image": "assets/images/products/deli-a4-a5-paper-trimmer-5-sheets.webp",
+    "alt": "Deli A4/A5 Paper Trimmer – Cuts up to 5 Sheets, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Deli A4/A5 Paper Trimmer – Cuts up to 5 Sheets",
+    "tags": [
+     "A4 / A5",
+     "5 Sheets"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Deli%20A4%2FA5%20Paper%20Trimmer%20%E2%80%93%20Cuts%20up%20to%205%20Sheets%20%E2%80%94%20KES%202%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Paper Trimmer Questions",
+ "faqs": [
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and what is included."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

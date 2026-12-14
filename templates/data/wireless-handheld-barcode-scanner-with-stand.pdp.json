@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "title": "Wireless Handheld Barcode Scanner with Stand | Price in Kenya | Zanatechnologies",
+  "description": "Wireless handheld barcode scanner with stand for shops, supermarkets and POS systems. KES 6,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Wireless Handheld Barcode Scanner with Stand | Zanatechnologies",
+  "description": "Wireless handheld barcode scanner with stand. KES 6,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/wireless-handheld-barcode-scanner-with-stand/",
+  "name": "Wireless Handheld Barcode Scanner with Stand",
+  "full_name": "Wireless Handheld Barcode Scanner with Stand for POS and Shops",
+  "sku": "ACC-SCANNER-WIRELESS-HANDHELD-STAND",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "6,500",
+  "price_raw": "6500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "barcode scanner",
+  "type_label_cap": "Barcode Scanner",
+  "images": [
+   {
+    "src": "assets/images/products/wireless-handheld-barcode-scanner-with-stand.webp",
+    "alt": "Wireless handheld barcode scanner with stand, front view"
+   },
+   {
+    "src": "assets/images/products/wireless-handheld-barcode-scanner-with-stand-alt.webp",
+    "alt": "Wireless handheld barcode scanner with stand, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Wireless handheld barcode scanner that comes with a stand. No cable, so you can walk to shelves or scan bulky items away from the counter, then rest it on the stand for hands-free scanning. Works with computers and POS systems for faster checkout and stock taking. KES 6,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Handheld%20Barcode%20Scanner%20with%20Stand%20%E2%80%94%20KES%206%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Wireless%20Handheld%20Barcode%20Scanner%20with%20Stand%20work%20with%20my%20system%3F%20My%20POS%20%2F%20computer%20is%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Handheld barcode scanner"
+   },
+   {
+    "label": "Connection",
+    "value": "Wireless"
+   },
+   {
+    "label": "Includes",
+    "value": "Stand for hands-free scanning"
+   },
+   {
+    "label": "Use",
+    "value": "Shops, supermarkets, pharmacies, POS and stock taking"
+   }
+  ],
+  "compatible_models": [
+   "Computers and POS systems (confirm on WhatsApp)"
+  ],
+  "related": []
+ },
+ "faq_heading": "Barcode Scanner Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my POS system?",
+   "answer": "It works with most computers and POS software. Tell us your system on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Can I use it hands-free?",
+   "answer": "Yes. Place it on the stand and scan items by passing them under it, or lift it off to scan by hand."
+  },
+  {
+   "question": "Why choose wireless over wired?",
+   "answer": "Wireless lets you move around the shop or store to scan items on shelves or heavy goods without bringing them to the counter. If you only scan at the till, the wired version is cheaper."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "title": "Epson L3350 Wireless 3-in-1 Ink Tank Printer | Price in Kenya | Zanatechnologies",
+  "description": "Epson L3350 wireless 3-in-1 ink tank printer: print, copy and scan over Wi-Fi. KES 27,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Epson L3350 Wireless 3-in-1 Ink Tank Printer | Zanatechnologies",
+  "description": "Epson L3350 wireless: print, copy, scan. KES 27,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/epson-l3350-wireless-3-in-1-ink-tank-printer/",
+  "name": "Epson L3350 Wireless 3-in-1 Ink Tank Printer",
+  "full_name": "Epson EcoTank L3350 Wireless 3-in-1 Ink Tank Printer — Print, Copy, Scan",
+  "sku": "PRN-EPSON-L3350-WIFI",
+  "brand_name": "Epson",
+  "brand_slug": "epson",
+  "price": "27,500",
+  "price_raw": "27500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/epson-l3350-wireless-3-in-1-ink-tank-printer.webp",
+    "alt": "Epson L3350 wireless 3-in-1 ink tank printer, front view"
+   },
+   {
+    "src": "assets/images/products/epson-l3350-wireless-3-in-1-ink-tank-printer-alt.webp",
+    "alt": "Epson L3350 wireless 3-in-1 ink tank printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "New stock: the Epson L3350, a wireless 3-in-1 ink tank printer that prints, copies and scans. Print from your phone or laptop over Wi-Fi, and save with refillable ink tanks that keep the cost per page low. A good fit for homes, schools, cyber cafés and small offices. KES 27,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3350%20Wireless%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2027%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Epson%20L3350%20wireless%20printer%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Epson"
+   },
+   {
+    "label": "Model",
+    "value": "L3350"
+   },
+   {
+    "label": "Type",
+    "value": "Ink tank printer"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, Copy, Scan"
+   },
+   {
+    "label": "Connection",
+    "value": "Wireless (Wi-Fi)"
+   }
+  ],
+  "compatible_models": [],
+  "related": []
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Can I print from my phone?",
+   "answer": "Yes. It connects over Wi-Fi, so you can print from phones and laptops on the same network. We can help you set it up."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

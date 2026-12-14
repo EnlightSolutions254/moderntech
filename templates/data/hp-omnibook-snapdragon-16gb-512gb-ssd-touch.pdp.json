@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "title": "HP OmniBook Snapdragon 16GB 512GB SSD Touchscreen | Price in Kenya | Zanatechnologies",
+  "description": "HP OmniBook with Snapdragon processor, 16GB RAM, 512GB SSD and touchscreen. KSh 125,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP OmniBook Snapdragon – 16GB / 512GB SSD, Touchscreen | Zanatechnologies",
+  "description": "Snapdragon processor, 16GB RAM, 512GB SSD, touchscreen. KSh 125,000. In stock."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-omnibook-snapdragon-16gb-512gb-ssd-touch/",
+  "name": "HP OmniBook Snapdragon – 16GB / 512GB SSD, Touchscreen",
+  "full_name": "HP OmniBook Laptop — Qualcomm Snapdragon, 16GB RAM, 512GB SSD, Touchscreen",
+  "sku": "LAPTOP-HP-OMNIBOOK-SNAPDRAGON-16GB-512GB-TOUCH",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "125,000",
+  "price_raw": "125000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-omnibook-snapdragon-16gb-512gb-ssd-touch.webp",
+    "alt": "HP OmniBook Snapdragon laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-omnibook-snapdragon-16gb-512gb-ssd-touch-alt.webp",
+    "alt": "HP OmniBook Snapdragon laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP OmniBook powered by a Qualcomm Snapdragon processor, built for long battery life and fast, quiet everyday performance with AI features. It has 16GB of RAM, a 512GB SSD and a touchscreen display. Note: the screen is touch but does not fold into a tablet (not x360). Plenty in stock. Message us on WhatsApp to confirm the exact model before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%20Snapdragon%20%E2%80%93%2016GB%20%2F%20512GB%20SSD%2C%20Touchscreen%20%28SKU%3A%20LAPTOP-HP-OMNIBOOK-SNAPDRAGON-16GB-512GB-TOUCH%29%20%E2%80%94%20KES%20125%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20OmniBook%20Snapdragon%2C%2016GB%20%2F%20512GB%20SSD%20touchscreen%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "OmniBook (Snapdragon)"
+   },
+   {
+    "label": "Processor",
+    "value": "Qualcomm Snapdragon"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "Touchscreen (not x360)"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-omnibook-x-flip-16-core-ultra-7-16gb-1tb-ssd-touch-x360-blue/",
+    "image": "assets/images/products/hp-omnibook-x-flip-16-core-ultra-7-16gb-1tb-ssd-touch-x360-blue.webp",
+    "alt": "HP OmniBook X Flip 16-inch laptop in blue, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New",
+    "name": "HP OmniBook X Flip 16\" – Core Ultra 7, 16GB / 1TB SSD, Touch x360, Blue",
+    "tags": [
+     "Core Ultra 7",
+     "16GB RAM",
+     "1TB SSD",
+     "16\" Touch x360"
+    ],
+    "price": "145,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%20X%20Flip%2016%22%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20Touch%20x360%2C%20Blue%20%E2%80%94%20KES%20145%2C000"
+   }
+  ]
+ },
+ "faq_heading": "OmniBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP OmniBook with a Qualcomm Snapdragon processor, 16GB of RAM, a 512GB SSD and a touchscreen."
+  },
+  {
+   "question": "Does the screen fold into a tablet?",
+   "answer": "No. The screen is touch, but it is not x360, so it works as a normal laptop. For a fold-over 2-in-1, see the HP OmniBook X Flip."
+  },
+  {
+   "question": "Will my apps work on Snapdragon?",
+   "answer": "Most everyday apps run well on Windows on Snapdragon. If you rely on specialised software, tell us on WhatsApp and we'll help you check before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "title": "HP EliteBook 840 G3 Core i5 6th Gen 8GB 256GB SSD Touch | Price in Kenya | Zanatechnologies",
+  "description": "New stock: HP EliteBook 840 G3 touchscreen with Core i5 6th Gen, 8GB RAM and 256GB SSD. KSh 26,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP EliteBook 840 G3 – Core i5 6th Gen, 8GB / 256GB SSD, Touch | Zanatechnologies",
+  "description": "New stock: Intel Core i5 6th Gen, 8GB RAM, 256GB SSD, touchscreen. KSh 26,500."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-elitebook-840-g3-core-i5-6th-gen-8gb-256gb-ssd-touch/",
+  "name": "HP EliteBook 840 G3 – Core i5 6th Gen, 8GB / 256GB SSD, Touch",
+  "full_name": "HP EliteBook 840 G3 — Intel Core i5 6th Gen, 8GB RAM, 256GB SSD, Touchscreen",
+  "sku": "LAPTOP-HP-ELITEBOOK-840-G3-I5-6G-8GB-256GB-TOUCH",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "26,500",
+  "price_raw": "26500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-elitebook-840-g3-core-i5-6th-gen-8gb-256gb-ssd-touch.webp",
+    "alt": "HP EliteBook 840 G3 touchscreen laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-elitebook-840-g3-core-i5-6th-gen-8gb-256gb-ssd-touch-alt.webp",
+    "alt": "HP EliteBook 840 G3 touchscreen laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "New stock: the HP EliteBook 840 G3 touchscreen version, a slim 14-inch business laptop with an Intel Core i5 6th Gen processor, 8GB of RAM and a fast 256GB SSD. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G3%20%E2%80%93%20Core%20i5%206th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20%28SKU%3A%20LAPTOP-HP-ELITEBOOK-840-G3-I5-6G-8GB-256GB-TOUCH%29%20%E2%80%94%20KES%2026%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20EliteBook%20840%20G3%20touch%2C%20Core%20i5%206th%20Gen%208GB%20%2F%20256GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "EliteBook 840 G3"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (6th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "Touchscreen"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-elitebook-840-g3-core-i5-6th-gen-8gb-256gb-ssd/",
+    "image": "assets/images/products/hp-elitebook-840-g3-core-i5-6th-gen-8gb-256gb-ssd.webp",
+    "alt": "HP EliteBook 840 G3 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP EliteBook 840 G3 – Core i5 6th Gen, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 6th Gen",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "25,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G3%20%E2%80%93%20Core%20i5%206th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2025%2C000"
+   },
+   {
+    "url": "/shop/laptops/hp-elitebook-840-g3-core-i7-6th-gen-8gb-256gb-ssd/",
+    "image": "assets/images/products/hp-elitebook-840-g3-core-i7-6th-gen-8gb-256gb-ssd.webp",
+    "alt": "HP EliteBook 840 G3 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP EliteBook 840 G3 – Core i7 6th Gen, 8GB / 256GB SSD",
+    "tags": [
+     "Core i7 6th Gen",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "26,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G3%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2026%2C000"
+   }
+  ]
+ },
+ "faq_heading": "EliteBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP EliteBook 840 G3 with an Intel Core i5 6th generation processor, 8GB of RAM, a 256GB SSD and a touchscreen."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

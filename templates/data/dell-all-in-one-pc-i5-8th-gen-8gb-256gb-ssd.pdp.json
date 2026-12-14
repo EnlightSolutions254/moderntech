@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "title": "Dell All-in-One PC Core i5 8th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Dell all-in-one PC with Core i5 8th Gen, 8GB RAM and 256GB SSD. KES 47,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD | Zanatechnologies",
+  "description": "Intel Core i5 8th Gen, 8GB RAM, 256GB SSD. KES 47,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
+  "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
+  "full_name": "Dell All-in-One PC — Intel Core i5 8th Gen, 8GB RAM, 256GB SSD",
+  "sku": "AIO-DELL-I5-8G-8GB-256GB",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "47,000",
+  "price_raw": "47000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "all-in-one PC",
+  "type_label_cap": "All-in-One PC",
+  "images": [
+   {
+    "src": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd.webp",
+    "alt": "Dell all-in-one PC, front view"
+   },
+   {
+    "src": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd-alt.webp",
+    "alt": "Dell all-in-one PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dell all-in-one PC with the computer built into the display, so there is no separate monitor to buy. It has an Intel Core i5 8th generation processor, 8GB of RAM and a 256GB SSD. Message us on WhatsApp to confirm the exact model, screen size and what is included, such as a keyboard and mouse, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20AIO-DELL-I5-8G-8GB-256GB%29%20%E2%80%94%20KES%2047%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20all-in-one%20PC%2C%20Core%20i5%208th%20Gen%208GB%20%2F%20256GB%20SSD%3F%20Which%20model%20and%20screen%20size%20is%20it%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Type",
+    "value": "All-in-One PC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete all-in-one PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
+    "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch.webp",
+    "alt": "Dell OptiPlex 7440 all-in-one PC, touch, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Touch, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 6th Gen",
+     "Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "38,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+   },
+   {
+    "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
+    "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
+    "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 500GB HDD",
+    "tags": [
+     "Core i5 6th Gen",
+     "Non-Touch",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "34,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2034%2C000"
+   }
+  ]
+ },
+ "faq_heading": "All-in-One PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It has an Intel Core i5 8th generation processor, 8GB of RAM and a 256GB SSD."
+  },
+  {
+   "question": "Which model and screen size is it?",
+   "answer": "Message us on WhatsApp and we'll confirm the exact model, screen size and whether it is touch before you order."
+  },
+  {
+   "question": "Do I need to buy a separate monitor?",
+   "answer": "No. The computer is built into the display. Ask us on WhatsApp if you also need a keyboard or mouse."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

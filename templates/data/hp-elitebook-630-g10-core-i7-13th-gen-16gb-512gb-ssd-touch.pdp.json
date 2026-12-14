@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "title": "HP EliteBook 630 G10 Core i7 13th Gen 16GB 512GB SSD Touch Open Box | Price in Kenya | Zanatechnologies",
+  "description": "Open box HP EliteBook 630 G10 with Core i7 13th Gen, 16GB RAM and 512GB SSD, 13.3\" touchscreen. KSh 95,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP EliteBook 630 G10 – Core i7 13th Gen, 16GB / 512GB SSD, 13.3\" Touch | Zanatechnologies",
+  "description": "Open box: Intel Core i7 13th Gen, 16GB RAM, 512GB SSD, 13.3\" touchscreen. KSh 95,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-elitebook-630-g10-core-i7-13th-gen-16gb-512gb-ssd-touch/",
+  "name": "HP EliteBook 630 G10 – Core i7 13th Gen, 16GB / 512GB SSD, 13.3\" Touch",
+  "full_name": "HP EliteBook 630 G10 (Open Box) — Intel Core i7 13th Gen, 16GB RAM, 512GB SSD, 13.3\" touchscreen",
+  "sku": "LAPTOP-HP-ELITEBOOK-630-G10-I7-13G-16GB-512GB-TOUCH",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "95,000",
+  "price_raw": "95000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-elitebook-630-g10-core-i7-13th-gen-16gb-512gb-ssd-touch.webp",
+    "alt": "HP EliteBook 630 G10 laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-elitebook-630-g10-core-i7-13th-gen-16gb-512gb-ssd-touch-alt.webp",
+    "alt": "HP EliteBook 630 G10 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Open Box"
+   }
+  ],
+  "description": "Open box HP EliteBook 630 G10, a 13.3-inch touchscreen business laptop with a latest-generation Intel Core i7 13th Gen processor, 16GB of RAM and a fast 512GB SSD. Open box means it has been unboxed but is in like-new condition. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20630%20G10%20%E2%80%93%20Core%20i7%2013th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%2013.3%22%20Touch%20%28Open%20Box%2C%20SKU%3A%20LAPTOP-HP-ELITEBOOK-630-G10-I7-13G-16GB-512GB-TOUCH%29%20%E2%80%94%20KES%2095%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20open%20box%20HP%20EliteBook%20630%20G10%2C%20Core%20i7%2013th%20Gen%2016GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "EliteBook 630 G10"
+   },
+   {
+    "label": "Condition",
+    "value": "Open box"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (13th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "13.3\" touchscreen"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-elitebook-840-g10-core-i7-13th-gen-16gb-512gb-ssd/",
+    "image": "assets/images/products/hp-elitebook-840-g10-core-i7-13th-gen-16gb-512gb-ssd.webp",
+    "alt": "HP EliteBook 840 G10 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "Open Box",
+    "name": "HP EliteBook 840 G10 – Core i7 13th Gen, 16GB / 512GB SSD",
+    "tags": [
+     "Core i7 13th Gen",
+     "16GB RAM",
+     "512GB SSD",
+     "Open Box"
+    ],
+    "price": "125,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G10%20%E2%80%93%20Core%20i7%2013th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%28Open%20Box%29%20%E2%80%94%20KES%20125%2C000"
+   },
+   {
+    "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+    "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+    "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Type-C 8-in-1 USB-C Hub",
+    "tags": [
+     "8-in-1",
+     "4K HDMI",
+     "PD Charging",
+     "RJ45 Ethernet"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+   }
+  ]
+ },
+ "faq_heading": "EliteBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP EliteBook 630 G10 with an Intel Core i7 13th generation processor, 16GB of RAM, a 512GB SSD and a 13.3\" touchscreen."
+  },
+  {
+   "question": "What does open box mean?",
+   "answer": "The laptop has been taken out of its original box, but it is in like-new condition. Ask us on WhatsApp for more photos or details."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

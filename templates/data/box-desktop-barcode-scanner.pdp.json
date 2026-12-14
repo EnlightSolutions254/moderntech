@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "title": "Box Desktop Barcode Scanner | Price in Kenya | Zanatechnologies",
+  "description": "Box-shaped table-mount barcode scanner for supermarket and shop checkouts. KES 12,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Box Desktop Barcode Scanner | Zanatechnologies",
+  "description": "Box-shaped table-mount barcode scanner. KES 12,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/box-desktop-barcode-scanner/",
+  "name": "Box Desktop Barcode Scanner",
+  "full_name": "Box-Shaped Table-Mount Desktop Barcode Scanner for POS Checkouts",
+  "sku": "ACC-SCANNER-BOX-DESKTOP",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "12,000",
+  "price_raw": "12000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "barcode scanner",
+  "type_label_cap": "Barcode Scanner",
+  "images": [
+   {
+    "src": "assets/images/products/box-desktop-barcode-scanner.webp",
+    "alt": "Box-shaped desktop barcode scanner, front view"
+   },
+   {
+    "src": "assets/images/products/box-desktop-barcode-scanner-alt.webp",
+    "alt": "Box-shaped desktop barcode scanner, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Box-shaped table-mount barcode scanner that sits on the checkout counter and reads barcodes hands-free as items pass in front of it. A sturdy counter scanner for busy tills in supermarkets, shops and pharmacies. Works with computers and POS systems. KES 12,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Box%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%2012%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Box%20Desktop%20Barcode%20Scanner%20work%20with%20my%20system%3F%20My%20POS%20%2F%20computer%20is%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Desktop (table-mount) barcode scanner"
+   },
+   {
+    "label": "Design",
+    "value": "Box-shaped, sits on the counter"
+   },
+   {
+    "label": "Scanning",
+    "value": "Hands-free"
+   },
+   {
+    "label": "Use",
+    "value": "Supermarkets, shops, pharmacies and POS checkouts"
+   }
+  ],
+  "compatible_models": [
+   "Computers and POS systems (confirm on WhatsApp)"
+  ],
+  "related": []
+ },
+ "faq_heading": "Barcode Scanner Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my POS system?",
+   "answer": "It works with most computers and POS software. Tell us your system on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "How is it different from a handheld scanner?",
+   "answer": "It stays on the counter and scans hands-free, which is faster at a busy till. A handheld scanner is better if you also need to scan items on shelves or bulky goods."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

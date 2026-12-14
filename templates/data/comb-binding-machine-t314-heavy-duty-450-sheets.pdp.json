@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "title": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets | Price in Kenya | Zanatechnologies",
+  "description": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets. KES 23,000. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets | Zanatechnologies",
+  "description": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets. KES 23,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/comb-binding-machine-t314-heavy-duty-450-sheets/",
+  "name": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets",
+  "full_name": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets",
+  "sku": "OFF-COMB-BINDING-MACHINE-T314-HEAVY-DUTY-450",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "23,000",
+  "price_raw": "23000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "binding machine",
+  "type_label_cap": "Binding Machine",
+  "images": [
+   {
+    "src": "assets/images/products/comb-binding-machine-t314-heavy-duty-450-sheets.webp",
+    "alt": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets, front view"
+   },
+   {
+    "src": "assets/images/products/comb-binding-machine-t314-heavy-duty-450-sheets-alt.webp",
+    "alt": "Comb Binding Machine T314 – Heavy Duty, 450 Sheets, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Heavy-duty steel comb binding machine (T314) that binds documents of up to 450 sheets. Built for print shops, cyber cafés, schools and offices that bind reports, proposals and booklets every day. KES 23,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Comb%20Binding%20Machine%20T314%20%E2%80%93%20Heavy%20Duty%2C%20450%20Sheets%20%E2%80%94%20KES%2023%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Comb%20Binding%20Machine%20T314%20%E2%80%93%20Heavy%20Duty%2C%20450%20Sheets%3F",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Comb binding machine"
+   },
+   {
+    "label": "Model",
+    "value": "T314"
+   },
+   {
+    "label": "Build",
+    "value": "Steel, heavy duty"
+   },
+   {
+    "label": "Capacity",
+    "value": "Binds up to 450 sheets"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/comb-binding-machine-3872-steel-15-sheets/",
+    "image": "assets/images/products/comb-binding-machine-3872-steel-15-sheets.webp",
+    "alt": "Comb Binding Machine 3872 – Steel, 15 Sheets, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Comb Binding Machine 3872 – Steel, 15 Sheets",
+    "tags": [
+     "Comb Binding",
+     "Steel",
+     "15 Sheets"
+    ],
+    "price": "12,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Comb%20Binding%20Machine%203872%20%E2%80%93%20Steel%2C%2015%20Sheets%20%E2%80%94%20KES%2012%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Binding Machine Questions",
+ "faqs": [
+  {
+   "question": "Do you sell binding combs and covers?",
+   "answer": "Ask us on WhatsApp for the comb sizes and covers we have in stock."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and what is included."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}
