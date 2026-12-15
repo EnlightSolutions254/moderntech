@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "title": "Microsoft Surface Pro 13 Inch 16GB 512GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "New Microsoft Surface Pro 13-inch with 16GB RAM and 512GB SSD, 1 year warranty. KSh 225,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Microsoft Surface Pro 13\" – 16GB / 512GB SSD | Zanatechnologies",
+  "description": "New Surface Pro 13-inch, 16GB / 512GB SSD, 1 year warranty. KSh 225,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/microsoft-surface-pro-13-inch-16gb-512gb-ssd/",
+  "name": "Microsoft Surface Pro 13\" – 16GB / 512GB SSD",
+  "full_name": "Microsoft Surface Pro 13-inch 2-in-1 — 16GB RAM, 512GB SSD, 1 Year Warranty",
+  "sku": "LAPTOP-MS-SURFACE-PRO-13-16GB-512GB",
+  "brand_name": "Microsoft",
+  "brand_slug": "microsoft",
+  "price": "225,000",
+  "price_raw": "225000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/microsoft-surface-pro-13-inch-16gb-512gb-ssd.webp",
+    "alt": "Microsoft Surface Pro 13-inch, sealed retail box"
+   },
+   {
+    "src": "assets/images/products/microsoft-surface-pro-13-inch-16gb-512gb-ssd-alt.webp",
+    "alt": "Microsoft Surface Pro 13-inch, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New"
+   }
+  ],
+  "description": "Brand new Microsoft Surface Pro 13-inch, sealed in its original box and backed by a 1 year warranty. A premium 2-in-1 that works as a lightweight tablet and, with a Surface keyboard, as a full laptop. 16GB of RAM and a 512GB SSD keep work, study and creative apps running smoothly. Message us on WhatsApp to confirm the processor, colour and whether a keyboard or pen is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Microsoft%20Surface%20Pro%2013%22%20%E2%80%93%2016GB%20%2F%20512GB%20SSD%20%28SKU%3A%20LAPTOP-MS-SURFACE-PRO-13-16GB-512GB%29%20%E2%80%94%20KES%20225%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Microsoft%20Surface%20Pro%2013-inch%2016GB%20%2F%20512GB%3F%20Which%20processor%20and%20colour%20is%20it%2C%20and%20is%20a%20keyboard%20included%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Microsoft"
+   },
+   {
+    "label": "Model",
+    "value": "Surface Pro"
+   },
+   {
+    "label": "Condition",
+    "value": "New, sealed box"
+   },
+   {
+    "label": "Display",
+    "value": "13 inches, touchscreen"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Warranty",
+    "value": "1 year"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": []
+ },
+ "faq_heading": "Surface Pro Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a new Microsoft Surface Pro 13-inch with 16GB of RAM and a 512GB SSD, with a 1 year warranty."
+  },
+  {
+   "question": "Does it come with a keyboard or pen?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is in the box, including the keyboard and Surface Pen, before you order."
+  },
+  {
+   "question": "Is there a warranty?",
+   "answer": "Yes. It comes with a 1 year warranty."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -8,13 +8,13 @@
   "description": "Intel Core i5 8th Gen, 8GB RAM, 256GB SSD. KES 47,000."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
+  "url": "/shop/monitors/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
   "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
   "full_name": "Dell All-in-One PC — Intel Core i5 8th Gen, 8GB RAM, 256GB SSD",
   "sku": "AIO-DELL-I5-8G-8GB-256GB",
@@ -71,7 +71,7 @@
   ],
   "related": [
    {
-    "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
+    "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
     "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch.webp",
     "alt": "Dell OptiPlex 7440 all-in-one PC, touch, front view",
     "badge_class": "badge--in-stock",
@@ -87,7 +87,7 @@
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
    },
    {
-    "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
+    "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
     "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
     "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
     "badge_class": "badge--in-stock",

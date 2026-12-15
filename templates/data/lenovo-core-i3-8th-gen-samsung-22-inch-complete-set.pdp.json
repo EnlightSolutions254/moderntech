@@ -8,13 +8,13 @@
   "description": "Core i3 8th Gen, 8GB / 500GB HDD, Samsung 22-inch framed monitor, accessories. KSh 25,000."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
+  "url": "/shop/monitors/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
   "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
   "full_name": "Complete Desktop Set — Lenovo Intel Core i3 8th Gen, 8GB RAM, 500GB HDD with Samsung 22-inch Framed Monitor and Accessories",
   "sku": "SET-LENOVO-I3-8G-SAMSUNG-22",

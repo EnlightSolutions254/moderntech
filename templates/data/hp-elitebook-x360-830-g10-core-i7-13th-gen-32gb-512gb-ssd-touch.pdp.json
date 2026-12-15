@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "title": "HP EliteBook x360 830 G10 Core i7 13th Gen 32GB 512GB SSD Touch | Price in Kenya | Zanatechnologies",
+  "description": "Just arrived: HP EliteBook x360 830 G10 with Core i7 13th Gen, 32GB RAM, 512GB SSD and x360 touchscreen. KSh 75,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "HP EliteBook x360 830 G10 – Core i7 13th Gen, 32GB / 512GB SSD, Touch | Zanatechnologies",
+  "description": "Just arrived: Intel Core i7 13th Gen, 32GB RAM, 512GB SSD, x360 touchscreen. KSh 75,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-elitebook-x360-830-g10-core-i7-13th-gen-32gb-512gb-ssd-touch/",
+  "name": "HP EliteBook x360 830 G10 – Core i7 13th Gen, 32GB / 512GB SSD, Touch",
+  "full_name": "HP EliteBook x360 830 G10 — Intel Core i7 13th Gen, 32GB RAM, 512GB SSD, x360 Touchscreen",
+  "sku": "LAPTOP-HP-ELITEBOOK-X360-830-G10-I7-13G-32GB-512GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "75,000",
+  "price_raw": "75000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-elitebook-x360-830-g10-core-i7-13th-gen-32gb-512gb-ssd-touch.webp",
+    "alt": "HP EliteBook x360 830 G10 laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-elitebook-x360-830-g10-core-i7-13th-gen-32gb-512gb-ssd-touch-alt.webp",
+    "alt": "HP EliteBook x360 830 G10 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "Just arrived: the HP EliteBook x360 830 G10, a premium 13-inch business convertible with a touchscreen that folds 360° so you can use it as a laptop, tent or tablet. Intel Core i7 13th Gen processor, 32GB of RAM and a fast 512GB SSD. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20x360%20830%20G10%20%E2%80%93%20Core%20i7%2013th%20Gen%2C%2032GB%20%2F%20512GB%20SSD%2C%20Touch%20%28SKU%3A%20LAPTOP-HP-ELITEBOOK-X360-830-G10-I7-13G-32GB-512GB%29%20%E2%80%94%20KES%2075%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20EliteBook%20x360%20830%20G10%2C%20Core%20i7%2013th%20Gen%2032GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "EliteBook x360 830 G10"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (13th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "32GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "Touchscreen, x360 (folds into a tablet)"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-elitebook-830-g11-x360-core-ultra-7-165u-32gb-512gb-ssd-touch/",
+    "image": "assets/images/products/hp-elitebook-830-g11-x360-core-ultra-7-165u-32gb-512gb-ssd-touch.webp",
+    "alt": "HP EliteBook 830 G11 x360 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP EliteBook 830 G11 x360 – Core Ultra 7 165U, 32GB / 512GB SSD, Touch",
+    "tags": [
+     "Core Ultra 7 165U",
+     "32GB RAM",
+     "512GB SSD",
+     "Touch x360",
+     "2024"
+    ],
+    "price": "95,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G11%20x360%20%E2%80%93%20Core%20Ultra%207%20165U%2C%2032GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2095%2C000"
+   }
+  ]
+ },
+ "faq_heading": "EliteBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP EliteBook x360 830 G10 with an Intel Core i7 13th generation processor, 32GB of RAM, a 512GB SSD and an x360 touchscreen."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

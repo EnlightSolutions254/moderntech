@@ -83,46 +83,6 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Desktop%20%E2%80%93%20Core%20i5%202nd%20Gen%2C%204GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%209%2C500"
   },
   {
-   "url": "/shop/accessories/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
-   "brand_slug": "nec",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set.webp",
-   "alt": "NEC desktop with Dell P2419H 24-inch frameless monitor, complete set",
-   "name": "Complete Desktop Set – NEC Core i5 9th Gen, 8GB / 500GB HDD + Dell P2419H 24\" Monitor",
-   "tags": [
-    "Core i5 9th Gen",
-    "8GB / 500GB",
-    "Dell 24\" Monitor",
-    "Accessories"
-   ],
-   "price": "37,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2037%2C000"
-  },
-  {
-   "url": "/shop/accessories/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set.webp",
-   "alt": "Dell Precision 3431 workstation with Dell P2419H 24-inch monitor, complete set",
-   "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
-   "tags": [
-    "Intel Xeon",
-    "4GB NVIDIA",
-    "8GB / 500GB",
-    "Dell 24\" Monitor"
-   ],
-   "price": "50,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203431%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%204GB%20NVIDIA%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2050%2C000"
-  },
-  {
    "url": "/shop/accessories/asus-prime-h310m-tower-pc-8gb-500gb-hdd/",
    "brand_slug": "asus",
    "stock": "in_stock",
@@ -216,26 +176,6 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%208900%20Desktop%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
-  },
-  {
-   "url": "/shop/accessories/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
-   "brand_slug": "lenovo",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set.webp",
-   "alt": "Lenovo desktop with Samsung 22-inch framed monitor, complete set",
-   "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
-   "tags": [
-    "Core i3 8th Gen",
-    "8GB / 500GB",
-    "Samsung 22\" Monitor",
-    "Accessories"
-   ],
-   "price": "25,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20Lenovo%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%E2%80%94%20KES%2025%2C000"
   },
   {
    "url": "/shop/accessories/logitech-h111-stereo-headset/",
@@ -332,46 +272,6 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207040%20%2F%207050%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
   },
   {
-   "url": "/shop/accessories/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-complete-set-24-inch-frameless-core-i7-6th-gen.webp",
-   "alt": "Dell desktop with 24-inch frameless monitor, complete set",
-   "name": "Dell Complete Desktop Set – Core i7 6th Gen, 8GB / 500GB HDD + 24\" Frameless Monitor",
-   "tags": [
-    "Core i7 6th Gen",
-    "8GB / 500GB",
-    "24\" Frameless",
-    "Accessories"
-   ],
-   "price": "29,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Complete%20Desktop%20Set%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%2024%22%20Frameless%20Monitor%20%E2%80%94%20KES%2029%2C000"
-  },
-  {
-   "url": "/shop/accessories/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar/",
-   "brand_slug": "hp",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
-   "alt": "HP desktop with 22-inch frameless monitor and speaker bar, complete set",
-   "name": "HP Complete Desktop Set – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD + 22\" Frameless Monitor & Speaker Bar",
-   "tags": [
-    "Ryzen 3 / Ryzen 5",
-    "8GB / 500GB",
-    "22\" Frameless",
-    "Speaker Bar"
-   ],
-   "price": "33,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20Complete%20Set%20%E2%80%94%20Ryzen%203%202200G%20(KES%2033%2C000)%20or%20Ryzen%205%202400G%20(KES%2036%2C000)%3F"
-  },
-  {
    "url": "/shop/accessories/hp-elitedesk-800-g4-core-i7-8th-gen-8gb-500gb-hdd/",
    "brand_slug": "hp",
    "stock": "in_stock",
@@ -446,66 +346,6 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProDesk%20600%20G3%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C500"
-  },
-  {
-   "url": "/shop/accessories/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
-   "brand_slug": "apple",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd.webp",
-   "alt": "Apple iMac A1418 21.5-inch all-in-one, front view",
-   "name": "Apple iMac A1418 21.5\" – Core i5 5th Gen, 8GB / 256GB SSD",
-   "tags": [
-    "Core i5 5th Gen",
-    "8GB RAM",
-    "256GB SSD",
-    "All-in-One"
-   ],
-   "price": "34,999",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Apple%20iMac%20A1418%2021.5%22%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2034%2C999"
-  },
-  {
-   "url": "/shop/accessories/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
-   "brand_slug": "hp",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
-   "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
-   "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
-   "tags": [
-    "Core i5 8th Gen",
-    "24\" Non-Touch",
-    "8GB RAM",
-    "256GB SSD"
-   ],
-   "price": "52,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
-  },
-  {
-   "url": "/shop/accessories/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
-   "brand_slug": "hp",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
-   "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
-   "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
-   "tags": [
-    "22 Inch",
-    "Non-Touch",
-    "8GB RAM",
-    "256GB SSD"
-   ],
-   "price": "52,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
   },
   {
    "url": "/shop/accessories/dell-ms111-usb-optical-mouse/",
@@ -1097,25 +937,6 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2025%2C000"
   },
   {
-   "url": "/shop/accessories/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen/",
-   "brand_slug": "lenovo",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen.webp",
-   "alt": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD, front view",
-   "name": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD",
-   "tags": [
-    "24\" Monitor",
-    "Core i3 8th Gen",
-    "8GB / 500GB"
-   ],
-   "price": "26,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2026%2C000"
-  },
-  {
    "url": "/shop/accessories/hp-wired-speaker-bar/",
    "brand_slug": "hp",
    "stock": "in_stock",
@@ -1258,85 +1079,6 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Box%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%2012%2C000"
-  },
-  {
-   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch.webp",
-   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
-   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 256GB SSD",
-   "tags": [
-    "Core i5 6th Gen",
-    "Non-Touch",
-    "8GB RAM",
-    "256GB SSD"
-   ],
-   "price": "37,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2037%2C000"
-  },
-  {
-   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch.webp",
-   "alt": "Dell OptiPlex 7440 all-in-one PC, touch, front view",
-   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Touch, 8GB / 256GB SSD",
-   "tags": [
-    "Core i5 6th Gen",
-    "Touch",
-    "8GB RAM",
-    "256GB SSD"
-   ],
-   "price": "38,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
-  },
-  {
-   "url": "/shop/accessories/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
-   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
-   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 500GB HDD",
-   "tags": [
-    "Core i5 6th Gen",
-    "Non-Touch",
-    "8GB RAM",
-    "500GB HDD"
-   ],
-   "price": "34,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2034%2C000"
-  },
-  {
-   "url": "/shop/accessories/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
-   "brand_slug": "dell",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd.webp",
-   "alt": "Dell all-in-one PC, front view",
-   "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
-   "tags": [
-    "Core i5 8th Gen",
-    "8GB RAM",
-    "256GB SSD"
-   ],
-   "price": "47,000",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
   },
   {
    "url": "/shop/accessories/lenovo-thinkcentre-m72-mini-pc-core-i5-2nd-gen-4gb-500gb-hdd/",
@@ -1650,6 +1392,178 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20TP-Link%20CPE220%20Outdoor%20Wireless%20Transmitter%20%E2%80%94%20KES%208%2C800"
+  },
+  {
+   "url": "/shop/accessories/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card/",
+   "brand_slug": "pny",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Offer",
+   "image": "assets/images/products/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card.webp",
+   "alt": "PNY RTX 3090 Epic-X RGB 24GB graphics card, front view",
+   "name": "PNY GeForce RTX 3090 Epic-X RGB 24GB GDDR6X Graphics Card",
+   "tags": [
+    "RTX 3090",
+    "24GB GDDR6X",
+    "RGB"
+   ],
+   "price": "190,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20PNY%20GeForce%20RTX%203090%20Epic-X%20RGB%2024GB%20GDDR6X%20Graphics%20Card%20%E2%80%94%20KES%20190%2C000"
+  },
+  {
+   "url": "/shop/accessories/lexar-nm620-1tb-m2-nvme-ssd/",
+   "brand_slug": "lexar",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd.webp",
+   "alt": "Lexar NM620 1TB M.2 NVMe SSD in retail box, front view",
+   "name": "Lexar NM620 1TB M.2 NVMe SSD",
+   "tags": [
+    "1TB",
+    "M.2 NVMe",
+    "3500MB/s"
+   ],
+   "price": "22,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2022%2C000"
+  },
+  {
+   "url": "/shop/accessories/dahua-c910-512gb-m2-nvme-ssd/",
+   "brand_slug": "dahua",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dahua-c910-512gb-m2-nvme-ssd.webp",
+   "alt": "Dahua C910 512GB M.2 NVMe SSD in retail box, front view",
+   "name": "Dahua C910 512GB M.2 NVMe SSD",
+   "tags": [
+    "512GB",
+    "M.2 NVMe",
+    "2000MB/s"
+   ],
+   "price": "12,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dahua%20C910%20512GB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2012%2C000"
+  },
+  {
+   "url": "/shop/accessories/large-desk-mat-extended-mouse-pad/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/large-desk-mat-extended-mouse-pad.webp",
+   "alt": "Large plain black desk mat, rolled",
+   "name": "Large Desk Mat – Extended Mouse Pad",
+   "tags": [
+    "Extended",
+    "Stitched Edges"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Large%20Desk%20Mat%20%E2%80%93%20Extended%20Mouse%20Pad%20%E2%80%94%20KES%203%2C500"
+  },
+  {
+   "url": "/shop/accessories/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd/",
+   "brand_slug": "minisforum",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Open Box",
+   "image": "assets/images/products/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd.webp",
+   "alt": "Minisforum AtomMan X7 Ti mini PC with touchscreen stats display, front view",
+   "name": "Minisforum AtomMan X7 Ti Mini PC – Core Ultra 9 185H, 16GB / 1TB SSD",
+   "tags": [
+    "Mini PC",
+    "Core Ultra 9",
+    "16GB DDR5",
+    "1TB NVMe",
+    "Open Box"
+   ],
+   "price": "109,999",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Minisforum%20AtomMan%20X7%20Ti%20Mini%20PC%20%E2%80%93%20Core%20Ultra%209%20185H%2C%2016GB%20%2F%201TB%20SSD%20%28Open%20Box%29%20%E2%80%94%20KES%20109%2C999"
+  },
+  {
+   "url": "/shop/accessories/bosgame-egpu-dock-oculink/",
+   "brand_slug": "bosgame",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/bosgame-egpu-dock-oculink.webp",
+   "alt": "Bosgame eGPU dock with box, stand, OCuLink and USB-C cables",
+   "name": "Bosgame eGPU Dock – OCuLink, HDMI & DisplayPort",
+   "tags": [
+    "eGPU",
+    "OCuLink",
+    "2 HDMI + 2 DP"
+   ],
+   "price": "100,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bosgame%20eGPU%20Dock%20%E2%80%93%20OCuLink%2C%20HDMI%20%26%20DisplayPort%20%E2%80%94%20KES%20100%2C000"
+  },
+  {
+   "url": "/shop/accessories/sata-to-sas-hdd-adapter-card/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/sata-to-sas-hdd-adapter-card.webp",
+   "alt": "SATA to SAS HDD adapter card, angled view showing SATA connector",
+   "name": "SATA to SAS HDD Adapter Card – 6Gbps",
+   "tags": [
+    "SATA to SAS",
+    "6Gbps",
+    "2.5\" / 3.5\""
+   ],
+   "price": "750",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20SATA%20to%20SAS%20HDD%20Adapter%20Card%20%E2%80%93%206Gbps%20%E2%80%94%20KES%20750"
+  },
+  {
+   "url": "/shop/accessories/m2-ssd-extension-bracket-2230-2242-to-2280/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/m2-ssd-extension-bracket-2230-2242-to-2280.webp",
+   "alt": "M.2 SSD extension bracket with brass standoff and screw",
+   "name": "M.2 SSD Extension Bracket – 2230/2242 to 2280",
+   "tags": [
+    "M.2",
+    "2230/2242 → 2280"
+   ],
+   "price": "250",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20SSD%20Extension%20Bracket%20%E2%80%93%202230%2F2242%20to%202280%20%E2%80%94%20KES%20250"
+  },
+  {
+   "url": "/shop/accessories/asus-rog-strix-custom-pc-ryzen-9-9950x3d-rtx-4080-super-32gb-1tb/",
+   "brand_slug": "zanatechnologies",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/asus-rog-strix-custom-pc-ryzen-9-9950x3d-rtx-4080-super-32gb-1tb.webp",
+   "alt": "ASUS ROG Strix custom build gaming PC in Phanteks X2 case, front view",
+   "name": "ASUS ROG Strix Custom Build PC – Ryzen 9 9950X3D, RTX 4080 Super 16GB, 32GB / 1TB",
+   "tags": [
+    "Ryzen 9 9950X3D",
+    "RTX 4080 Super",
+    "32GB DDR5",
+    "1TB NVMe"
+   ],
+   "price": "565,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20ROG%20Strix%20Custom%20Build%20PC%20%E2%80%93%20Ryzen%209%209950X3D%2C%20RTX%204080%20Super%2016GB%2C%2032GB%20%2F%201TB%20%E2%80%94%20KES%20565%2C000"
   }
  ]
 }

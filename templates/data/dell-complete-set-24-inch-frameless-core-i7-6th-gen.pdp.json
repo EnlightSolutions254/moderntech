@@ -8,13 +8,13 @@
   "description": "Core i7 6th Gen, 8GB / 500GB HDD, 24-inch frameless monitor, all accessories. KSh 29,000."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
+  "url": "/shop/monitors/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
   "name": "Dell Complete Desktop Set – Core i7 6th Gen, 8GB / 500GB HDD + 24\" Frameless Monitor",
   "full_name": "Dell Complete Desktop Set — Intel Core i7 6th Gen, 8GB RAM, 500GB HDD with 24-inch Frameless Monitor and Accessories",
   "sku": "SET-DELL-I7-6G-24-FRAMELESS",

@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Samsung Essential S3 Curved Monitor Full HD 75Hz | Price in Kenya | Zanatechnologies",
+  "description": "Samsung Essential S3 1000R curved monitor, Full HD, 75Hz, 4ms, built-in 5W stereo speakers. KES 30,999, clean unit. In stock in Nairobi."
+ },
+ "og": {
+  "title": "Samsung Essential S3 Curved Monitor – Full HD, 75Hz, Speakers | Zanatechnologies",
+  "description": "1000R curved, Full HD, 75Hz, 4ms, 5W stereo speakers. KES 30,999, clean unit."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/samsung-essential-s3-curved-monitor-fhd-75hz-speakers/",
+  "name": "Samsung Essential S3 Curved Monitor – Full HD, 75Hz, Speakers",
+  "full_name": "Samsung Essential S3 1000R Curved Monitor — Full HD 1920 × 1080, 75Hz, 4ms, Built-in 5W Stereo Speakers",
+  "sku": "MON-SAMSUNG-ESSENTIAL-S3-CURVED",
+  "brand_name": "Samsung",
+  "brand_slug": "samsung",
+  "price": "30,999",
+  "price_raw": "30999",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/samsung-essential-s3-curved-monitor-fhd-75hz-speakers.webp",
+    "alt": "Samsung Essential S3 curved monitor, front view"
+   },
+   {
+    "src": "assets/images/products/samsung-essential-s3-curved-monitor-fhd-75hz-speakers-alt.webp",
+    "alt": "Samsung Essential S3 curved monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Clean Unit"
+   }
+  ],
+  "description": "Samsung Essential S3 curved monitor with a deep 1000R curve that wraps the picture around your view for more comfortable, immersive viewing. Full HD (1920 × 1080) resolution, a smooth 75Hz refresh rate, a 4ms response time and built-in 5W stereo speakers. A clean unit in great condition. Message us on WhatsApp to confirm the screen size and ports before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Samsung%20Essential%20S3%20Curved%20Monitor%20%E2%80%93%20Full%20HD%2C%2075Hz%2C%20Speakers%20%28SKU%3A%20MON-SAMSUNG-ESSENTIAL-S3-CURVED%29%20%E2%80%94%20KES%2030%2C999",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Samsung%20Essential%20S3%20curved%20monitor%3F%20What%20size%20is%20it%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Samsung"
+   },
+   {
+    "label": "Model",
+    "value": "Essential S3"
+   },
+   {
+    "label": "Condition",
+    "value": "Clean unit"
+   },
+   {
+    "label": "Resolution",
+    "value": "Full HD (1920 × 1080)"
+   },
+   {
+    "label": "Curvature",
+    "value": "1000R"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "75Hz"
+   },
+   {
+    "label": "Response Time",
+    "value": "4ms (GtG)"
+   },
+   {
+    "label": "Audio",
+    "value": "Built-in 5W stereo speakers"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/accessories/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb/",
+    "image": "assets/images/products/dell-optiplex-3060-core-i3-8th-gen-8gb-500gb.webp",
+    "alt": "Dell OptiPlex 3060 desktop computer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 3060 – Core i3 8th Gen, 8GB / 500GB",
+    "tags": [
+     "Core i3 8th Gen",
+     "8GB RAM",
+     "500GB"
+    ],
+    "price": "16,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%203060%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2016%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a Samsung Essential S3 1000R curved monitor with Full HD resolution, a 75Hz refresh rate, 4ms response time and built-in 5W stereo speakers."
+  },
+  {
+   "question": "What does clean unit mean?",
+   "answer": "It has been used, but it is in very good condition with no faults. Ask us on WhatsApp for more photos."
+  },
+  {
+   "question": "What size is it?",
+   "answer": "Message us on WhatsApp and we'll confirm the screen size and ports before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

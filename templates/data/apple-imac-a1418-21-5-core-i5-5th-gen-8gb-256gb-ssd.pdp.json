@@ -8,13 +8,13 @@
   "description": "21.5-inch iMac, Intel Core i5 5th Gen, 8GB RAM, 256GB SSD. KES 34,999. In stock in Nairobi."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
+  "url": "/shop/monitors/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
   "name": "Apple iMac A1418 21.5\" – Core i5 5th Gen, 8GB / 256GB SSD",
   "full_name": "Apple iMac A1418 21.5-inch All-in-One — Intel Core i5 5th Gen, 8GB RAM, 256GB SSD",
   "sku": "AIO-APPLE-IMAC-A1418-I5-5G-8GB-256GB",

@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "title": "PNY RTX 3090 Epic-X RGB 24GB GDDR6X Graphics Card | Price in Kenya | Zanatechnologies",
+  "description": "PNY NVIDIA GeForce RTX 3090 Epic-X RGB with 24GB GDDR6X for gaming, rendering and AI. KES 190,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "PNY GeForce RTX 3090 Epic-X RGB 24GB GDDR6X Graphics Card | Zanatechnologies",
+  "description": "NVIDIA RTX 3090, 24GB GDDR6X, Epic-X RGB. KES 190,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card/",
+  "name": "PNY GeForce RTX 3090 Epic-X RGB 24GB GDDR6X Graphics Card",
+  "full_name": "PNY NVIDIA GeForce RTX 3090 Epic-X RGB 24GB GDDR6X Desktop Graphics Card",
+  "sku": "GPU-PNY-RTX3090-EPICX-24GB",
+  "brand_name": "PNY",
+  "brand_slug": "pny",
+  "price": "190,000",
+  "price_raw": "190000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "graphics card",
+  "type_label_cap": "Graphics Card",
+  "images": [
+   {
+    "src": "assets/images/products/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card.webp",
+    "alt": "PNY RTX 3090 Epic-X RGB 24GB graphics card, front view"
+   },
+   {
+    "src": "assets/images/products/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card-alt.webp",
+    "alt": "PNY RTX 3090 Epic-X RGB 24GB graphics card, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Offer"
+   }
+  ],
+  "description": "PNY GeForce RTX 3090 Epic-X RGB desktop graphics card with a massive 24GB of GDDR6X memory. Built for high-end gaming, 3D rendering, video editing and AI / machine learning workloads, with Epic-X RGB lighting. KES 190,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm it fits your PC before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20PNY%20GeForce%20RTX%203090%20Epic-X%20RGB%2024GB%20GDDR6X%20Graphics%20Card%20%E2%80%94%20KES%20190%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20PNY%20RTX%203090%20fit%20my%20PC%3F%20My%20case%20and%20power%20supply%20are%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "PNY"
+   },
+   {
+    "label": "GPU",
+    "value": "NVIDIA GeForce RTX 3090"
+   },
+   {
+    "label": "Memory",
+    "value": "24GB GDDR6X"
+   },
+   {
+    "label": "Edition",
+    "value": "Epic-X RGB"
+   },
+   {
+    "label": "Use",
+    "value": "Gaming, 3D rendering, video editing, AI / machine learning"
+   }
+  ],
+  "compatible_models": [
+   "Desktop PCs with a PCIe x16 slot, enough case space and a strong power supply (confirm on WhatsApp)"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/custom-gaming-ai-modelling-pc/",
+    "image": "assets/images/products/custom-gaming-ai-modelling-pc.webp",
+    "alt": "Custom gaming and AI modelling PC with white case and RGB lighting, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Custom Gaming / AI Modelling PC",
+    "tags": [
+     "Ryzen 5 5600X",
+     "RX 5600 XT 6GB",
+     "16GB DDR4",
+     "512GB NVMe"
+    ],
+    "price": "105,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Custom%20Gaming%20%2F%20AI%20Modelling%20PC%20%E2%80%94%20KES%20105%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Graphics Card Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my PC?",
+   "answer": "The RTX 3090 is a large, power-hungry card. Send us your case and power supply details on WhatsApp and we'll confirm it fits and that your PSU is strong enough."
+  },
+  {
+   "question": "Is it good for AI and rendering?",
+   "answer": "Yes. The 24GB of GDDR6X memory makes it a strong choice for AI / machine learning, 3D rendering and video editing, as well as 4K gaming."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

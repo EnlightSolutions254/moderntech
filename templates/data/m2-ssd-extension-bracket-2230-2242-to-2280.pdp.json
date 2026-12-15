@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "title": "M.2 SSD Extension Bracket – 2230/2242 to 2280 | Price in Kenya | Zanatechnologies",
+  "description": "M.2 SSD Extension Bracket — Fit a 2230 or 2242 SSD in a 2280 Slot, with Standoff and Screw. KES 250. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "M.2 SSD Extension Bracket – 2230/2242 to 2280 | Zanatechnologies",
+  "description": "M.2 SSD Extension Bracket – 2230/2242 to 2280. KES 250. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/m2-ssd-extension-bracket-2230-2242-to-2280/",
+  "name": "M.2 SSD Extension Bracket – 2230/2242 to 2280",
+  "full_name": "M.2 SSD Extension Bracket — Fit a 2230 or 2242 SSD in a 2280 Slot, with Standoff and Screw",
+  "sku": "ADP-M2-EXT-BRACKET-2280",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "250",
+  "price_raw": "250",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "bracket",
+  "type_label_cap": "Bracket",
+  "images": [
+   {
+    "src": "assets/images/products/m2-ssd-extension-bracket-2230-2242-to-2280.webp",
+    "alt": "M.2 SSD extension bracket with brass standoff and screw"
+   },
+   {
+    "src": "assets/images/products/m2-ssd-extension-bracket-2230-2242-to-2280-alt.webp",
+    "alt": "M.2 SSD extension bracket, angled view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "M.2 SSD extension bracket that lets a short 2230 or 2242 M.2 SSD fit securely in a full-length 2280 slot on a laptop or desktop motherboard. Comes with a brass standoff and screw for a firm fit. Message us on WhatsApp to confirm it suits your SSD and machine before you order. KES 250, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20SSD%20Extension%20Bracket%20%E2%80%93%202230%2F2242%20to%202280%20%E2%80%94%20KES%20250",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20M.2%20SSD%20Extension%20Bracket%20%E2%80%93%202230%2F2242%20to%202280%20work%20with%20my%20setup%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "M.2 SSD extension bracket"
+   },
+   {
+    "label": "Use",
+    "value": "Fit a 2230 / 2242 SSD in a 2280 slot"
+   },
+   {
+    "label": "In the box",
+    "value": "Bracket, brass standoff, screw"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/lexar-nm620-1tb-m2-nvme-ssd/",
+    "image": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd.webp",
+    "alt": "Lexar NM620 1TB M.2 NVMe SSD in retail box, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lexar NM620 1TB M.2 NVMe SSD",
+    "tags": [
+     "1TB",
+     "M.2 NVMe",
+     "3500MB/s"
+    ],
+    "price": "22,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2022%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Bracket Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my SSD?",
+   "answer": "It is made for short M.2 SSDs (2230 or 2242) going into a 2280 slot. Send us your SSD and laptop or PC model on WhatsApp and we'll confirm."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "title": "HP Victus 15 Core i7-13620H 16GB 512GB RTX 5060 144Hz Gaming Laptop | Price in Kenya | Zanatechnologies",
+  "description": "HP Victus 15 gaming laptop: Core i7-13620H, 16GB DDR5, 512GB NVMe, NVIDIA RTX 5060 8GB, 15-inch FHD 144Hz IPS, 200W charger. KSh 160,000."
+ },
+ "og": {
+  "title": "HP Victus 15 – Core i7-13620H, 16GB / 512GB SSD, RTX 5060 8GB, 144Hz | Zanatechnologies",
+  "description": "Gaming laptop: i7-13620H, RTX 5060 8GB, 16GB DDR5, 512GB SSD, FHD 144Hz. KSh 160,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb/",
+  "name": "HP Victus 15 – Core i7-13620H, 16GB / 512GB SSD, RTX 5060 8GB, 144Hz",
+  "full_name": "HP Victus 15 Gaming Laptop (2024) — Intel Core i7-13620H, 16GB DDR5, 512GB NVMe SSD, NVIDIA RTX 5060 8GB, 15\" FHD 144Hz",
+  "sku": "LAPTOP-HP-VICTUS-15-I7-13620H-16GB-512GB-RTX5060",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "160,000",
+  "price_raw": "160000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP Victus 15 gaming laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb-alt.webp",
+    "alt": "HP Victus 15 gaming laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The HP Victus 15 (2024) gaming laptop. A 13th Gen Intel Core i7-13620H (10 cores / 16 threads, up to 4.9GHz) and a dedicated 8GB NVIDIA GeForce RTX 5060 with dual-channel cooling handle modern games, streaming, editing and 3D work. It has 16GB of DDR5-5200 RAM, a fast 512GB Gen4 NVMe SSD and a 15-inch Full HD 144Hz IPS anti-glare display. A backlit keyboard with a numeric keypad, Thunderbolt Type-C, Ethernet and HDMI round it out, and the 200W charger is included.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015%20%E2%80%93%20Core%20i7-13620H%2C%2016GB%20%2F%20512GB%20SSD%2C%20RTX%205060%208GB%2C%20144Hz%20%28SKU%3A%20LAPTOP-HP-VICTUS-15-I7-13620H-16GB-512GB-RTX5060%29%20%E2%80%94%20KES%20160%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Victus%2015%2C%20i7-13620H%20RTX%205060%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Victus 15"
+   },
+   {
+    "label": "Year",
+    "value": "2024"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7-13620H (13th Gen, 10 cores / 16 threads, up to 4.9GHz)"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA GeForce RTX 5060 8GB dedicated + Intel UHD (switchable)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB DDR5 5200MHz"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB NVMe SSD (Gen4 x4)"
+   },
+   {
+    "label": "Display",
+    "value": "15-inch Full HD (1080p), 144Hz, IPS, anti-glare"
+   },
+   {
+    "label": "Keyboard",
+    "value": "Backlit, with numeric keypad"
+   },
+   {
+    "label": "Ports",
+    "value": "3 × USB 3.2, 1 × Thunderbolt Type-C, Ethernet, HDMI"
+   },
+   {
+    "label": "Charger",
+    "value": "200W charger included"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb/",
+    "image": "assets/images/products/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP HyperX OMEN 15 gaming laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New",
+    "name": "HP HyperX OMEN 15 – Core Ultra 7, 16GB / 1TB SSD, RTX 5060 8GB",
+    "tags": [
+     "Core Ultra 7",
+     "RTX 5060 8GB",
+     "16GB RAM",
+     "1TB SSD"
+    ],
+    "price": "235,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20HyperX%20OMEN%2015%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20RTX%205060%208GB%20%E2%80%94%20KES%20235%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Gaming Laptop Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a 2024 HP Victus 15 with an Intel Core i7-13620H, NVIDIA RTX 5060 8GB graphics, 16GB of DDR5 RAM, a 512GB NVMe SSD and a 15-inch Full HD 144Hz display."
+  },
+  {
+   "question": "Is it good for gaming and editing?",
+   "answer": "Yes. The RTX 5060 with 8GB of dedicated memory runs modern games and speeds up video editing, 3D rendering and AI work."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Yes. The 200W charger is included."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

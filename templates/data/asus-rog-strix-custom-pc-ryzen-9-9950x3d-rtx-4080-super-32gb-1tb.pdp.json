@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "title": "ASUS ROG Strix Custom Gaming PC Ryzen 9 9950X3D RTX 4080 Super | Price in Kenya | Zanatechnologies",
+  "description": "Custom ASUS ROG Strix gaming, AI and rendering PC: Ryzen 9 9950X3D, RTX 4080 Super 16GB, 32GB DDR5, 1TB Gen4 NVMe, 360mm AIO. KES 565,000."
+ },
+ "og": {
+  "title": "ASUS ROG Strix Custom Build PC – Ryzen 9 9950X3D, RTX 4080 Super 16GB, 32GB / 1TB | Zanatechnologies",
+  "description": "Ryzen 9 9950X3D, RTX 4080 Super 16GB, 32GB DDR5, 1TB NVMe, 360mm AIO. KES 565,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/asus-rog-strix-custom-pc-ryzen-9-9950x3d-rtx-4080-super-32gb-1tb/",
+  "name": "ASUS ROG Strix Custom Build PC – Ryzen 9 9950X3D, RTX 4080 Super 16GB, 32GB / 1TB",
+  "full_name": "ASUS ROG Strix Custom Build PC — AMD Ryzen 9 9950X3D, NVIDIA RTX 4080 Super 16GB, 32GB DDR5, 1TB Gen4 NVMe, 360mm AIO, 850W Gold",
+  "sku": "PC-CUSTOM-ROG-STRIX-R9-9950X3D-RTX4080S-32GB-1TB",
+  "brand_name": "Zanatechnologies",
+  "brand_slug": "zanatechnologies",
+  "price": "565,000",
+  "price_raw": "565000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "custom PC",
+  "type_label_cap": "Custom PC",
+  "images": [
+   {
+    "src": "assets/images/products/asus-rog-strix-custom-pc-ryzen-9-9950x3d-rtx-4080-super-32gb-1tb.webp",
+    "alt": "ASUS ROG Strix custom build gaming PC in Phanteks X2 case, front view"
+   },
+   {
+    "src": "assets/images/products/asus-rog-strix-custom-pc-ryzen-9-9950x3d-rtx-4080-super-32gb-1tb-alt.webp",
+    "alt": "ASUS ROG Strix custom build gaming PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "A top-tier custom build for gaming, AI modelling and design & render work. At its heart is the AMD Ryzen 9 9950X3D (16 cores / 32 threads, 4.3GHz base, up to 5.7GHz) cooled by a Thermalright 360mm AIO liquid cooler with an animated screen, on an ASUS ROG Strix B650-A Gaming WiFi motherboard. A 16GB NVIDIA RTX 4080 Super handles 4K gaming, rendering and AI workloads, backed by 32GB (2 × 16GB) of Thermaltake DDR5-5600 RGB RAM (up to 6400MT/s with AMD EXPO) and a fast 1TB Gen4 NVMe SSD. It is built in a Phanteks X2 ATX case and powered by a Darkflash 850W Gold power supply.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20ROG%20Strix%20Custom%20Build%20PC%20%E2%80%93%20Ryzen%209%209950X3D%2C%20RTX%204080%20Super%2016GB%2C%2032GB%20%2F%201TB%20%28SKU%3A%20PC-CUSTOM-ROG-STRIX-R9-9950X3D-RTX4080S-32GB-1TB%29%20%E2%80%94%20KES%20565%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20ASUS%20ROG%20Strix%20custom%20build%20PC%20%28Ryzen%209%209950X3D%2C%20RTX%204080%20Super%29%3F",
+  "specs": [
+   {
+    "label": "CPU",
+    "value": "AMD Ryzen 9 9950X3D (16 cores / 32 threads, 4.3GHz base, up to 5.7GHz, 170W TDP)"
+   },
+   {
+    "label": "Cooler",
+    "value": "Thermalright 360mm AIO liquid cooler with animation screen"
+   },
+   {
+    "label": "Motherboard",
+    "value": "ASUS ROG Strix B650-A Gaming WiFi"
+   },
+   {
+    "label": "RAM",
+    "value": "32GB (2 × 16GB) Thermaltake DDR5 5600 CL36 RGB (up to 6400MT/s on AMD EXPO)"
+   },
+   {
+    "label": "Storage",
+    "value": "1TB NVMe SSD (Gen4 x4)"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA GeForce RTX 4080 Super 16GB"
+   },
+   {
+    "label": "Case",
+    "value": "Phanteks X2 ATX"
+   },
+   {
+    "label": "Power supply",
+    "value": "Darkflash 850W Gold"
+   },
+   {
+    "label": "Best for",
+    "value": "Gaming, AI modelling, design & render workstation"
+   }
+  ],
+  "compatible_models": [
+   "Complete PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/custom-gaming-ai-modelling-pc/",
+    "image": "assets/images/products/custom-gaming-ai-modelling-pc.webp",
+    "alt": "Custom gaming and AI modelling PC with white case and RGB lighting, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Custom Gaming / AI Modelling PC",
+    "tags": [
+     "Ryzen 5 5600X",
+     "RX 5600 XT 6GB",
+     "16GB DDR4",
+     "512GB NVMe"
+    ],
+    "price": "105,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Custom%20Gaming%20%2F%20AI%20Modelling%20PC%20%E2%80%94%20KES%20105%2C000"
+   },
+   {
+    "url": "/shop/accessories/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card/",
+    "image": "assets/images/products/pny-rtx-3090-epic-x-rgb-24gb-gddr6x-graphics-card.webp",
+    "alt": "PNY RTX 3090 Epic-X RGB 24GB graphics card, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "Offer",
+    "name": "PNY GeForce RTX 3090 Epic-X RGB 24GB GDDR6X Graphics Card",
+    "tags": [
+     "RTX 3090",
+     "24GB GDDR6X",
+     "RGB"
+    ],
+    "price": "190,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20PNY%20GeForce%20RTX%203090%20Epic-X%20RGB%2024GB%20GDDR6X%20Graphics%20Card%20%E2%80%94%20KES%20190%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Custom PC Questions",
+ "faqs": [
+  {
+   "question": "What is it best for?",
+   "answer": "It is built for high-end gaming, AI modelling and design / render work, with a Ryzen 9 9950X3D and an RTX 4080 Super 16GB."
+  },
+  {
+   "question": "Does it come with a monitor, keyboard or mouse?",
+   "answer": "The price is for the PC. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+  },
+  {
+   "question": "Can the build be customised?",
+   "answer": "Yes. Message us on WhatsApp if you'd like more RAM, more storage or a different graphics card, and we'll quote you."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

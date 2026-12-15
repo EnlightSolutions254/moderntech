@@ -328,6 +328,322 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2719HC%2027%22%20Edge%20Monitor%20%E2%80%93%20Adjustable%20Stand%20%E2%80%94%20KES%2017%2C000"
+  },
+  {
+   "url": "/shop/monitors/lg-27-inch-4k-usb-c-monitor-speakers/",
+   "brand_slug": "lg",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lg-27-inch-4k-usb-c-monitor-speakers.webp",
+   "alt": "LG 27-inch 4K monitor, front view",
+   "name": "LG 27\" 4K Monitor – USB-C, HDMI, DisplayPort, Speakers",
+   "tags": [
+    "27\"",
+    "4K",
+    "USB-C",
+    "Speakers"
+   ],
+   "price": "30,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2027%22%204K%20Monitor%20%E2%80%93%20USB-C%2C%20HDMI%2C%20DisplayPort%2C%20Speakers%20%E2%80%94%20KES%2030%2C000"
+  },
+  {
+   "url": "/shop/monitors/samsung-essential-s3-curved-monitor-fhd-75hz-speakers/",
+   "brand_slug": "samsung",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Clean Unit",
+   "image": "assets/images/products/samsung-essential-s3-curved-monitor-fhd-75hz-speakers.webp",
+   "alt": "Samsung Essential S3 curved monitor, front view",
+   "name": "Samsung Essential S3 Curved Monitor – Full HD, 75Hz, Speakers",
+   "tags": [
+    "Curved 1000R",
+    "Full HD",
+    "75Hz",
+    "Speakers"
+   ],
+   "price": "30,999",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Samsung%20Essential%20S3%20Curved%20Monitor%20%E2%80%93%20Full%20HD%2C%2075Hz%2C%20Speakers%20%E2%80%94%20KES%2030%2C999"
+  },
+  {
+   "url": "/shop/monitors/hp-elitedisplay-e273q-27-inch-frameless-monitor/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitedisplay-e273q-27-inch-frameless-monitor.webp",
+   "alt": "HP EliteDisplay E273q 27-inch monitor, front view",
+   "name": "HP EliteDisplay E273q 27\" Frameless Monitor",
+   "tags": [
+    "27\"",
+    "Frameless"
+   ],
+   "price": "24,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteDisplay%20E273q%2027%22%20Frameless%20Monitor%20%E2%80%94%20KES%2024%2C000"
+  },
+  {
+   "url": "/shop/monitors/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
+   "brand_slug": "nec",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set.webp",
+   "alt": "NEC desktop with Dell P2419H 24-inch frameless monitor, complete set",
+   "name": "Complete Desktop Set – NEC Core i5 9th Gen, 8GB / 500GB HDD + Dell P2419H 24\" Monitor",
+   "tags": [
+    "Core i5 9th Gen",
+    "8GB / 500GB",
+    "Dell 24\" Monitor",
+    "Accessories"
+   ],
+   "price": "37,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2037%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set.webp",
+   "alt": "Dell Precision 3431 workstation with Dell P2419H 24-inch monitor, complete set",
+   "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
+   "tags": [
+    "Intel Xeon",
+    "4GB NVIDIA",
+    "8GB / 500GB",
+    "Dell 24\" Monitor"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203431%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%204GB%20NVIDIA%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/monitors/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set.webp",
+   "alt": "Lenovo desktop with Samsung 22-inch framed monitor, complete set",
+   "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+   "tags": [
+    "Core i3 8th Gen",
+    "8GB / 500GB",
+    "Samsung 22\" Monitor",
+    "Accessories"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20Lenovo%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-complete-set-24-inch-frameless-core-i7-6th-gen/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-complete-set-24-inch-frameless-core-i7-6th-gen.webp",
+   "alt": "Dell desktop with 24-inch frameless monitor, complete set",
+   "name": "Dell Complete Desktop Set – Core i7 6th Gen, 8GB / 500GB HDD + 24\" Frameless Monitor",
+   "tags": [
+    "Core i7 6th Gen",
+    "8GB / 500GB",
+    "24\" Frameless",
+    "Accessories"
+   ],
+   "price": "29,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Complete%20Desktop%20Set%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%2024%22%20Frameless%20Monitor%20%E2%80%94%20KES%2029%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+   "alt": "HP desktop with 22-inch frameless monitor and speaker bar, complete set",
+   "name": "HP Complete Desktop Set – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD + 22\" Frameless Monitor & Speaker Bar",
+   "tags": [
+    "Ryzen 3 / Ryzen 5",
+    "8GB / 500GB",
+    "22\" Frameless",
+    "Speaker Bar"
+   ],
+   "price": "33,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20Complete%20Set%20%E2%80%94%20Ryzen%203%202200G%20(KES%2033%2C000)%20or%20Ryzen%205%202400G%20(KES%2036%2C000)%3F"
+  },
+  {
+   "url": "/shop/monitors/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd/",
+   "brand_slug": "apple",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/apple-imac-a1418-21-5-core-i5-5th-gen-8gb-256gb-ssd.webp",
+   "alt": "Apple iMac A1418 21.5-inch all-in-one, front view",
+   "name": "Apple iMac A1418 21.5\" – Core i5 5th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 5th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "All-in-One"
+   ],
+   "price": "34,999",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Apple%20iMac%20A1418%2021.5%22%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2034%2C999"
+  },
+  {
+   "url": "/shop/monitors/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
+   "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
+   "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 8th Gen",
+    "24\" Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "52,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
+   "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
+   "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "22 Inch",
+    "Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "52,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+  },
+  {
+   "url": "/shop/monitors/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-complete-set-24-inch-monitor-core-i3-8th-gen.webp",
+   "alt": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD, front view",
+   "name": "Lenovo Complete Desktop Set – 24\" Monitor, Core i3 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "24\" Monitor",
+    "Core i3 8th Gen",
+    "8GB / 500GB"
+   ],
+   "price": "26,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20Complete%20Desktop%20Set%20%E2%80%93%2024%22%20Monitor%2C%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2026%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Non-Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "37,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2037%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Touch, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Touch",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "38,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
+   "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+   "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 500GB HDD",
+   "tags": [
+    "Core i5 6th Gen",
+    "Non-Touch",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "34,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2034%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd.webp",
+   "alt": "Dell all-in-one PC, front view",
+   "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "47,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
   }
  ]
 }

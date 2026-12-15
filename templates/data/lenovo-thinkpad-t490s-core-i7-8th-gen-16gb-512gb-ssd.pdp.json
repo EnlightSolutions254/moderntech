@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkPad T490s Core i7 8th Gen 16GB 512GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Fresh stock: Lenovo ThinkPad T490s with Core i7 8th Gen, 16GB RAM and 512GB SSD. KSh 38,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkPad T490s – Core i7 8th Gen, 16GB / 512GB SSD | Zanatechnologies",
+  "description": "Fresh stock: Intel Core i7 8th Gen, 16GB RAM, 512GB SSD. KSh 38,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd/",
+  "name": "Lenovo ThinkPad T490s – Core i7 8th Gen, 16GB / 512GB SSD",
+  "full_name": "Lenovo ThinkPad T490s — Intel Core i7 8th Gen, 16GB RAM, 512GB SSD",
+  "sku": "LAPTOP-LENOVO-THINKPAD-T490S-I7-8G-16GB-512GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "38,000",
+  "price_raw": "38000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd.webp",
+    "alt": "Lenovo ThinkPad T490s laptop, open view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd-alt.webp",
+    "alt": "Lenovo ThinkPad T490s laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "Fresh stock: the Lenovo ThinkPad T490s, a slim and light 14-inch business laptop with the famous ThinkPad keyboard. Intel Core i7 8th Gen processor, a generous 16GB of RAM for smooth multitasking and a fast 512GB SSD. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i7%208th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%28SKU%3A%20LAPTOP-LENOVO-THINKPAD-T490S-I7-8G-16GB-512GB%29%20%E2%80%94%20KES%2038%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkPad%20T490s%2C%20Core%20i7%208th%20Gen%2016GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkPad T490s"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd/",
+    "image": "assets/images/products/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd.webp",
+    "alt": "Lenovo ThinkPad T490s laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Lenovo ThinkPad T490s – Core i5 8th Gen, 16GB / 256GB SSD",
+    "tags": [
+     "Core i5 8th Gen",
+     "16GB RAM",
+     "256GB SSD"
+    ],
+    "price": "31,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2031%2C000"
+   }
+  ]
+ },
+ "faq_heading": "ThinkPad Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkPad T490s with an Intel Core i7 8th generation processor, 16GB of RAM and a 512GB SSD."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

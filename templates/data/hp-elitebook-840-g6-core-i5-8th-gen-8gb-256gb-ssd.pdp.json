@@ -1,11 +1,11 @@
 {
  "meta": {
   "title": "HP EliteBook 840 G6 Core i5 8th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
-  "description": "Offer: HP EliteBook 840 G6 with Core i5 8th Gen, 8GB RAM and 256GB SSD, now KSh 30,500. In stock in Nairobi. Order via WhatsApp."
+  "description": "Offer: HP EliteBook 840 G6 with Core i5 8th Gen, 8GB RAM and 256GB SSD, now KSh 31,000. In stock in Nairobi. Order via WhatsApp."
  },
  "og": {
   "title": "HP EliteBook 840 G6 – Core i5 8th Gen, 8GB / 256GB | Zanatechnologies",
-  "description": "Offer: Intel Core i5 8th Gen, 8GB RAM, 256GB SSD, now KSh 30,500."
+  "description": "Offer: Intel Core i5 8th Gen, 8GB RAM, 256GB SSD, now KSh 31,000."
  },
  "category": {
   "slug": "laptops",
@@ -20,8 +20,8 @@
   "sku": "LAPTOP-HP-ELITEBOOK-840-G6-I5-8G-8GB-256GB",
   "brand_name": "HP",
   "brand_slug": "hp",
-  "price": "30,500",
-  "price_raw": "30500",
+  "price": "31,000",
+  "price_raw": "31000",
   "schema_availability": "https://schema.org/InStock",
   "type_label": "laptop",
   "type_label_cap": "Laptop",
@@ -41,8 +41,8 @@
     "label": "Offer"
    }
   ],
-  "description": "Offer: the HP EliteBook 840 G6 business laptop with an Intel Core i5 8th Gen processor, 8GB of RAM and a 256GB SSD, now at KES 30,500. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
-  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20(SKU%3A%20LAPTOP-HP-ELITEBOOK-840-G6-I5-8G-8GB-256GB)%20%E2%80%94%20KES%2030%2C500",
+  "description": "Offer: the HP EliteBook 840 G6 business laptop with an Intel Core i5 8th Gen processor, 8GB of RAM and a 256GB SSD, now at KES 31,000. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20(SKU%3A%20LAPTOP-HP-ELITEBOOK-840-G6-I5-8G-8GB-256GB)%20%E2%80%94%20KES%2031%2C000",
   "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20EliteBook%20840%20G6%2C%20Core%20i5%208th%20Gen%208GB%20%2F%20256GB%20SSD%3F",
   "specs": [
    {

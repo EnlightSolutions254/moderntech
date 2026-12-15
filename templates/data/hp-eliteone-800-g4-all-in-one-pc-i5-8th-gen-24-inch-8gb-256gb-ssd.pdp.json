@@ -8,13 +8,13 @@
   "description": "Core i5 8th Gen, 24 inch non-touch display, 8GB RAM, 256GB SSD. KSh 52,000. In stock in Nairobi."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+  "url": "/shop/monitors/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
   "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
   "full_name": "HP EliteOne 800 G4 All-in-One PC — Intel Core i5 8th Gen, 24\" Non-Touch Display, 8GB RAM, 256GB SSD",
   "sku": "AIO-HP-ELITEONE-800-G4-I5-8TH-24-8GB-256GB-SSD",
@@ -98,7 +98,7 @@
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20APC%20Easy%20UPS%20Battery%20Backup%20%E2%80%94%20KES%2021%2C500"
    },
    {
-    "url": "/shop/accessories/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+    "url": "/shop/monitors/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
     "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
     "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
     "badge_class": "badge--in-stock",

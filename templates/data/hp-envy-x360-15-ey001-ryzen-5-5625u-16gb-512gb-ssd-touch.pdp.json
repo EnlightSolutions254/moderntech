@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "title": "HP Envy x360 15-ey001 Ryzen 5 5625U 16GB 512GB SSD Touch | Price in Kenya | Zanatechnologies",
+  "description": "HP Envy x360 15 2-in-1 (15-ey001) with AMD Ryzen 5 5625U, Radeon graphics, 16GB RAM, 512GB SSD and touchscreen. KSh 85,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "HP Envy x360 15 – Ryzen 5 5625U, 16GB / 512GB SSD, Touch | Zanatechnologies",
+  "description": "AMD Ryzen 5 5625U, 16GB RAM, 512GB SSD, 15.6-inch x360 touchscreen. KSh 85,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-envy-x360-15-ey001-ryzen-5-5625u-16gb-512gb-ssd-touch/",
+  "name": "HP Envy x360 15 – Ryzen 5 5625U, 16GB / 512GB SSD, Touch",
+  "full_name": "HP Envy x360 15 2-in-1 (15-ey001) — AMD Ryzen 5 5625U with Radeon Graphics, 16GB RAM, 512GB SSD, Touchscreen",
+  "sku": "LAPTOP-HP-ENVY-X360-15-EY001-R5-5625U-16GB-512GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "85,000",
+  "price_raw": "85000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-envy-x360-15-ey001-ryzen-5-5625u-16gb-512gb-ssd-touch.webp",
+    "alt": "HP Envy x360 15 2-in-1 laptop, open view"
+   },
+   {
+    "src": "assets/images/products/hp-envy-x360-15-ey001-ryzen-5-5625u-16gb-512gb-ssd-touch-alt.webp",
+    "alt": "HP Envy x360 15 2-in-1 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "The HP Envy x360 15 (15-ey001), a 15.6-inch 2-in-1 with a touchscreen that folds 360° so you can use it as a laptop, tent or tablet. An AMD Ryzen 5 5625U processor (12 threads, ~2.3GHz) with Radeon graphics, 16GB of RAM and a fast 512GB SSD handle work, study and entertainment with ease. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Envy%20x360%2015%20%E2%80%93%20Ryzen%205%205625U%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%28SKU%3A%20LAPTOP-HP-ENVY-X360-15-EY001-R5-5625U-16GB-512GB%29%20%E2%80%94%20KES%2085%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Envy%20x360%2015%2C%20Ryzen%205%205625U%2016GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Envy x360 15 (15-ey001)"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD Ryzen 5 5625U (12 threads, ~2.3GHz)"
+   },
+   {
+    "label": "Graphics",
+    "value": "AMD Radeon"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "15.6-inch touchscreen, x360 (folds into a tablet)"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-envy-x360-13-core-i5-1230u-12th-gen-16gb-512gb-ssd-touch/",
+    "image": "assets/images/products/hp-envy-x360-13-core-i5-1230u-12th-gen-16gb-512gb-ssd-touch.webp",
+    "alt": "HP Envy x360 13 2-in-1 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP Envy x360 13 – Core i5-1230U 12th Gen, 16GB / 512GB SSD, Touch",
+    "tags": [
+     "Core i5 12th Gen",
+     "16GB RAM",
+     "512GB SSD",
+     "Touch x360"
+    ],
+    "price": "85,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Envy%20x360%2013%20%E2%80%93%20Core%20i5-1230U%2012th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2085%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Envy Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP Envy x360 15 (15-ey001) with an AMD Ryzen 5 5625U processor and Radeon graphics, 16GB of RAM, a 512GB SSD and an x360 touchscreen."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

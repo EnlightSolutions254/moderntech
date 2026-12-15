@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "title": "Lexar NM620 1TB M.2 2280 PCIe Gen3x4 NVMe SSD | Price in Kenya | Zanatechnologies",
+  "description": "Lexar NM620 1TB M.2 2280 PCIe Gen3x4 NVMe SSD, up to 3500MB/s read. KES 22,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lexar NM620 1TB M.2 NVMe SSD | Zanatechnologies",
+  "description": "1TB M.2 NVMe SSD, PCIe Gen3x4, up to 3500MB/s. KES 22,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lexar-nm620-1tb-m2-nvme-ssd/",
+  "name": "Lexar NM620 1TB M.2 NVMe SSD",
+  "full_name": "Lexar NM620 1TB M.2 2280 PCIe Gen3x4 NVMe SSD — Up to 3500MB/s Read",
+  "sku": "SSD-LEXAR-NM620-1TB",
+  "brand_name": "Lexar",
+  "brand_slug": "lexar",
+  "price": "22,000",
+  "price_raw": "22000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "SSD",
+  "type_label_cap": "SSD",
+  "images": [
+   {
+    "src": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd.webp",
+    "alt": "Lexar NM620 1TB M.2 NVMe SSD in retail box, front view"
+   },
+   {
+    "src": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd-alt.webp",
+    "alt": "Lexar NM620 1TB M.2 NVMe SSD, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lexar NM620 1TB M.2 2280 NVMe SSD on PCIe Gen3x4, with read speeds of up to 3500MB/s. Upgrade a laptop or desktop for much faster boot times, app loading and file transfers, with plenty of space for your files. New in its retail box. KES 22,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm it fits your machine before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2022%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20fit%20my%20laptop%20%2F%20PC%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lexar"
+   },
+   {
+    "label": "Model",
+    "value": "NM620"
+   },
+   {
+    "label": "Capacity",
+    "value": "1TB"
+   },
+   {
+    "label": "Form factor",
+    "value": "M.2 2280"
+   },
+   {
+    "label": "Interface",
+    "value": "PCIe Gen3x4 NVMe"
+   },
+   {
+    "label": "Read speed",
+    "value": "Up to 3500MB/s"
+   }
+  ],
+  "compatible_models": [
+   "Laptops and desktops with an M.2 2280 NVMe (PCIe) slot — confirm your model on WhatsApp"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/dahua-c910-512gb-m2-nvme-ssd/",
+    "image": "assets/images/products/dahua-c910-512gb-m2-nvme-ssd.webp",
+    "alt": "Dahua C910 512GB M.2 NVMe SSD in retail box, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dahua C910 512GB M.2 NVMe SSD",
+    "tags": [
+     "512GB",
+     "M.2 NVMe",
+     "2000MB/s"
+    ],
+    "price": "12,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dahua%20C910%20512GB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2012%2C000"
+   },
+   {
+    "url": "/shop/accessories/m2-nvme-ssd-external-case/",
+    "image": "assets/images/products/m2-nvme-ssd-external-case.webp",
+    "alt": "M.2 NVMe SSD external case, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "M.2 NVMe SSD External Case",
+    "tags": [
+     "M.2 NVMe",
+     "USB Type-C"
+    ],
+    "price": "1,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20NVMe%20SSD%20External%20Case%20%E2%80%94%20KES%201%2C500"
+   }
+  ]
+ },
+ "faq_heading": "SSD Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my laptop?",
+   "answer": "It fits laptops and desktops with an M.2 2280 slot that supports NVMe (PCIe). Send us your model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Can you install it and move my files?",
+   "answer": "Yes. Ask us on WhatsApp about installation and cloning your current drive to the new SSD."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

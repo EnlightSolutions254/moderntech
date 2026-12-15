@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "title": "Dahua C910 512GB M.2 PCIe Gen3x4 NVMe SSD | Price in Kenya | Zanatechnologies",
+  "description": "Dahua C910 512GB M.2 PCIe Gen3x4 NVMe SSD, 3D NAND, up to 2000MB/s. KES 12,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Dahua C910 512GB M.2 NVMe SSD | Zanatechnologies",
+  "description": "512GB M.2 NVMe SSD, PCIe Gen3x4, up to 2000MB/s. KES 12,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/dahua-c910-512gb-m2-nvme-ssd/",
+  "name": "Dahua C910 512GB M.2 NVMe SSD",
+  "full_name": "Dahua C910 512GB M.2 PCIe Gen3x4 NVMe 3D NAND SSD — Up to 2000MB/s",
+  "sku": "SSD-DAHUA-C910-512GB",
+  "brand_name": "Dahua",
+  "brand_slug": "dahua",
+  "price": "12,000",
+  "price_raw": "12000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "SSD",
+  "type_label_cap": "SSD",
+  "images": [
+   {
+    "src": "assets/images/products/dahua-c910-512gb-m2-nvme-ssd.webp",
+    "alt": "Dahua C910 512GB M.2 NVMe SSD in retail box, front view"
+   },
+   {
+    "src": "assets/images/products/dahua-c910-512gb-m2-nvme-ssd-alt.webp",
+    "alt": "Dahua C910 512GB M.2 NVMe SSD, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dahua C910 512GB M.2 NVMe SSD with 3D NAND on PCIe Gen3x4, with speeds of up to 2000MB/s. An affordable upgrade for laptops and desktops that brings faster boot times, app loading and file transfers. New in its retail box. KES 12,000, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm it fits your machine before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dahua%20C910%20512GB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2012%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Dahua%20C910%20512GB%20M.2%20NVMe%20SSD%20fit%20my%20laptop%20%2F%20PC%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dahua"
+   },
+   {
+    "label": "Model",
+    "value": "C910"
+   },
+   {
+    "label": "Capacity",
+    "value": "512GB"
+   },
+   {
+    "label": "Form factor",
+    "value": "M.2 2280"
+   },
+   {
+    "label": "Interface",
+    "value": "PCIe Gen3x4 NVMe"
+   },
+   {
+    "label": "Memory",
+    "value": "3D NAND"
+   },
+   {
+    "label": "Speed",
+    "value": "Up to 2000MB/s"
+   }
+  ],
+  "compatible_models": [
+   "Laptops and desktops with an M.2 2280 NVMe (PCIe) slot — confirm your model on WhatsApp"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lexar-nm620-1tb-m2-nvme-ssd/",
+    "image": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd.webp",
+    "alt": "Lexar NM620 1TB M.2 NVMe SSD in retail box, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lexar NM620 1TB M.2 NVMe SSD",
+    "tags": [
+     "1TB",
+     "M.2 NVMe",
+     "3500MB/s"
+    ],
+    "price": "22,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2022%2C000"
+   },
+   {
+    "url": "/shop/accessories/m2-nvme-ssd-external-case/",
+    "image": "assets/images/products/m2-nvme-ssd-external-case.webp",
+    "alt": "M.2 NVMe SSD external case, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "M.2 NVMe SSD External Case",
+    "tags": [
+     "M.2 NVMe",
+     "USB Type-C"
+    ],
+    "price": "1,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20M.2%20NVMe%20SSD%20External%20Case%20%E2%80%94%20KES%201%2C500"
+   }
+  ]
+ },
+ "faq_heading": "SSD Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my laptop?",
+   "answer": "It fits laptops and desktops with an M.2 2280 slot that supports NVMe (PCIe). Send us your model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Can you install it and move my files?",
+   "answer": "Yes. Ask us on WhatsApp about installation and cloning your current drive to the new SSD."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

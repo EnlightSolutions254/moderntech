@@ -208,10 +208,10 @@
     "8GB RAM",
     "256GB SSD"
    ],
-   "price": "30,500",
+   "price": "31,000",
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2030%2C500"
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2031%2C000"
   },
   {
    "url": "/shop/laptops/hp-chromebook-x360-touchscreen-4gb-32gb/",
@@ -684,6 +684,304 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20HyperX%20OMEN%2015%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20RTX%205060%208GB%20%E2%80%94%20KES%20235%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-omnibook-5-16-core-ultra-7-16gb-1tb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New",
+   "image": "assets/images/products/hp-omnibook-5-16-core-ultra-7-16gb-1tb-ssd-touch.webp",
+   "alt": "HP OmniBook 5 AI 16-inch laptop, open view",
+   "name": "HP OmniBook 5 AI 16\" – Core Ultra 7, 16GB / 1TB SSD, Touch",
+   "tags": [
+    "Core Ultra 7 255U",
+    "16GB RAM",
+    "1TB SSD",
+    "16\" Touch"
+   ],
+   "price": "135,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%205%20AI%2016%22%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20Touch%20%E2%80%94%20KES%20135%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-820-g3-core-i5-6th-gen-8gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitebook-820-g3-core-i5-6th-gen-8gb-256gb-ssd.webp",
+   "alt": "HP EliteBook 820 G3 laptop, open view",
+   "name": "HP EliteBook 820 G3 – Core i5 6th Gen, 8GB / 256GB SSD, Non-Touch",
+   "tags": [
+    "Core i5 6th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "Non-Touch"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20820%20G3%20%E2%80%93%20Core%20i5%206th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/laptops/dell-latitude-7390-2-in-1-core-i5-8th-gen-8gb-256gb-ssd-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/dell-latitude-7390-2-in-1-core-i5-8th-gen-8gb-256gb-ssd-touch.webp",
+   "alt": "Dell Latitude 7390 2-in-1 laptop, open view",
+   "name": "Dell Latitude 7390 2-in-1 – Core i5 8th Gen, 8GB / 256GB SSD, Touch x360",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "Touch x360"
+   ],
+   "price": "30,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Latitude%207390%202-in-1%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20x360%20%E2%80%94%20KES%2030%2C000"
+  },
+  {
+   "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd.webp",
+   "alt": "Lenovo ThinkPad T490s laptop, open view",
+   "name": "Lenovo ThinkPad T490s – Core i5 8th Gen, 16GB / 256GB SSD",
+   "tags": [
+    "Core i5 8th Gen",
+    "16GB RAM",
+    "256GB SSD"
+   ],
+   "price": "31,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2031%2C000"
+  },
+  {
+   "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd.webp",
+   "alt": "Lenovo ThinkPad T490s laptop, open view",
+   "name": "Lenovo ThinkPad T490s – Core i7 8th Gen, 16GB / 512GB SSD",
+   "tags": [
+    "Core i7 8th Gen",
+    "16GB RAM",
+    "512GB SSD"
+   ],
+   "price": "38,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i7%208th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-x360-830-g6-core-i5-8th-gen-8gb-256gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-elitebook-x360-830-g6-core-i5-8th-gen-8gb-256gb-ssd-touch.webp",
+   "alt": "HP EliteBook x360 830 G6 laptop, open view",
+   "name": "HP EliteBook x360 830 G6 – Core i5 8th Gen, 8GB / 256GB SSD, Touch x360",
+   "tags": [
+    "Core i5 8th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "Touch x360"
+   ],
+   "price": "37,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20x360%20830%20G6%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20x360%20%E2%80%94%20KES%2037%2C000"
+  },
+  {
+   "url": "/shop/laptops/lenovo-thinkpad-t470s-core-i5-7th-gen-8gb-256gb-ssd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lenovo-thinkpad-t470s-core-i5-7th-gen-8gb-256gb-ssd.webp",
+   "alt": "Lenovo ThinkPad T470s laptop, open view",
+   "name": "Lenovo ThinkPad T470s – Core i5 7th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 7th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T470s%20%E2%80%93%20Core%20i5%207th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-x360-1040-g7-core-i5-10th-gen-36gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-elitebook-x360-1040-g7-core-i5-10th-gen-36gb-512gb-ssd-touch.webp",
+   "alt": "HP EliteBook x360 1040 G7 laptop, open view",
+   "name": "HP EliteBook x360 1040 G7 – Core i5 10th Gen, 16GB / 512GB SSD, Touch x360",
+   "tags": [
+    "Core i5 10th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "Touch x360"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20x360%201040%20G7%20%E2%80%93%20Core%20i5%2010th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20x360%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-830-g11-x360-core-ultra-7-165u-32gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-elitebook-830-g11-x360-core-ultra-7-165u-32gb-512gb-ssd-touch.webp",
+   "alt": "HP EliteBook 830 G11 x360 laptop, open view",
+   "name": "HP EliteBook 830 G11 x360 – Core Ultra 7 165U, 32GB / 512GB SSD, Touch",
+   "tags": [
+    "Core Ultra 7 165U",
+    "32GB RAM",
+    "512GB SSD",
+    "Touch x360",
+    "2024"
+   ],
+   "price": "95,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G11%20x360%20%E2%80%93%20Core%20Ultra%207%20165U%2C%2032GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2095%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-x360-830-g10-core-i7-13th-gen-32gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-elitebook-x360-830-g10-core-i7-13th-gen-32gb-512gb-ssd-touch.webp",
+   "alt": "HP EliteBook x360 830 G10 laptop, open view",
+   "name": "HP EliteBook x360 830 G10 – Core i7 13th Gen, 32GB / 512GB SSD, Touch",
+   "tags": [
+    "Core i7 13th Gen",
+    "32GB RAM",
+    "512GB SSD",
+    "Touch x360"
+   ],
+   "price": "75,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20x360%20830%20G10%20%E2%80%93%20Core%20i7%2013th%20Gen%2C%2032GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2075%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-zbook-firefly-14-g8-core-i7-11th-gen-36gb-512gb-ssd-t500/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-zbook-firefly-14-g8-core-i7-11th-gen-36gb-512gb-ssd-t500.webp",
+   "alt": "HP ZBook Firefly 14 G8 laptop, open view",
+   "name": "HP ZBook Firefly 14 G8 – Core i7 11th Gen, 36GB / 512GB SSD, NVIDIA T500 4GB",
+   "tags": [
+    "Core i7 11th Gen",
+    "36GB RAM",
+    "512GB SSD",
+    "T500 4GB"
+   ],
+   "price": "71,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ZBook%20Firefly%2014%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2036GB%20%2F%20512GB%20SSD%2C%20NVIDIA%20T500%204GB%20%E2%80%94%20KES%2071%2C000"
+  },
+  {
+   "url": "/shop/laptops/microsoft-surface-pro-13-inch-16gb-512gb-ssd/",
+   "brand_slug": "microsoft",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New",
+   "image": "assets/images/products/microsoft-surface-pro-13-inch-16gb-512gb-ssd.webp",
+   "alt": "Microsoft Surface Pro 13-inch, sealed retail box",
+   "name": "Microsoft Surface Pro 13\" – 16GB / 512GB SSD",
+   "tags": [
+    "13\" Touch",
+    "16GB RAM",
+    "512GB SSD",
+    "1 Yr Warranty"
+   ],
+   "price": "225,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Microsoft%20Surface%20Pro%2013%22%20%E2%80%93%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%20225%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-envy-x360-13-core-i5-1230u-12th-gen-16gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-envy-x360-13-core-i5-1230u-12th-gen-16gb-512gb-ssd-touch.webp",
+   "alt": "HP Envy x360 13 2-in-1 laptop, open view",
+   "name": "HP Envy x360 13 – Core i5-1230U 12th Gen, 16GB / 512GB SSD, Touch",
+   "tags": [
+    "Core i5 12th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "Touch x360"
+   ],
+   "price": "85,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Envy%20x360%2013%20%E2%80%93%20Core%20i5-1230U%2012th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2085%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-envy-x360-15-ey001-ryzen-5-5625u-16gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-envy-x360-15-ey001-ryzen-5-5625u-16gb-512gb-ssd-touch.webp",
+   "alt": "HP Envy x360 15 2-in-1 laptop, open view",
+   "name": "HP Envy x360 15 – Ryzen 5 5625U, 16GB / 512GB SSD, Touch",
+   "tags": [
+    "Ryzen 5 5625U",
+    "16GB RAM",
+    "512GB SSD",
+    "Touch x360"
+   ],
+   "price": "85,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Envy%20x360%2015%20%E2%80%93%20Ryzen%205%205625U%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2085%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb.webp",
+   "alt": "HP Victus 15 gaming laptop, open view",
+   "name": "HP Victus 15 – Core i7-13620H, 16GB / 512GB SSD, RTX 5060 8GB, 144Hz",
+   "tags": [
+    "Core i7 13th Gen",
+    "RTX 5060 8GB",
+    "16GB DDR5",
+    "144Hz"
+   ],
+   "price": "160,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015%20%E2%80%93%20Core%20i7-13620H%2C%2016GB%20%2F%20512GB%20SSD%2C%20RTX%205060%208GB%2C%20144Hz%20%E2%80%94%20KES%20160%2C000"
   }
  ]
 }

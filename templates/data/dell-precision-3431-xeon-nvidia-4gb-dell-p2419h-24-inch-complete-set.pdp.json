@@ -8,13 +8,13 @@
   "description": "Intel Xeon, 8GB / 500GB HDD, 4GB NVIDIA graphics, Dell P2419H 24-inch frameless monitor, all accessories. KSh 50,000."
  },
  "category": {
-  "slug": "accessories",
-  "url": "/shop/accessories/",
-  "name": "Accessories"
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
  },
  "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
  "product": {
-  "url": "/shop/accessories/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
+  "url": "/shop/monitors/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
   "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
   "full_name": "Complete Workstation Set — Dell Precision 3431 Intel Xeon, 8GB RAM, 500GB HDD, 4GB NVIDIA Graphics with Dell P2419H 24-inch Frameless Monitor and Accessories",
   "sku": "SET-DELL-PRECISION-3431-XEON-P2419H",

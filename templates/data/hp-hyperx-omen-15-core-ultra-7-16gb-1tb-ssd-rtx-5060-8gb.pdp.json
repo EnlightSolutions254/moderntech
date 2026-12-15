@@ -81,7 +81,24 @@
   "compatible_models": [
    "Complete laptop — no compatibility check needed"
   ],
-  "related": []
+  "related": [
+   {
+    "url": "/shop/laptops/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb/",
+    "image": "assets/images/products/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP Victus 15 gaming laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP Victus 15 – Core i7-13620H, 16GB / 512GB SSD, RTX 5060 8GB, 144Hz",
+    "tags": [
+     "Core i7 13th Gen",
+     "RTX 5060 8GB",
+     "16GB DDR5",
+     "144Hz"
+    ],
+    "price": "160,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015%20%E2%80%93%20Core%20i7-13620H%2C%2016GB%20%2F%20512GB%20SSD%2C%20RTX%205060%208GB%2C%20144Hz%20%E2%80%94%20KES%20160%2C000"
+   }
+  ]
  },
  "faq_heading": "Gaming Laptop Questions",
  "faqs": [

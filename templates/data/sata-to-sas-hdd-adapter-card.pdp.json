@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "title": "SATA to SAS HDD Adapter Card – 6Gbps | Price in Kenya | Zanatechnologies",
+  "description": "SATA to SAS HDD Adapter Card (ADPTSAS-L01) — 6Gbps SATA 3.0 22-Pin to SAS 29-Pin for 2.5/3.5-inch SAS Hard Drives and SSDs. KES 750. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "SATA to SAS HDD Adapter Card – 6Gbps | Zanatechnologies",
+  "description": "SATA to SAS HDD Adapter Card – 6Gbps. KES 750. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/sata-to-sas-hdd-adapter-card/",
+  "name": "SATA to SAS HDD Adapter Card – 6Gbps",
+  "full_name": "SATA to SAS HDD Adapter Card (ADPTSAS-L01) — 6Gbps SATA 3.0 22-Pin to SAS 29-Pin for 2.5/3.5-inch SAS Hard Drives and SSDs",
+  "sku": "ADP-SATA-SAS-ADPTSAS-L01",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "750",
+  "price_raw": "750",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "adapter",
+  "type_label_cap": "Adapter",
+  "images": [
+   {
+    "src": "assets/images/products/sata-to-sas-hdd-adapter-card.webp",
+    "alt": "SATA to SAS HDD adapter card, angled view showing SATA connector"
+   },
+   {
+    "src": "assets/images/products/sata-to-sas-hdd-adapter-card-alt.webp",
+    "alt": "SATA to SAS adapter card, top view with SATA IN port"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Compact SATA to SAS adapter card (model ADPTSAS-L01) that lets you connect a SAS hard drive or SSD to the ordinary SATA port of a regular computer. It plugs into a SATA 22-pin (7+15) connection and outputs to a SAS 29-pin drive, at speeds up to 6Gbps, and supports both 2.5-inch and 3.5-inch SAS drives. Works with Windows 7, 10, 11 and Linux. Available with or without a cable. KES 750, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20SATA%20to%20SAS%20HDD%20Adapter%20Card%20%E2%80%93%206Gbps%20%E2%80%94%20KES%20750",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20SATA%20to%20SAS%20HDD%20Adapter%20Card%20%E2%80%93%206Gbps%20work%20with%20my%20setup%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Model",
+    "value": "ADPTSAS-L01"
+   },
+   {
+    "label": "Input",
+    "value": "SATA 22-pin (7+15)"
+   },
+   {
+    "label": "Output",
+    "value": "SAS 29-pin"
+   },
+   {
+    "label": "Speed",
+    "value": "6Gbps"
+   },
+   {
+    "label": "Supports",
+    "value": "SAS 2.5-inch and 3.5-inch HDDs / SSDs"
+   },
+   {
+    "label": "OS support",
+    "value": "Windows 7, 10, 11, Linux"
+   },
+   {
+    "label": "Material / colour",
+    "value": "ABS, black"
+   },
+   {
+    "label": "Options",
+    "value": "Type A: without cable · Type B: with cable"
+   },
+   {
+    "label": "Not supported",
+    "value": "U.2 drives"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/wd-purple-surveillance-hdd/",
+    "image": "assets/images/products/wd-purple-surveillance-hdd.webp",
+    "alt": "Western Digital WD Purple surveillance hard drive, label view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "WD Purple Surveillance HDD (1TB–6TB)",
+    "tags": [
+     "Surveillance HDD",
+     "3.5\"",
+     "1TB–6TB"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20a%20WD%20Purple%20Surveillance%20HDD%20%E2%80%94%20please%20let%20me%20know%20availability%20for%20my%20chosen%20capacity"
+   }
+  ]
+ },
+ "faq_heading": "Adapter Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my drive?",
+   "answer": "It works with 2.5-inch and 3.5-inch SAS hard drives and SSDs. It does not support U.2 drives."
+  },
+  {
+   "question": "My drive isn't recognised — what should I do?",
+   "answer": "Try connecting it to a different SATA port on your computer. If it still isn't detected, message us on WhatsApp."
+  },
+  {
+   "question": "Does it come with a cable?",
+   "answer": "It comes in two versions: Type A without a cable and Type B with a cable. Tell us which one you want on WhatsApp."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

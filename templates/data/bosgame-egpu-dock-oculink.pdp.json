@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "title": "Bosgame eGPU Dock OCuLink | Price in Kenya | Zanatechnologies",
+  "description": "Bosgame eGPU external graphics dock for mini PCs and laptops: OCuLink, 2 × HDMI, 2 × DisplayPort, USB-C, USB-A, Ethernet. KES 100,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "Bosgame eGPU Dock – OCuLink, HDMI & DisplayPort | Zanatechnologies",
+  "description": "External graphics dock with OCuLink, 2 HDMI, 2 DP, Ethernet. KES 100,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/bosgame-egpu-dock-oculink/",
+  "name": "Bosgame eGPU Dock – OCuLink, HDMI & DisplayPort",
+  "full_name": "Bosgame eGPU External Graphics Dock — OCuLink, 2 × HDMI, 2 × DisplayPort, USB-C, USB-A, Ethernet",
+  "sku": "EGPU-BOSGAME-DOCK",
+  "brand_name": "Bosgame",
+  "brand_slug": "bosgame",
+  "price": "100,000",
+  "price_raw": "100000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "eGPU dock",
+  "type_label_cap": "eGPU Dock",
+  "images": [
+   {
+    "src": "assets/images/products/bosgame-egpu-dock-oculink.webp",
+    "alt": "Bosgame eGPU dock with box, stand, OCuLink and USB-C cables"
+   },
+   {
+    "src": "assets/images/products/bosgame-egpu-dock-oculink-alt.webp",
+    "alt": "Bosgame eGPU dock side view showing DisplayPort, HDMI, OCuLink, USB-C, Ethernet and USB ports"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Bosgame eGPU, an external graphics dock that adds desktop-class graphics power to a mini PC or laptop. Connect over OCuLink for full-speed graphics, then plug your screens into its 2 HDMI and 2 DisplayPort outputs. It also adds a USB-C port, a USB-A port and Ethernet, and stands upright on its own base. Comes in its box with the OCuLink cable, USB-C cables and power cable. Ideal with mini PCs like the Minisforum AtomMan X7 Ti and Beelink GTi 14 Ultra for gaming, 3D rendering, video editing and AI work. Message us on WhatsApp to confirm the graphics card inside and compatibility with your machine before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bosgame%20eGPU%20Dock%20%E2%80%93%20OCuLink%2C%20HDMI%20%26%20DisplayPort%20%E2%80%94%20KES%20100%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Bosgame%20eGPU%20dock%20work%20with%20my%20PC%20%2F%20laptop%3F%20Which%20graphics%20card%20is%20inside%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Bosgame"
+   },
+   {
+    "label": "Type",
+    "value": "External GPU (eGPU) dock"
+   },
+   {
+    "label": "Connection to PC",
+    "value": "OCuLink (cable included)"
+   },
+   {
+    "label": "Display outputs",
+    "value": "2 × HDMI, 2 × DisplayPort"
+   },
+   {
+    "label": "Other ports",
+    "value": "USB-C, USB-A, Ethernet, DC in"
+   },
+   {
+    "label": "In the box",
+    "value": "Dock, stand, OCuLink cable, USB-C cables, power cable"
+   }
+  ],
+  "compatible_models": [
+   "Mini PCs and laptops with an OCuLink port — confirm your model on WhatsApp"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd/",
+    "image": "assets/images/products/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd.webp",
+    "alt": "Minisforum AtomMan X7 Ti mini PC with touchscreen stats display, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "Open Box",
+    "name": "Minisforum AtomMan X7 Ti Mini PC – Core Ultra 9 185H, 16GB / 1TB SSD",
+    "tags": [
+     "Mini PC",
+     "Core Ultra 9",
+     "16GB DDR5",
+     "1TB NVMe",
+     "Open Box"
+    ],
+    "price": "109,999",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Minisforum%20AtomMan%20X7%20Ti%20Mini%20PC%20%E2%80%93%20Core%20Ultra%209%20185H%2C%2016GB%20%2F%201TB%20SSD%20%28Open%20Box%29%20%E2%80%94%20KES%20109%2C999"
+   },
+   {
+    "url": "/shop/accessories/beelink-gti-14-ultra-mini-pc/",
+    "image": "assets/images/products/beelink-gti-14-ultra-mini-pc.webp",
+    "alt": "Beelink GTi 14 Ultra mini PC with eGPU dock, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Beelink GTi 14 Ultra Mini PC",
+    "tags": [
+     "Core Ultra 9 185H",
+     "32GB DDR5",
+     "1TB NVMe",
+     "eGPU Dock Included"
+    ],
+    "price": "160,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28without%20GPU%29%20%E2%80%94%20KES%20160%2C000"
+   }
+  ]
+ },
+ "faq_heading": "eGPU Questions",
+ "faqs": [
+  {
+   "question": "What is an eGPU?",
+   "answer": "An eGPU (external graphics) dock connects a powerful graphics card to a mini PC or laptop, giving it much better performance for gaming, rendering, editing and AI."
+  },
+  {
+   "question": "Will it work with my computer?",
+   "answer": "It connects over OCuLink, which many modern mini PCs have, such as the Minisforum AtomMan X7 Ti. Send us your model on WhatsApp and we'll confirm."
+  },
+  {
+   "question": "Which graphics card is inside?",
+   "answer": "Message us on WhatsApp and we'll confirm the graphics card and its specs before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

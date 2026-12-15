@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "title": "Large Desk Mat Extended Mouse Pad | Price in Kenya | Zanatechnologies",
+  "description": "Large desk mat / extended mouse pad with stitched edges, fits keyboard and mouse. Plain black or patterned. KES 3,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Large Desk Mat – Extended Mouse Pad | Zanatechnologies",
+  "description": "Extended mouse pad with stitched edges. KES 3,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/large-desk-mat-extended-mouse-pad/",
+  "name": "Large Desk Mat – Extended Mouse Pad",
+  "full_name": "Large Desk Mat / Extended Mouse Pad with Stitched Edges",
+  "sku": "ACC-DESK-MAT-XL",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "3,500",
+  "price_raw": "3500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desk mat",
+  "type_label_cap": "Desk Mat",
+  "images": [
+   {
+    "src": "assets/images/products/large-desk-mat-extended-mouse-pad.webp",
+    "alt": "Large plain black desk mat, rolled"
+   },
+   {
+    "src": "assets/images/products/large-desk-mat-extended-mouse-pad-alt.webp",
+    "alt": "Large patterned desk mat, rolled"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Large desk mat (extended mouse pad) big enough for your keyboard and mouse together. Smooth surface for accurate mouse tracking, a non-slip base and stitched edges that resist fraying. Available in plain black or with a printed pattern. KES 3,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Large%20Desk%20Mat%20%E2%80%93%20Extended%20Mouse%20Pad%20%E2%80%94%20KES%203%2C500%0ADesign%20%28plain%20black%20or%20patterned%29%3A%20",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Large%20Desk%20Mat%20%E2%80%93%20Extended%20Mouse%20Pad%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Desk mat / extended mouse pad"
+   },
+   {
+    "label": "Edges",
+    "value": "Stitched, anti-fray"
+   },
+   {
+    "label": "Designs",
+    "value": "Plain black or patterned (ask on WhatsApp)"
+   },
+   {
+    "label": "Fits",
+    "value": "Keyboard and mouse together"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/mouse-pad/",
+    "image": "assets/images/products/mouse-pad.webp",
+    "alt": "Mouse pad with smooth surface, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Mouse Pad",
+    "tags": [
+     "Smooth Surface",
+     "Non-slip Base"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mouse%20Pad%20%E2%80%94%20KES%202%2C000"
+   },
+   {
+    "url": "/shop/accessories/wireless-keyboard/",
+    "image": "assets/images/products/wireless-keyboard.webp",
+    "alt": "Wireless keyboard, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Wireless Keyboard",
+    "tags": [
+     "Wireless"
+    ],
+    "price": "3,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Keyboard%20%E2%80%94%20KES%203%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Desk Mat Questions",
+ "faqs": [
+  {
+   "question": "Which designs are available?",
+   "answer": "Plain black and a patterned design. Tell us which one you want on WhatsApp, or ask for photos of what's in stock."
+  },
+  {
+   "question": "What size is it?",
+   "answer": "It is large enough to hold a keyboard and mouse. Message us on WhatsApp for the exact size."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

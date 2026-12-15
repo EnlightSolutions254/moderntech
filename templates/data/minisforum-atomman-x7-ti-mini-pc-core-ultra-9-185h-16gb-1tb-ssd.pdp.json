@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Minisforum AtomMan X7 Ti Mini PC Core Ultra 9 185H 16GB 1TB | Price in Kenya | Zanatechnologies",
+  "description": "Open box Minisforum AtomMan X7 Ti mini PC: Intel Core Ultra 9 185H, 16GB DDR5, 1TB NVMe, USB4, OCuLink, touchscreen stats display. KES 109,999."
+ },
+ "og": {
+  "title": "Minisforum AtomMan X7 Ti Mini PC – Core Ultra 9 185H, 16GB / 1TB SSD | Zanatechnologies",
+  "description": "Open box: Core Ultra 9 185H, 16GB DDR5, 1TB NVMe, USB4, OCuLink. KES 109,999."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd/",
+  "name": "Minisforum AtomMan X7 Ti Mini PC – Core Ultra 9 185H, 16GB / 1TB SSD",
+  "full_name": "Minisforum AtomMan X7 Ti Mini PC — Intel Core Ultra 9 185H, 16GB DDR5, 1TB NVMe SSD, Arc Graphics, Open Box",
+  "sku": "MINIPC-MINISFORUM-ATOMMAN-X7TI-U9-185H-16GB-1TB",
+  "brand_name": "Minisforum",
+  "brand_slug": "minisforum",
+  "price": "109,999",
+  "price_raw": "109999",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd.webp",
+    "alt": "Minisforum AtomMan X7 Ti mini PC with touchscreen stats display, front view"
+   },
+   {
+    "src": "assets/images/products/minisforum-atomman-x7-ti-mini-pc-core-ultra-9-185h-16gb-1tb-ssd-alt.webp",
+    "alt": "Minisforum AtomMan X7 Ti mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Open Box"
+   }
+  ],
+  "description": "Open box Minisforum AtomMan X7 Ti, a powerful mini PC that fits in the palm of your hand. An Intel Core Ultra 9 185H (16 cores / 22 threads, up to 5.1GHz) with a built-in NPU of up to 35 TOPS for AI tasks, 16GB of DDR5-5600 RAM and a 1TB NVMe SSD, with a spare NVMe slot for more storage. It has Intel Arc graphics, a fingerprint power button, a built-in webcam with Windows Hello face login and a front touchscreen that shows live system stats. Wi-Fi 6, Bluetooth 5.3, two USB4 ports and an OCuLink port let you add an external graphics card for gaming and rendering. Comes with its box.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Minisforum%20AtomMan%20X7%20Ti%20Mini%20PC%20%E2%80%93%20Core%20Ultra%209%20185H%2C%2016GB%20%2F%201TB%20SSD%20%28Open%20Box%2C%20SKU%3A%20MINIPC-MINISFORUM-ATOMMAN-X7TI-U9-185H-16GB-1TB%29%20%E2%80%94%20KES%20109%2C999",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Minisforum%20AtomMan%20X7%20Ti%2C%20and%20the%20price%20with%20the%20optional%20RX%207600M%20XT%20eGPU%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Minisforum"
+   },
+   {
+    "label": "Model",
+    "value": "AtomMan X7 Ti"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC"
+   },
+   {
+    "label": "Condition",
+    "value": "Open box, with box"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core Ultra 9 185H (16 cores / 22 threads, up to 5.1GHz)"
+   },
+   {
+    "label": "AI",
+    "value": "NPU, up to 35 TOPS"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB DDR5 5600MHz"
+   },
+   {
+    "label": "Storage",
+    "value": "1TB NVMe SSD + extra NVMe slot"
+   },
+   {
+    "label": "Graphics",
+    "value": "Intel Arc (8GB shared)"
+   },
+   {
+    "label": "Security",
+    "value": "Fingerprint power button, IR camera (Windows Hello face login)"
+   },
+   {
+    "label": "Extras",
+    "value": "Built-in webcam, front touchscreen stats display"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 6, Bluetooth 5.3"
+   },
+   {
+    "label": "Ports",
+    "value": "3 × USB 3.2, 2 × USB4 Type-C, HDMI, DisplayPort, OCuLink (eGPU), SD card slot, audio jack"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/bosgame-egpu-dock-oculink/",
+    "image": "assets/images/products/bosgame-egpu-dock-oculink.webp",
+    "alt": "Bosgame eGPU dock with box, stand, OCuLink and USB-C cables",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Bosgame eGPU Dock – OCuLink, HDMI & DisplayPort",
+    "tags": [
+     "eGPU",
+     "OCuLink",
+     "2 HDMI + 2 DP"
+    ],
+    "price": "100,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bosgame%20eGPU%20Dock%20%E2%80%93%20OCuLink%2C%20HDMI%20%26%20DisplayPort%20%E2%80%94%20KES%20100%2C000"
+   },
+   {
+    "url": "/shop/accessories/beelink-gti-14-ultra-mini-pc/",
+    "image": "assets/images/products/beelink-gti-14-ultra-mini-pc.webp",
+    "alt": "Beelink GTi 14 Ultra mini PC with eGPU dock, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Beelink GTi 14 Ultra Mini PC",
+    "tags": [
+     "Core Ultra 9 185H",
+     "32GB DDR5",
+     "1TB NVMe",
+     "eGPU Dock Included"
+    ],
+    "price": "160,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Beelink%20GTi%2014%20Ultra%20Mini%20PC%20%28without%20GPU%29%20%E2%80%94%20KES%20160%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "What does open box mean?",
+   "answer": "It has been unboxed but is in like-new condition, and it comes with its original box."
+  },
+  {
+   "question": "Can I add a graphics card?",
+   "answer": "Yes. The OCuLink and USB4 ports support an external GPU. An optional Radeon RX 7600M XT 8GB eGPU dock (2 HDMI, 2 DisplayPort, M.2, USB4 Type-C and OCuLink) is available. Ask us on WhatsApp for the price."
+  },
+  {
+   "question": "Can I add more storage?",
+   "answer": "Yes. There is a spare NVMe SSD slot for extra storage."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}
