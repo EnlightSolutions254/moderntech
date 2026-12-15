@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "title": "Laptop Stand with 7-in-1 USB-C Hub | Price in Kenya | Zanatechnologies",
+  "description": "Laptop Stand with 7-in-1 USB-C Hub. KES 4,300. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Laptop Stand with 7-in-1 USB-C Hub | Zanatechnologies",
+  "description": "Laptop Stand with 7-in-1 USB-C Hub. KES 4,300. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/laptop-stand-with-7-in-1-usb-c-hub/",
+  "name": "Laptop Stand with 7-in-1 USB-C Hub",
+  "full_name": "Laptop Stand with 7-in-1 USB-C Hub",
+  "sku": "HUB-LAPTOP-STAND-WITH-7-IN-1-USB",
+  "brand_name": "Zanatechnologies",
+  "brand_slug": "universal",
+  "price": "4,300",
+  "price_raw": "4300",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "USB-C hub",
+  "type_label_cap": "USB-C Hub",
+  "images": [
+   {
+    "src": "assets/images/products/laptop-stand-with-7-in-1-usb-c-hub.webp",
+    "alt": "Laptop stand with built-in 7-in-1 USB-C hub"
+   },
+   {
+    "src": "assets/images/products/laptop-stand-with-7-in-1-usb-c-hub-alt.webp",
+    "alt": "Laptop stand with 7-in-1 USB-C hub, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Laptop stand with a built-in 7-in-1 USB-C hub. It raises your laptop to a more comfortable viewing height and adds extra ports for screens and USB devices at the same time, keeping your desk neat. Message us on WhatsApp to confirm the exact ports before you order. KES 4,300, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Stand%20with%207-in-1%20USB-C%20Hub%20%E2%80%94%20KES%204%2C300",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Laptop%20Stand%20with%207-in-1%20USB-C%20Hub%20work%20with%20my%20laptop%3F%20My%20model%20is%3A%20",
+  "key_features": [
+   "4K UHD HDMI output for external displays",
+   "USB-C Power Delivery (PD) charging",
+   "USB 3.0 ports for fast data transfer",
+   "RJ45 Ethernet port for wired internet connectivity",
+   "SD and TF card readers",
+   "Compact, portable and stylish design",
+   "Plug-and-play connectivity"
+  ],
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Laptop stand with built-in USB-C hub"
+   },
+   {
+    "label": "Hub",
+    "value": "7-in-1 (confirm ports on WhatsApp)"
+   },
+   {
+    "label": "Compatibility",
+    "value": "USB-C laptops"
+   }
+  ],
+  "compatible_models": [
+   "USB-C laptops and supported devices (video output and USB-C hub functionality required)"
+  ],
+  "related": []
+ },
+ "faq_heading": "USB-C Hub Questions",
+ "faqs": [
+  {
+   "question": "Will this hub work with my laptop?",
+   "answer": "It suits laptops, MacBooks and other USB-C devices that support video output and USB-C hub functionality. Send us your laptop model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "What ports does it have?",
+   "answer": "It has 4K UHD HDMI, USB 3.0, an RJ45 Ethernet port, SD and TF card readers, and USB-C Power Delivery (PD) charging."
+  },
+  {
+   "question": "Can I charge my laptop through it?",
+   "answer": "Yes, it supports USB-C Power Delivery (PD) charging."
+  },
+  {
+   "question": "Do I need to install anything?",
+   "answer": "No. It is plug-and-play."
+  }
+ ],
+ "hidden": true
+}

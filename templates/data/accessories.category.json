@@ -759,10 +759,10 @@
     "PD Charging",
     "RJ45 Ethernet"
    ],
-   "price": "2,000",
+   "price": "2,800",
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C000"
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C800"
   },
   {
    "url": "/shop/accessories/faux-leather-waterproof-laptop-sleeve-12-13-inch/",
@@ -1564,6 +1564,903 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ASUS%20ROG%20Strix%20Custom%20Build%20PC%20%E2%80%93%20Ryzen%209%209950X3D%2C%20RTX%204080%20Super%2016GB%2C%2032GB%20%2F%201TB%20%E2%80%94%20KES%20565%2C000"
+  },
+  {
+   "url": "/shop/accessories/canon-bh-4-black-print-head/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-bh-4-black-print-head.webp",
+   "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+   "name": "Canon BH-4 Black Print Head",
+   "tags": [
+    "Genuine",
+    "Black",
+    "PIXMA"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20BH-4%20Black%20Print%20Head%20%E2%80%94%20KES%203%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-ch-4-color-print-head/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-ch-4-color-print-head.webp",
+   "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+   "name": "Canon CH-4 Color Print Head",
+   "tags": [
+    "Genuine",
+    "Color",
+    "PIXMA"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CH-4%20Color%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-bh-40-black-print-head/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-bh-40-black-print-head.webp",
+   "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+   "name": "Canon BH-40 Black Print Head",
+   "tags": [
+    "Genuine",
+    "Black",
+    "PIXMA"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20BH-40%20Black%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-ch-40-color-print-head/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-ch-40-color-print-head.webp",
+   "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+   "name": "Canon CH-40 Color Print Head",
+   "tags": [
+    "Genuine",
+    "Color",
+    "PIXMA"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CH-40%20Color%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+  },
+  {
+   "url": "/shop/accessories/epson-l3310-ink-tank-printer/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/epson-l3310-ink-tank-printer.webp",
+   "alt": "Epson L3310 ink tank printer, front view",
+   "name": "Epson L3310 Ink Tank Printer",
+   "tags": [
+    "Ink Tank"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3310%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer.webp",
+   "alt": "Epson L3250 3-in-1 ink tank printer, front view",
+   "name": "Epson L3250 3-in-1 Ink Tank Printer",
+   "tags": [
+    "3-in-1",
+    "Ink Tank"
+   ],
+   "price": "25,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C500"
+  },
+  {
+   "url": "/shop/accessories/epson-l3260-3-in-1-ink-tank-printer/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/epson-l3260-3-in-1-ink-tank-printer.webp",
+   "alt": "Epson L3260 3-in-1 ink tank printer, front view",
+   "name": "Epson L3260 3-in-1 Ink Tank Printer",
+   "tags": [
+    "3-in-1",
+    "Ink Tank"
+   ],
+   "price": "31,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3260%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2031%2C500"
+  },
+  {
+   "url": "/shop/accessories/lightwave-ce285a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-ce285a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CE285A (85A) Laser Toner Cartridge",
+   "tags": [
+    "CE285A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,450",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE285A%20%2885A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C450"
+  },
+  {
+   "url": "/shop/accessories/lightwave-cf283a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-cf283a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CF283A (83A) Laser Toner Cartridge",
+   "tags": [
+    "CF283A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,450",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF283A%20%2883A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C450"
+  },
+  {
+   "url": "/shop/accessories/lightwave-cf217a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-cf217a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CF217A (17A) Laser Toner Cartridge",
+   "tags": [
+    "CF217A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF217A%20%2817A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/lightwave-cf230a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-cf230a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CF230A (30A) Laser Toner Cartridge",
+   "tags": [
+    "CF230A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF230A%20%2830A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/lightwave-w1106a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-w1106a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave W1106A (106A) Laser Toner Cartridge",
+   "tags": [
+    "W1106A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,650",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1106A%20%28106A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C650"
+  },
+  {
+   "url": "/shop/accessories/lightwave-cf226a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-cf226a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CF226A (26A) Laser Toner Cartridge",
+   "tags": [
+    "CF226A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "2,650",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF226A%20%2826A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C650"
+  },
+  {
+   "url": "/shop/accessories/lightwave-cf259a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-cf259a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CF259A (59A) Laser Toner Cartridge",
+   "tags": [
+    "CF259A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF259A%20%2859A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C500"
+  },
+  {
+   "url": "/shop/accessories/lightwave-ce505a-cf280a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-ce505a-cf280a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave CE505A / CF280A (05A / 80A) Laser Toner Cartridge",
+   "tags": [
+    "CE505A / CF280A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "7,250",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE505A%20%2F%20CF280A%20%2805A%20%2F%2080A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%207%2C250"
+  },
+  {
+   "url": "/shop/accessories/lightwave-w1500a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-w1500a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave W1500A (150A) Black Laser Toner Cartridge",
+   "tags": [
+    "W1500A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "3,600",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1500A%20%28150A%29%20Black%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C600"
+  },
+  {
+   "url": "/shop/accessories/lightwave-w1510a-laser-toner-cartridge/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-w1510a-laser-toner-cartridge.webp",
+   "alt": "Lightwave laser toner cartridges in retail boxes",
+   "name": "Lightwave W1510A (151A) Laser Toner Cartridge",
+   "tags": [
+    "W1510A",
+    "Black",
+    "Compatible"
+   ],
+   "price": "3,100",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1510A%20%28151A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C100"
+  },
+  {
+   "url": "/shop/accessories/lightwave-t30i-receipt-printer-lan-serial-usb/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lightwave-t30i-receipt-printer-lan-serial-usb.webp",
+   "alt": "Lightwave T30i receipt printer, front view",
+   "name": "Lightwave T30i Receipt Printer – LAN + Serial + USB",
+   "tags": [
+    "T30i",
+    "LAN",
+    "Serial",
+    "USB"
+   ],
+   "price": "10,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20T30i%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20Serial%20%2B%20USB%20%E2%80%94%20KES%2010%2C000"
+  },
+  {
+   "url": "/shop/accessories/lightwave-t20i-receipt-printer-lan-serial-usb/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lightwave-t20i-receipt-printer-lan-serial-usb.webp",
+   "alt": "Lightwave T20i receipt printer, front view",
+   "name": "Lightwave T20i Receipt Printer – LAN + Serial + USB",
+   "tags": [
+    "T20i",
+    "LAN",
+    "Serial",
+    "USB"
+   ],
+   "price": "8,200",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20T20i%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20Serial%20%2B%20USB%20%E2%80%94%20KES%208%2C200"
+  },
+  {
+   "url": "/shop/accessories/hp-gk100s-mechanical-gaming-keyboard-white/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gk100s-mechanical-gaming-keyboard-white.webp",
+   "alt": "HP GK100S white mechanical gaming keyboard with volume knob",
+   "name": "HP GK100S Mechanical Gaming Keyboard – White",
+   "tags": [
+    "Mechanical",
+    "Wired",
+    "White"
+   ],
+   "price": "6,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GK100S%20Mechanical%20Gaming%20Keyboard%20%E2%80%93%20White%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-gk400f-mechanical-gaming-keyboard-black/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-gk400f-mechanical-gaming-keyboard-black.webp",
+   "alt": "HP GK400F mechanical gaming keyboard with its box, RGB switches lit",
+   "name": "HP GK400F Mechanical Gaming Keyboard – Black",
+   "tags": [
+    "Mechanical",
+    "Wired",
+    "Black"
+   ],
+   "price": "5,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GK400F%20Mechanical%20Gaming%20Keyboard%20%E2%80%93%20Black%20%E2%80%94%20KES%205%2C500"
+  },
+  {
+   "url": "/shop/accessories/msi-gk50z-v2-mechanical-rgb-gaming-keyboard/",
+   "brand_slug": "msi",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/msi-gk50z-v2-mechanical-rgb-gaming-keyboard.webp",
+   "alt": "MSI GK50Z V2 mechanical RGB gaming keyboards in black and white with rainbow backlight",
+   "name": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard",
+   "tags": [
+    "Mechanical",
+    "RGB",
+    "Wired"
+   ],
+   "price": "6,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MSI%20GK50Z%20V2%20Mechanical%20RGB%20Gaming%20Keyboard%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-km300f-gaming-keyboard-and-mouse-combo/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-km300f-gaming-keyboard-and-mouse-combo.webp",
+   "alt": "HP KM300F gaming keyboard and mouse combo with box, RGB backlight lit",
+   "name": "HP KM300F Gaming Keyboard and Mouse Combo",
+   "tags": [
+    "Combo",
+    "Wired",
+    "Black"
+   ],
+   "price": "4,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20KM300F%20Gaming%20Keyboard%20and%20Mouse%20Combo%20%E2%80%94%20KES%204%2C500"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd.webp",
+   "alt": "Lenovo ThinkCentre M70q mini PC, front view",
+   "name": "Lenovo ThinkCentre M70q Mini PC – Core i5 10th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Mini PC",
+    "Core i5 10th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "39,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M70q%20Mini%20PC%20%E2%80%93%20Core%20i5%2010th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2039%2C000"
+  },
+  {
+   "url": "/shop/accessories/usb-c-5-in-1-hub-hdmi-lan/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/usb-c-5-in-1-hub-hdmi-lan.webp",
+   "alt": "5-in-1 USB-C hub retail box showing HDMI, LAN and USB 3.0 ports",
+   "name": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0",
+   "tags": [
+    "5-in-1",
+    "HDMI 4K",
+    "LAN"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%205-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20LAN%2C%20USB%203.0%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/usb-c-11-in-1-hub-hdmi-vga-lan/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/usb-c-11-in-1-hub-hdmi-vga-lan.webp",
+   "alt": "11-in-1 USB-C hub retail box showing HDMI, VGA, LAN, USB and card reader ports",
+   "name": "11-in-1 USB-C Hub – HDMI, VGA, LAN, SD, Audio, PD",
+   "tags": [
+    "11-in-1",
+    "HDMI + VGA",
+    "LAN",
+    "PD"
+   ],
+   "price": "3,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2011-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20VGA%2C%20LAN%2C%20SD%2C%20Audio%2C%20PD%20%E2%80%94%20KES%203%2C500"
+  },
+  {
+   "url": "/shop/accessories/epson-co-w01-multimedia-projector-3000-lumens/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Restocked",
+   "image": "assets/images/products/epson-co-w01-multimedia-projector-3000-lumens.webp",
+   "alt": "Epson CO-W01 multimedia projector in its box",
+   "name": "Epson CO-W01 Multimedia Projector – 3,000 Lumens",
+   "tags": [
+    "Projector",
+    "3,000 Lumens",
+    "3LCD",
+    "HDMI"
+   ],
+   "price": "49,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20CO-W01%20Multimedia%20Projector%20%E2%80%93%203%2C000%20Lumens%20%E2%80%94%20KES%2049%2C000"
+  },
+  {
+   "url": "/shop/accessories/epson-eb-e12-multimedia-projector-3600-lumens/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Restocked",
+   "image": "assets/images/products/epson-eb-e12-multimedia-projector-3600-lumens.webp",
+   "alt": "Epson EB-E12 multimedia projector in its box",
+   "name": "Epson EB-E12 Multimedia Projector – 3,600 Lumens",
+   "tags": [
+    "Projector",
+    "3,600 Lumens",
+    "3LCD",
+    "HDMI"
+   ],
+   "price": "52,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20EB-E12%20Multimedia%20Projector%20%E2%80%93%203%2C600%20Lumens%20%E2%80%94%20KES%2052%2C000"
+  },
+  {
+   "url": "/shop/accessories/canon-gi-490-color-ink-bottle/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-gi-490-color-ink-bottle.webp",
+   "alt": "Genuine Canon GI-490 ink bottles in retail boxes",
+   "name": "Canon GI-490 Color Ink Bottle (Cyan / Magenta / Yellow)",
+   "tags": [
+    "Genuine",
+    "Cyan / Magenta / Yellow",
+    "MegaTank"
+   ],
+   "price": "2,300",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-490%20Color%20Ink%20Bottle%20%28Cyan%20%2F%20Magenta%20%2F%20Yellow%29%20%E2%80%94%20KES%202%2C300"
+  },
+  {
+   "url": "/shop/accessories/canon-gi-490-black-ink-bottle/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-gi-490-black-ink-bottle.webp",
+   "alt": "Genuine Canon GI-490 ink bottles in retail boxes",
+   "name": "Canon GI-490 Black Ink Bottle",
+   "tags": [
+    "Genuine",
+    "Black",
+    "MegaTank"
+   ],
+   "price": "2,400",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-490%20Black%20Ink%20Bottle%20%E2%80%94%20KES%202%2C400"
+  },
+  {
+   "url": "/shop/accessories/canon-gi-41-color-ink-bottle/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-gi-41-color-ink-bottle.webp",
+   "alt": "Genuine Canon GI-41 ink bottles in retail boxes",
+   "name": "Canon GI-41 Color Ink Bottle (Cyan / Magenta / Yellow)",
+   "tags": [
+    "Genuine",
+    "Cyan / Magenta / Yellow",
+    "MegaTank"
+   ],
+   "price": "2,400",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-41%20Color%20Ink%20Bottle%20%28Cyan%20%2F%20Magenta%20%2F%20Yellow%29%20%E2%80%94%20KES%202%2C400"
+  },
+  {
+   "url": "/shop/accessories/canon-gi-41-black-ink-bottle/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-gi-41-black-ink-bottle.webp",
+   "alt": "Genuine Canon GI-41 ink bottles in retail boxes",
+   "name": "Canon GI-41 Black (PGBK) Ink Bottle",
+   "tags": [
+    "Genuine",
+    "Black",
+    "MegaTank"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-41%20Black%20%28PGBK%29%20Ink%20Bottle%20%E2%80%94%20KES%202%2C500"
+  },
+  {
+   "url": "/shop/accessories/canon-pg-445-black-ink-cartridge/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-pg-445-black-ink-cartridge.webp",
+   "alt": "Genuine Canon PG-445 ink cartridges in retail boxes",
+   "name": "Canon PG-445 Black Ink Cartridge",
+   "tags": [
+    "Genuine",
+    "Black",
+    "PIXMA"
+   ],
+   "price": "2,850",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20PG-445%20Black%20Ink%20Cartridge%20%E2%80%94%20KES%202%2C850"
+  },
+  {
+   "url": "/shop/accessories/canon-cl-446-tri-color-ink-cartridge/",
+   "brand_slug": "canon",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/canon-cl-446-tri-color-ink-cartridge.webp",
+   "alt": "Genuine Canon CL-446 ink cartridges in retail boxes",
+   "name": "Canon CL-446 Tri-Color Ink Cartridge",
+   "tags": [
+    "Genuine",
+    "Tri-Color",
+    "PIXMA"
+   ],
+   "price": "2,950",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CL-446%20Tri-Color%20Ink%20Cartridge%20%E2%80%94%20KES%202%2C950"
+  },
+  {
+   "url": "/shop/accessories/tenda-f3-wifi-router-300mbps/",
+   "brand_slug": "tenda",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/tenda-f3-wifi-router-300mbps.webp",
+   "alt": "Tenda F3 Wi-Fi router, front view",
+   "name": "Tenda F3 Wi-Fi Router – 300Mbps",
+   "tags": [
+    "Wi-Fi Router",
+    "300Mbps"
+   ],
+   "price": "2,400",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Tenda%20F3%20Wi-Fi%20Router%20%E2%80%93%20300Mbps%20%E2%80%94%20KES%202%2C400"
+  },
+  {
+   "url": "/shop/accessories/tenda-f6-wifi-router-300mbps/",
+   "brand_slug": "tenda",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/tenda-f6-wifi-router-300mbps.webp",
+   "alt": "Tenda F6 Wi-Fi router, front view",
+   "name": "Tenda F6 Wi-Fi Router – 300Mbps",
+   "tags": [
+    "Wi-Fi Router",
+    "300Mbps"
+   ],
+   "price": "2,800",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Tenda%20F6%20Wi-Fi%20Router%20%E2%80%93%20300Mbps%20%E2%80%94%20KES%202%2C800"
+  },
+  {
+   "url": "/shop/accessories/xprinter-80mm-receipt-printer-lan-usb/",
+   "brand_slug": "xprinter",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/xprinter-80mm-receipt-printer-lan-usb.webp",
+   "alt": "Xprinter 80mm mini receipt printer on its box",
+   "name": "Xprinter 80mm Receipt Printer – LAN + USB",
+   "tags": [
+    "80mm",
+    "LAN",
+    "USB"
+   ],
+   "price": "6,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xprinter%2080mm%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%206%2C500"
+  },
+  {
+   "url": "/shop/accessories/syble-2d-wired-barcode-scanner/",
+   "brand_slug": "syble",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/syble-2d-wired-barcode-scanner.webp",
+   "alt": "Syble 2D wired barcode scanner XB-D10 on its stand with box",
+   "name": "Syble 2D Wired Barcode Scanner",
+   "tags": [
+    "2D / QR",
+    "Wired",
+    "With Stand"
+   ],
+   "price": "5,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Syble%202D%20Wired%20Barcode%20Scanner%20%E2%80%94%20KES%205%2C500"
+  },
+  {
+   "url": "/shop/accessories/portable-thermal-printer-usb-bluetooth/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/portable-thermal-printer-usb-bluetooth.webp",
+   "alt": "Portable thermal mobile printer MP58-08 with USB cable and box",
+   "name": "Portable Thermal Mobile Printer MP58-08 – USB + Bluetooth",
+   "tags": [
+    "Portable",
+    "58mm",
+    "Bluetooth"
+   ],
+   "price": "5,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Portable%20Thermal%20Printer%20%E2%80%93%20USB%20%2B%20Bluetooth%20%E2%80%94%20KES%205%2C500"
+  },
+  {
+   "url": "/shop/accessories/epson-ecotank-l6490-4-in-1-ink-tank-printer/",
+   "brand_slug": "epson",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/epson-ecotank-l6490-4-in-1-ink-tank-printer.webp",
+   "alt": "Epson EcoTank L6490 ink tank printer, front view",
+   "name": "Epson EcoTank L6490 4-in-1 Ink Tank Printer",
+   "tags": [
+    "4-in-1",
+    "Fax",
+    "Duplex",
+    "ADF"
+   ],
+   "price": "70,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20EcoTank%20L6490%204-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2070%2C000"
+  },
+  {
+   "url": "/shop/accessories/hikvision-600va-backup-ups/",
+   "brand_slug": "hikvision",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hikvision-600va-backup-ups.webp",
+   "alt": "Hikvision 600VA backup UPS, front view",
+   "name": "Hikvision 600VA Backup UPS",
+   "tags": [
+    "UPS",
+    "600VA"
+   ],
+   "price": "6,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%20600VA%20Backup%20UPS%20%E2%80%94%20KES%206%2C000"
+  },
+  {
+   "url": "/shop/accessories/hikvision-1kva-backup-ups/",
+   "brand_slug": "hikvision",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hikvision-1kva-backup-ups.webp",
+   "alt": "Hikvision 1KVA backup UPS, front view",
+   "name": "Hikvision 1KVA Backup UPS",
+   "tags": [
+    "UPS",
+    "1KVA"
+   ],
+   "price": "9,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%201KVA%20Backup%20UPS%20%E2%80%94%20KES%209%2C500"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m720s-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m720s-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo SFF desktop, front and back view",
+   "name": "Lenovo ThinkCentre M720s SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "SFF",
+    "Core i3 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M720s%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m800-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m800-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo SFF desktop, front and back view",
+   "name": "Lenovo ThinkCentre M800 SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "SFF",
+    "Core i3 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M800%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-v530s-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-v530s-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo V530s SFF desktop, front and back view",
+   "name": "Lenovo V530s SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "SFF",
+    "Core i3 8th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "16,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20V530s%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2016%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m710e-sff-core-i5-7th-gen-8gb-500gb-hdd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m710e-sff-core-i5-7th-gen-8gb-500gb-hdd.webp",
+   "alt": "Lenovo SFF desktop, front and back view",
+   "name": "Lenovo ThinkCentre M710e SFF Desktop – Core i5 7th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "SFF",
+    "Core i5 7th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "18,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M710e%20SFF%20Desktop%20%E2%80%93%20Core%20i5%207th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
+  },
+  {
+   "url": "/shop/accessories/nec-sff-desktop-core-i5-9th-gen-8gb-500gb-hdd/",
+   "brand_slug": "nec",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/nec-sff-desktop-core-i5-9th-gen-8gb-500gb-hdd.webp",
+   "alt": "NEC SFF desktop, front view",
+   "name": "NEC SFF Desktop – Core i5 9th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "SFF",
+    "Core i5 9th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20SFF%20Desktop%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
   }
  ]
 }

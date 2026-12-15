@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Lightwave W1500A (150A) Black Toner Cartridge | Price in Kenya | Zanatechnologies",
+  "description": "Lightwave compatible W1500A (150A) Black black laser toner cartridge for HP printers. KES 3,600. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lightwave W1500A (150A) Black Laser Toner Cartridge | Zanatechnologies",
+  "description": "Compatible W1500A (150A) Black black toner. KES 3,600. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lightwave-w1500a-laser-toner-cartridge/",
+  "name": "Lightwave W1500A (150A) Black Laser Toner Cartridge",
+  "full_name": "Lightwave Compatible W1500A (150A) Black Black Laser Toner Cartridge for HP",
+  "sku": "TONER-LW-W1500A",
+  "brand_name": "Lightwave",
+  "brand_slug": "lightwave",
+  "price": "3,600",
+  "price_raw": "3600",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "toner cartridge",
+  "type_label_cap": "Toner Cartridge",
+  "images": [
+   {
+    "src": "assets/images/products/lightwave-w1500a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes"
+   },
+   {
+    "src": "assets/images/products/lightwave-w1500a-laser-toner-cartridge-alt.webp",
+    "alt": "Lightwave W1500A (150A) Black laser toner cartridge"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lightwave compatible W1500A (150A) Black black laser toner cartridge, a lower-cost replacement for the HP original. Lightwave's Eco Print premium-quality toner gives sharp, clean black text and graphics. Fits HP LaserJet M111, M141 (as on the box). KES 3,600, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1500A%20%28150A%29%20Black%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C600",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lightwave%20W1500A%20%28150A%29%20Black%20toner%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lightwave"
+   },
+   {
+    "label": "Cartridge",
+    "value": "W1500A (150A) Black"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Type",
+    "value": "Compatible laser toner cartridge"
+   },
+   {
+    "label": "Fits",
+    "value": "HP LaserJet M111, M141 (as on the box)"
+   }
+  ],
+  "compatible_models": [
+   "HP LaserJet M111, M141 (as on the box)"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lightwave-w1510a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-w1510a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave W1510A (151A) Laser Toner Cartridge",
+    "tags": [
+     "W1510A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "3,100",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1510A%20%28151A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C100"
+   },
+   {
+    "url": "/shop/accessories/lightwave-ce285a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-ce285a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CE285A (85A) Laser Toner Cartridge",
+    "tags": [
+     "CE285A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,450",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE285A%20%2885A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C450"
+   },
+   {
+    "url": "/shop/accessories/lightwave-cf283a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-cf283a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CF283A (83A) Laser Toner Cartridge",
+    "tags": [
+     "CF283A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,450",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF283A%20%2883A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C450"
+   }
+  ]
+ },
+ "faq_heading": "Toner Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my printer?",
+   "answer": "It fits HP LaserJet M111, M141 (as on the box). Send us your printer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Is it original HP?",
+   "answer": "No. It is a Lightwave compatible toner, made to work in place of the HP original at a lower price."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "title": "Tenda F6 300Mbps Wi-Fi Router | Price in Kenya | Zanatechnologies",
+  "description": "Tenda F6 300Mbps wireless Wi-Fi router for homes and small offices. KES 2,800. In plenty in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Tenda F6 Wi-Fi Router – 300Mbps | Zanatechnologies",
+  "description": "Tenda F6 300Mbps Wi-Fi router. KES 2,800. In plenty in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/tenda-f6-wifi-router-300mbps/",
+  "name": "Tenda F6 Wi-Fi Router – 300Mbps",
+  "full_name": "Tenda F6 300Mbps Wireless Wi-Fi Router",
+  "sku": "NET-TENDA-F6",
+  "brand_name": "Tenda",
+  "brand_slug": "tenda",
+  "price": "2,800",
+  "price_raw": "2800",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "Wi-Fi router",
+  "type_label_cap": "Wi-Fi Router",
+  "images": [
+   {
+    "src": "assets/images/products/tenda-f6-wifi-router-300mbps.webp",
+    "alt": "Tenda F6 Wi-Fi router, front view"
+   },
+   {
+    "src": "assets/images/products/tenda-f6-wifi-router-300mbps-alt.webp",
+    "alt": "Tenda F6 Wi-Fi router, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Tenda F6 300Mbps Wi-Fi router. Plug in your internet line and share fast, stable Wi-Fi around your home, shop, office or hostel. Simple to set up and easy on the budget. Re-introduced and available in plenty, with bulk orders welcome. KES 2,800, delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Tenda%20F6%20Wi-Fi%20Router%20%E2%80%93%20300Mbps%20%E2%80%94%20KES%202%2C800%0AQuantity%3A%20",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Tenda%20F6%20router%2C%20including%20bulk%20prices%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Tenda"
+   },
+   {
+    "label": "Model",
+    "value": "F6"
+   },
+   {
+    "label": "Type",
+    "value": "Wireless Wi-Fi router"
+   },
+   {
+    "label": "Wi-Fi speed",
+    "value": "300Mbps"
+   },
+   {
+    "label": "Use",
+    "value": "Homes, shops, small offices, hostels"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/tenda-f3-wifi-router-300mbps/",
+    "image": "assets/images/products/tenda-f3-wifi-router-300mbps.webp",
+    "alt": "Tenda F3 Wi-Fi router, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Tenda F3 Wi-Fi Router – 300Mbps",
+    "tags": [
+     "Wi-Fi Router",
+     "300Mbps"
+    ],
+    "price": "2,400",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Tenda%20F3%20Wi-Fi%20Router%20%E2%80%93%20300Mbps%20%E2%80%94%20KES%202%2C400"
+   },
+   {
+    "url": "/shop/accessories/cat6-indoor-network-cable/",
+    "image": "assets/images/products/cat6-indoor-network-cable.webp",
+    "alt": "Cat6 Indoor Network Cable, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Cat6 Indoor Network Cable",
+    "tags": [
+     "Cat6",
+     "Indoor"
+    ],
+    "price": "7,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Cat6%20Indoor%20Network%20Cable%20%E2%80%94%20KES%207%2C200"
+   },
+   {
+    "url": "/shop/accessories/tp-link-cpe220-outdoor-wireless-transmitter/",
+    "image": "assets/images/products/tp-link-cpe220-outdoor-wireless-transmitter.webp",
+    "alt": "TP-Link CPE220 outdoor wireless transmitter, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "TP-Link CPE220 Outdoor Wireless Transmitter",
+    "tags": [
+     "Outdoor",
+     "Point-to-Point"
+    ],
+    "price": "8,800",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20TP-Link%20CPE220%20Outdoor%20Wireless%20Transmitter%20%E2%80%94%20KES%208%2C800"
+   }
+  ]
+ },
+ "faq_heading": "Router Questions",
+ "faqs": [
+  {
+   "question": "Do you sell in bulk?",
+   "answer": "Yes. We have plenty in stock. Message us on WhatsApp with the quantity you need for a bulk price."
+  },
+  {
+   "question": "Can you help me set it up?",
+   "answer": "Yes. Ask us on WhatsApp and we'll guide you through connecting it to your internet line."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

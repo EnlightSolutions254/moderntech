@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "title": "MacBook Pro 16 M5 Max 36GB 2TB Silver (MGE74LL/A) | Price in Kenya | Zanatechnologies",
+  "description": "MacBook Pro 16-inch M5 Max (MGE74LL/A): 18-core CPU, 32-core GPU, 36GB RAM, 2TB storage, 16.2-inch display, silver. KSh 535,000. Order via WhatsApp."
+ },
+ "og": {
+  "title": "MacBook Pro 16\" M5 Max – 36GB / 2TB, Silver | Zanatechnologies",
+  "description": "M5 Max 18-core CPU / 32-core GPU, 36GB, 2TB, 16.2-inch, silver. KSh 535,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/macbook-pro-16-m5-max-36gb-2tb-silver/",
+  "name": "MacBook Pro 16\" M5 Max – 36GB / 2TB, Silver",
+  "full_name": "Apple MacBook Pro 16-inch M5 Max (MGE74LL/A) — 18-core CPU, 32-core GPU, 36GB RAM, 2TB SSD, Silver",
+  "sku": "LAPTOP-APPLE-MBP16-M5MAX-36GB-2TB-MGE74LLA",
+  "brand_name": "Apple",
+  "brand_slug": "macbook",
+  "price": "535,000",
+  "price_raw": "535000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/macbook-pro-16-m5-max-36gb-2tb-silver.webp",
+    "alt": "MacBook Pro 16-inch M5 Max in silver, open view"
+   },
+   {
+    "src": "assets/images/products/macbook-pro-16-m5-max-36gb-2tb-silver-alt.webp",
+    "alt": "MacBook Pro 16-inch M5 Max in silver, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New"
+   }
+  ],
+  "description": "Apple MacBook Pro 16-inch with the M5 Max chip (model MGE74LL/A), in silver. An 18-core CPU and 32-core GPU power through 8K video editing, 3D rendering, music production, software development and AI work, with 36GB of unified memory and a massive 2TB of storage on a 16.2-inch display. Message us on WhatsApp to confirm availability before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2016%22%20M5%20Max%20%E2%80%93%2036GB%20%2F%202TB%2C%20Silver%20%28SKU%3A%20LAPTOP-APPLE-MBP16-M5MAX-36GB-2TB-MGE74LLA%29%20%E2%80%94%20KES%20535%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20MacBook%20Pro%2016-inch%20M5%20Max%2036GB%20%2F%202TB%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Apple"
+   },
+   {
+    "label": "Model",
+    "value": "MacBook Pro 16-inch (MGE74LL/A)"
+   },
+   {
+    "label": "Chip",
+    "value": "Apple M5 Max — 18-core CPU, 32-core GPU"
+   },
+   {
+    "label": "Memory",
+    "value": "36GB unified memory"
+   },
+   {
+    "label": "Storage",
+    "value": "2TB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "16.2 inches"
+   },
+   {
+    "label": "Colour",
+    "value": "Silver"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/macbook-pro-m1-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-pro-m1-8gb-256gb-ssd.webp",
+    "alt": "Apple MacBook Pro M1 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Pro M1 – 8GB / 256GB SSD",
+    "tags": [
+     "Apple M1",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "85,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%20M1%20%E2%80%93%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2085%2C000"
+   },
+   {
+    "url": "/shop/laptops/macbook-air-m1-2020-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-air-m1-2020-8gb-256gb-ssd.webp",
+    "alt": "MacBook Air M1 2020 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Air M1 (2020) – 8GB RAM / 256GB SSD",
+    "tags": [
+     "Apple M1",
+     "8GB RAM",
+     "256GB SSD",
+     "2020"
+    ],
+    "price": "72,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Air%20M1%20%282020%29%20%E2%80%93%208GB%20RAM%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2072%2C000"
+   }
+  ]
+ },
+ "faq_heading": "MacBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a MacBook Pro 16-inch (MGE74LL/A) with the Apple M5 Max chip (18-core CPU, 32-core GPU), 36GB of memory, 2TB of storage and a 16.2-inch display, in silver."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

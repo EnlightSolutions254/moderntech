@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Canon CL-446 Tri-Color Ink Cartridge | Original Canon | Price in Kenya | Zanatechnologies",
+  "description": "Genuine original Canon CL-446 Tri-Color Ink Cartridge for Canon PIXMA printers. KES 2,950. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Canon CL-446 Tri-Color Ink Cartridge | Zanatechnologies",
+  "description": "Genuine Canon CL-446. KES 2,950. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-cl-446-tri-color-ink-cartridge/",
+  "name": "Canon CL-446 Tri-Color Ink Cartridge",
+  "full_name": "Genuine Canon CL-446 Ink Cartridge — Tri-colour (cyan, magenta, yellow) (Made in Japan)",
+  "sku": "INK-CANON-CL-446",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "2,950",
+  "price_raw": "2950",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "ink cartridge",
+  "type_label_cap": "Ink Cartridge",
+  "images": [
+   {
+    "src": "assets/images/products/canon-cl-446-tri-color-ink-cartridge.webp",
+    "alt": "Genuine Canon CL-446 ink cartridges in retail boxes"
+   },
+   {
+    "src": "assets/images/products/canon-cl-446-tri-color-ink-cartridge-alt.webp",
+    "alt": "Genuine Canon PG-445, CL-446, GI-490 and GI-41 inks"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Genuine Canon CL-446 tri-colour ink cartridge for Canon PIXMA printers such as the MG2440, MG2540, MG2940, MX494, iP2840 and TS3140. Made in Japan for vivid colour prints. KES 2,950, in stock in Nairobi with delivery countrywide. Send us your printer model on WhatsApp and we'll confirm it fits.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CL-446%20Tri-Color%20Ink%20Cartridge%20%E2%80%94%20KES%202%2C950",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Canon%20CL-446%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "CL-446"
+   },
+   {
+    "label": "Colour",
+    "value": "Tri-colour (cyan, magenta, yellow)"
+   },
+   {
+    "label": "Type",
+    "value": "Ink Cartridge"
+   },
+   {
+    "label": "Condition",
+    "value": "Genuine original, made in Japan"
+   }
+  ],
+  "compatible_models": [
+   "Canon PIXMA printers — send us your model on WhatsApp to confirm"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/canon-pg-445-black-ink-cartridge/",
+    "image": "assets/images/products/canon-pg-445-black-ink-cartridge.webp",
+    "alt": "Genuine Canon PG-445 ink cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon PG-445 Black Ink Cartridge",
+    "tags": [
+     "Genuine",
+     "Black",
+     "PIXMA"
+    ],
+    "price": "2,850",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20PG-445%20Black%20Ink%20Cartridge%20%E2%80%94%20KES%202%2C850"
+   }
+  ]
+ },
+ "faq_heading": "Ink Questions",
+ "faqs": [
+  {
+   "question": "Is it original Canon?",
+   "answer": "Yes. It is genuine Canon ink, made in Japan."
+  },
+  {
+   "question": "Will it fit my printer?",
+   "answer": "Send us your printer model on WhatsApp and we'll confirm it is the right ink before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

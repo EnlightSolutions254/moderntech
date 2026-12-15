@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "title": "MacBook Pro 2012 Core i5 2.5GHz 8GB 512GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Restocked: MacBook Pro 2012 with 2.5GHz Intel Core i5, 8GB RAM, 512GB SSD and Intel HD Graphics 4000. KSh 23,500. In stock in Nairobi."
+ },
+ "og": {
+  "title": "MacBook Pro 2012 – Core i5 2.5GHz, 8GB / 512GB SSD | Zanatechnologies",
+  "description": "Restocked: 2.5GHz Core i5, 8GB RAM, 512GB SSD. KSh 23,500."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/macbook-pro-2012-core-i5-2-5ghz-8gb-512gb-ssd/",
+  "name": "MacBook Pro 2012 – Core i5 2.5GHz, 8GB / 512GB SSD",
+  "full_name": "Apple MacBook Pro (2012) — 2.5GHz Intel Core i5, 8GB RAM, 512GB SSD, Intel HD Graphics 4000",
+  "sku": "LAPTOP-APPLE-MBP-2012-I5-8GB-512GB",
+  "brand_name": "Apple",
+  "brand_slug": "macbook",
+  "price": "23,500",
+  "price_raw": "23500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/macbook-pro-2012-core-i5-2-5ghz-8gb-512gb-ssd.webp",
+    "alt": "MacBook Pro 2012 laptop, open view"
+   },
+   {
+    "src": "assets/images/products/macbook-pro-2012-core-i5-2-5ghz-8gb-512gb-ssd-alt.webp",
+    "alt": "MacBook Pro 2012 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Restocked"
+   }
+  ],
+  "description": "Restocked: the MacBook Pro 2012, an affordable way to get a MacBook. It has a 2.5GHz Intel Core i5 processor, 8GB of RAM, a fast 512GB SSD and Intel HD Graphics 4000 (1536MB). Good for students, office work, browsing and media. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202012%20%E2%80%93%20Core%20i5%202.5GHz%2C%208GB%20%2F%20512GB%20SSD%20%28SKU%3A%20LAPTOP-APPLE-MBP-2012-I5-8GB-512GB%29%20%E2%80%94%20KES%2023%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20MacBook%20Pro%202012%2C%20Core%20i5%208GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Apple"
+   },
+   {
+    "label": "Model",
+    "value": "MacBook Pro (2012)"
+   },
+   {
+    "label": "Processor",
+    "value": "2.5GHz Intel Core i5"
+   },
+   {
+    "label": "Memory",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Graphics",
+    "value": "Intel HD Graphics 4000 (1536MB)"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/macbook-pro-2015-core-i5-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-pro-2015-core-i5-8gb-256gb-ssd.webp",
+    "alt": "MacBook Pro 2015 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Pro 2015 – Core i5, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5",
+     "8GB RAM",
+     "256GB SSD",
+     "2015"
+    ],
+    "price": "35,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2035%2C000"
+   },
+   {
+    "url": "/shop/laptops/macbook-air-m1-2020-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-air-m1-2020-8gb-256gb-ssd.webp",
+    "alt": "MacBook Air M1 2020 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Air M1 (2020) – 8GB RAM / 256GB SSD",
+    "tags": [
+     "Apple M1",
+     "8GB RAM",
+     "256GB SSD",
+     "2020"
+    ],
+    "price": "72,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Air%20M1%20%282020%29%20%E2%80%93%208GB%20RAM%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2072%2C000"
+   },
+   {
+    "url": "/shop/laptops/macbook-pro-m1-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-pro-m1-8gb-256gb-ssd.webp",
+    "alt": "Apple MacBook Pro M1 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Pro M1 – 8GB / 256GB SSD",
+    "tags": [
+     "Apple M1",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "85,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%20M1%20%E2%80%93%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2085%2C000"
+   }
+  ]
+ },
+ "faq_heading": "MacBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a MacBook Pro 2012 with a 2.5GHz Intel Core i5 processor, 8GB of RAM, a 512GB SSD and Intel HD Graphics 4000."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

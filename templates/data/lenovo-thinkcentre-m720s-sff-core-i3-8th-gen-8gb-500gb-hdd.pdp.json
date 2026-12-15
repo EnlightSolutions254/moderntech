@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre M720s SFF Core i3 8th Gen 8GB 500GB HDD | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre M720s small form factor desktop with Core i3 8th Gen, 8GB RAM and 500GB HDD. KES 15,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre M720s SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD | Zanatechnologies",
+  "description": "Intel Core i3 8th Gen, 8GB RAM, 500GB HDD. KES 15,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-m720s-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+  "name": "Lenovo ThinkCentre M720s SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+  "full_name": "Lenovo ThinkCentre M720s Small Form Factor (SFF) Desktop — Intel Core i3 8th Gen, 8GB RAM, 500GB HDD",
+  "sku": "DESKTOP-LENOVO-M720S-SFF-I3-8G-8GB-500GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "15,000",
+  "price_raw": "15000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m720s-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo SFF desktop, front and back view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m720s-sff-core-i3-8th-gen-8gb-500gb-hdd-alt.webp",
+    "alt": "Lenovo SFF desktop, ports on the back"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre M720s, a small form factor (SFF) business desktop that saves space under or on your desk. An Intel Core i3 8th Gen processor, 8GB of RAM and a 500GB hard drive handle office work, school, cyber cafés and POS reliably. Message us on WhatsApp to confirm what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M720s%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%28SKU%3A%20DESKTOP-LENOVO-M720S-SFF-I3-8G-8GB-500GB%29%20%E2%80%94%20KES%2015%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkCentre%20M720s%20SFF%2C%20Core%20i3%208th%20Gen%208GB%20%2F%20500GB%20HDD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkCentre M720s"
+   },
+   {
+    "label": "Type",
+    "value": "Small form factor (SFF) desktop"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i3 (8th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   }
+  ],
+  "compatible_models": [
+   "Complete desktop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-m800-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-m800-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M800 SFF desktop, front and back view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre M800 SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "SFF",
+     "Core i3 8th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "15,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M800%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2015%2C000"
+   },
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-v530s-sff-core-i3-8th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-v530s-sff-core-i3-8th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo V530s SFF desktop, front and back view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo V530s SFF Desktop – Core i3 8th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "SFF",
+     "Core i3 8th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "16,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20V530s%20SFF%20Desktop%20%E2%80%93%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2016%2C000"
+   },
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-m710e-sff-core-i5-7th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-m710e-sff-core-i5-7th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M710e SFF desktop, front and back view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre M710e SFF Desktop – Core i5 7th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "SFF",
+     "Core i5 7th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "18,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M710e%20SFF%20Desktop%20%E2%80%93%20Core%20i5%207th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2018%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Desktop Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkCentre M720s SFF desktop with an Intel Core i3 8th generation processor, 8GB of RAM and a 500GB hard drive (HDD)."
+  },
+  {
+   "question": "Does it come with a monitor, keyboard or mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

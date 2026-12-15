@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "title": "Planar 22 Inch Frameless Touchscreen Monitor for POS | Price in Kenya | Zanatechnologies",
+  "description": "Planar 22-inch frameless touchscreen monitor, ideal for POS and checkout counters. KES 16,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Planar 22\" Frameless Touchscreen Monitor | Zanatechnologies",
+  "description": "22-inch frameless touchscreen, ideal for POS. KES 16,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/planar-22-inch-frameless-touchscreen-monitor/",
+  "name": "Planar 22\" Frameless Touchscreen Monitor",
+  "full_name": "Planar 22-inch Frameless Touchscreen Monitor — Ideal for POS",
+  "sku": "MON-PLANAR-22-TOUCH",
+  "brand_name": "Planar",
+  "brand_slug": "planar",
+  "price": "16,000",
+  "price_raw": "16000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/planar-22-inch-frameless-touchscreen-monitor.webp",
+    "alt": "Planar 22-inch frameless touchscreen monitor, front view"
+   },
+   {
+    "src": "assets/images/products/planar-22-inch-frameless-touchscreen-monitor-alt.webp",
+    "alt": "Planar 22-inch frameless touchscreen monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Planar 22-inch frameless touchscreen monitor. Customers and cashiers can tap directly on the screen, making it ideal for POS tills, supermarkets, restaurants, pharmacies, reception desks and self-service kiosks. The thin, frameless design looks clean on any counter. Message us on WhatsApp to confirm the ports and that it works with your POS software before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Planar%2022%22%20Frameless%20Touchscreen%20Monitor%20%28SKU%3A%20MON-PLANAR-22-TOUCH%29%20%E2%80%94%20KES%2016%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Planar%2022-inch%20touchscreen%20work%20with%20my%20POS%20system%3F%20My%20system%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Planar"
+   },
+   {
+    "label": "Screen Size",
+    "value": "22 inches"
+   },
+   {
+    "label": "Touch",
+    "value": "Touchscreen"
+   },
+   {
+    "label": "Design",
+    "value": "Frameless (thin bezels)"
+   },
+   {
+    "label": "Best for",
+    "value": "POS, checkout counters, kiosks, reception"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/xprinter-80mm-receipt-printer-lan-usb/",
+    "image": "assets/images/products/xprinter-80mm-receipt-printer-lan-usb.webp",
+    "alt": "Xprinter 80mm mini receipt printer on its box",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Xprinter 80mm Receipt Printer – LAN + USB",
+    "tags": [
+     "80mm",
+     "LAN",
+     "USB"
+    ],
+    "price": "6,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xprinter%2080mm%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%206%2C500"
+   },
+   {
+    "url": "/shop/accessories/syble-2d-wired-barcode-scanner/",
+    "image": "assets/images/products/syble-2d-wired-barcode-scanner.webp",
+    "alt": "Syble 2D wired barcode scanner XB-D10 on its stand with box",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Syble 2D Wired Barcode Scanner",
+    "tags": [
+     "2D / QR",
+     "Wired",
+     "With Stand"
+    ],
+    "price": "5,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Syble%202D%20Wired%20Barcode%20Scanner%20%E2%80%94%20KES%205%2C500"
+   },
+   {
+    "url": "/shop/accessories/circular-desktop-barcode-scanner/",
+    "image": "assets/images/products/circular-desktop-barcode-scanner.webp",
+    "alt": "Circular desktop barcode scanner, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Circular Desktop Barcode Scanner",
+    "tags": [
+     "Table Mount",
+     "Hands-free"
+    ],
+    "price": "8,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Circular%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%208%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a Planar 22-inch frameless touchscreen monitor, ideal for POS and checkout counters."
+  },
+  {
+   "question": "Will it work with my POS software?",
+   "answer": "It works with most Windows POS software. Tell us your POS system on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

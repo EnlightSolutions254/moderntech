@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "title": "Xprinter 80mm Receipt Printer LAN USB | Price in Kenya | Zanatechnologies",
+  "description": "Xprinter 80mm thermal receipt / POS printer with LAN and USB. KES 6,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Xprinter 80mm Receipt Printer – LAN + USB | Zanatechnologies",
+  "description": "Xprinter 80mm POS receipt printer, LAN + USB. KES 6,500."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/xprinter-80mm-receipt-printer-lan-usb/",
+  "name": "Xprinter 80mm Receipt Printer – LAN + USB",
+  "full_name": "Xprinter 80mm Thermal Receipt / POS Printer — LAN and USB",
+  "sku": "POS-XPRINTER-80MM-LAN-USB",
+  "brand_name": "Xprinter",
+  "brand_slug": "xprinter",
+  "price": "6,500",
+  "price_raw": "6500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/xprinter-80mm-receipt-printer-lan-usb.webp",
+    "alt": "Xprinter 80mm mini receipt printer on its box"
+   },
+   {
+    "src": "assets/images/products/xprinter-80mm-receipt-printer-lan-usb-alt.webp",
+    "alt": "Xprinter 80mm printer, portable thermal printer and Syble 2D scanner"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Xprinter 80mm thermal receipt printer for shops, supermarkets, restaurants and pharmacies. It prints standard 80mm receipts on thermal paper with no ink needed, and connects to your POS system or computer by LAN (network) or USB. KES 6,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm it suits your POS software before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xprinter%2080mm%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%206%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Xprinter%2080mm%20printer%20work%20with%20my%20POS%20system%3F%20My%20system%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Xprinter"
+   },
+   {
+    "label": "Type",
+    "value": "Thermal receipt / POS printer"
+   },
+   {
+    "label": "Paper width",
+    "value": "80mm"
+   },
+   {
+    "label": "Connectivity",
+    "value": "LAN + USB"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/xprint-thermal-paper-rolls/",
+    "image": "assets/images/products/xprint-thermal-paper-rolls.webp",
+    "alt": "XPRINT thermal paper rolls for receipt and POS printers",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "XPRINT Thermal Paper Rolls",
+    "tags": [
+     "XPRINT",
+     "Thermal Paper",
+     "Sold per roll"
+    ],
+    "price": "165",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20XPRINT%20Thermal%20Paper%20Rolls%20%E2%80%94%20KES%20165%20each.%20Size%20and%20quantity%3A%20"
+   },
+   {
+    "url": "/shop/accessories/lightwave-t20i-receipt-printer-lan-serial-usb/",
+    "image": "assets/images/products/lightwave-t20i-receipt-printer-lan-serial-usb.webp",
+    "alt": "Lightwave T20i receipt printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Lightwave T20i Receipt Printer – LAN + Serial + USB",
+    "tags": [
+     "T20i",
+     "LAN",
+     "Serial",
+     "USB"
+    ],
+    "price": "8,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20T20i%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20Serial%20%2B%20USB%20%E2%80%94%20KES%208%2C200"
+   },
+   {
+    "url": "/shop/accessories/xmini-receipt-printer-lan-usb/",
+    "image": "assets/images/products/xmini-receipt-printer-lan-usb.webp",
+    "alt": "Xmini Printer – LAN + USB, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Xmini Printer – LAN + USB",
+    "tags": [
+     "LAN",
+     "USB"
+    ],
+    "price": "7,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Xmini%20Printer%20%E2%80%93%20LAN%20%2B%20USB%20%E2%80%94%20KES%207%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my POS system?",
+   "answer": "It connects by LAN, Serial or USB and works with most POS software. Tell us your system on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Do you sell receipt paper?",
+   "answer": "Yes. We stock thermal paper rolls. Ask us on WhatsApp for the sizes we have."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

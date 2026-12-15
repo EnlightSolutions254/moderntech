@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "title": "Canon GI-490 Color Ink Bottle (Cyan / Magenta / Yellow) | Original Canon | Price in Kenya | Zanatechnologies",
+  "description": "Genuine original Canon GI-490 Color Ink Bottle (Cyan / Magenta / Yellow) for Canon PIXMA printers. KES 2,300. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Canon GI-490 Color Ink Bottle (Cyan / Magenta / Yellow) | Zanatechnologies",
+  "description": "Genuine Canon GI-490. KES 2,300. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-gi-490-color-ink-bottle/",
+  "name": "Canon GI-490 Color Ink Bottle (Cyan / Magenta / Yellow)",
+  "full_name": "Genuine Canon GI-490 Ink Bottle — Cyan, Magenta, Yellow (Made in Japan)",
+  "sku": "INK-CANON-GI-490",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "2,300",
+  "price_raw": "2300",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "ink bottle",
+  "type_label_cap": "Ink Bottle",
+  "images": [
+   {
+    "src": "assets/images/products/canon-gi-490-color-ink-bottle.webp",
+    "alt": "Genuine Canon GI-490 ink bottles in retail boxes"
+   },
+   {
+    "src": "assets/images/products/canon-gi-490-color-ink-bottle-alt.webp",
+    "alt": "Genuine Canon PG-445, CL-446, GI-490 and GI-41 inks"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Genuine Canon GI-490 ink bottle for Canon PIXMA MegaTank ink tank printers such as the G1410, G2410, G3410 and G4410. Available in cyan, magenta and yellow. Made in Japan for clean, vivid colour prints. Tell us which colour you want when you order. KES 2,300, in stock in Nairobi with delivery countrywide. Send us your printer model on WhatsApp and we'll confirm it fits.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-490%20Color%20Ink%20Bottle%20%28Cyan%20%2F%20Magenta%20%2F%20Yellow%29%20%E2%80%94%20KES%202%2C300%0AColour%3A%20",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Canon%20GI-490%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "GI-490"
+   },
+   {
+    "label": "Colour",
+    "value": "Cyan, Magenta, Yellow"
+   },
+   {
+    "label": "Type",
+    "value": "Ink Bottle"
+   },
+   {
+    "label": "Condition",
+    "value": "Genuine original, made in Japan"
+   }
+  ],
+  "compatible_models": [
+   "Canon PIXMA printers — send us your model on WhatsApp to confirm"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/canon-gi-490-black-ink-bottle/",
+    "image": "assets/images/products/canon-gi-490-black-ink-bottle.webp",
+    "alt": "Genuine Canon GI-490 ink bottles in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon GI-490 Black Ink Bottle",
+    "tags": [
+     "Genuine",
+     "Black",
+     "MegaTank"
+    ],
+    "price": "2,400",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-490%20Black%20Ink%20Bottle%20%E2%80%94%20KES%202%2C400"
+   },
+   {
+    "url": "/shop/accessories/canon-pixma-g3410-ink-tank-printer/",
+    "image": "assets/images/products/canon-pixma-g3410-ink-tank-printer.webp",
+    "alt": "Canon PIXMA G3410 ink tank printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon PIXMA G3410 Printer – Print, Copy & Scan",
+    "tags": [
+     "Print",
+     "Copy",
+     "Scan",
+     "Ink Tank"
+    ],
+    "price": "23,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20PIXMA%20G3410%20Printer%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%20%E2%80%94%20KES%2023%2C500"
+   },
+   {
+    "url": "/shop/accessories/canon-bh-4-black-print-head/",
+    "image": "assets/images/products/canon-bh-4-black-print-head.webp",
+    "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon BH-4 Black Print Head",
+    "tags": [
+     "Genuine",
+     "Black",
+     "PIXMA"
+    ],
+    "price": "3,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20BH-4%20Black%20Print%20Head%20%E2%80%94%20KES%203%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Ink Questions",
+ "faqs": [
+  {
+   "question": "Is it original Canon?",
+   "answer": "Yes. It is genuine Canon ink, made in Japan."
+  },
+  {
+   "question": "Will it fit my printer?",
+   "answer": "Send us your printer model on WhatsApp and we'll confirm it is the right ink before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

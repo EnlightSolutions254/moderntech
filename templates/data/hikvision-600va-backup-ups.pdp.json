@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "title": "Hikvision 600VA Backup UPS | Price in Kenya | Zanatechnologies",
+  "description": "Hikvision 600VA backup UPS keeps your computer, CCTV DVR/NVR or router running during power cuts. KES 6,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Hikvision 600VA Backup UPS | Zanatechnologies",
+  "description": "Hikvision 600VA backup UPS. KES 6,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hikvision-600va-backup-ups/",
+  "name": "Hikvision 600VA Backup UPS",
+  "full_name": "Hikvision 600VA Backup UPS (Uninterruptible Power Supply)",
+  "sku": "UPS-HIKVISION-600VA",
+  "brand_name": "Hikvision",
+  "brand_slug": "hikvision",
+  "price": "6,000",
+  "price_raw": "6000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "UPS",
+  "type_label_cap": "UPS",
+  "images": [
+   {
+    "src": "assets/images/products/hikvision-600va-backup-ups.webp",
+    "alt": "Hikvision 600VA backup UPS, front view"
+   },
+   {
+    "src": "assets/images/products/hikvision-600va-backup-ups-alt.webp",
+    "alt": "Hikvision 600VA backup UPS, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Hikvision 600VA backup UPS. When KPLC power goes off, it switches to battery instantly so your desktop, CCTV DVR / NVR, router or POS keeps running long enough to save work and shut down safely, and it protects your equipment from power surges. KES 6,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%20600VA%20Backup%20UPS%20%E2%80%94%20KES%206%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20is%20the%20Hikvision%20600VA%20UPS%20enough%20for%20my%20setup%3F%20I%20want%20to%20power%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Hikvision"
+   },
+   {
+    "label": "Capacity",
+    "value": "600VA"
+   },
+   {
+    "label": "Type",
+    "value": "Backup UPS"
+   },
+   {
+    "label": "Use",
+    "value": "Desktop PCs, CCTV DVR / NVR, routers, POS"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/hikvision-1kva-backup-ups/",
+    "image": "assets/images/products/hikvision-1kva-backup-ups.webp",
+    "alt": "Hikvision 1KVA backup UPS, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Hikvision 1KVA Backup UPS",
+    "tags": [
+     "UPS",
+     "1KVA"
+    ],
+    "price": "9,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%201KVA%20Backup%20UPS%20%E2%80%94%20KES%209%2C500"
+   },
+   {
+    "url": "/shop/accessories/apc-easy-ups-battery-backup/",
+    "image": "assets/images/products/apc-easy-ups-battery-backup.webp",
+    "alt": "APC Easy UPS battery backup by Schneider Electric, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "APC Easy UPS Battery Backup",
+    "tags": [
+     "Easy UPS",
+     "Battery Backup",
+     "Schneider Electric"
+    ],
+    "price": "21,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20APC%20Easy%20UPS%20Battery%20Backup%20%E2%80%94%20KES%2021%2C500"
+   },
+   {
+    "url": "/shop/accessories/mercury-maverick-850-ups/",
+    "image": "assets/images/products/mercury-maverick-850-ups.webp",
+    "alt": "Mercury Maverick 850 UPS, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Mercury Maverick 850 UPS",
+    "tags": [
+     "Maverick 850",
+     "UPS"
+    ],
+    "price": "65,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mercury%20Maverick%20850%20UPS%20%E2%80%94%20KES%2065%2C000"
+   }
+  ]
+ },
+ "faq_heading": "UPS Questions",
+ "faqs": [
+  {
+   "question": "Which size do I need?",
+   "answer": "The 600VA suits a single desktop, router or small CCTV setup. The 1KVA gives more power and backup time for a PC with a monitor or a bigger CCTV system. Tell us what you want to power on WhatsApp and we'll advise."
+  },
+  {
+   "question": "How long will it run during a power cut?",
+   "answer": "It depends on how much you connect. It is designed to keep things running long enough to save work and shut down safely. Ask us on WhatsApp for an estimate for your setup."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

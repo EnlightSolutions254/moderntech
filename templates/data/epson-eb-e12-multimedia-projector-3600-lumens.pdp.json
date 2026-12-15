@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "title": "Epson EB-E12 Projector 3,600 Lumens | Price in Kenya | Zanatechnologies",
+  "description": "Epson EB-E12 3LCD multimedia projector, 3,600 lumens, HDMI. KES 52,000. Restocked, in stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "Epson EB-E12 Multimedia Projector – 3,600 Lumens | Zanatechnologies",
+  "description": "Epson EB-E12 3LCD projector, 3,600 lumens, HDMI. KES 52,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/epson-eb-e12-multimedia-projector-3600-lumens/",
+  "name": "Epson EB-E12 Multimedia Projector – 3,600 Lumens",
+  "full_name": "Epson EB-E12 3LCD Multimedia Projector — 3,600 Lumens, HDMI",
+  "sku": "PROJ-EPSON-EB-E12",
+  "brand_name": "Epson",
+  "brand_slug": "epson",
+  "price": "52,000",
+  "price_raw": "52000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "projector",
+  "type_label_cap": "Projector",
+  "images": [
+   {
+    "src": "assets/images/products/epson-eb-e12-multimedia-projector-3600-lumens.webp",
+    "alt": "Epson EB-E12 multimedia projector in its box"
+   },
+   {
+    "src": "assets/images/products/epson-eb-e12-multimedia-projector-3600-lumens-alt.webp",
+    "alt": "Epson CO-W01 and EB-E12 projectors in their boxes"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "Restocked"
+   }
+  ],
+  "description": "Restocked: the Epson EB-E12 multimedia projector with 3LCD technology and 3,600 lumens of brightness for clear, colourful images in classrooms, offices, churches and at home. Connect a laptop, TV box or streaming stick through HDMI and project presentations, lessons, films and football onto a large screen or wall. KES 52,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20EB-E12%20Multimedia%20Projector%20%E2%80%93%203%2C600%20Lumens%20%E2%80%94%20KES%2052%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Epson%20EB-E12%20projector%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Epson"
+   },
+   {
+    "label": "Model",
+    "value": "EB-E12"
+   },
+   {
+    "label": "Type",
+    "value": "Multimedia projector"
+   },
+   {
+    "label": "Technology",
+    "value": "3LCD"
+   },
+   {
+    "label": "Brightness",
+    "value": "3,600 lumens"
+   },
+   {
+    "label": "Input",
+    "value": "HDMI"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/epson-co-w01-multimedia-projector-3000-lumens/",
+    "image": "assets/images/products/epson-co-w01-multimedia-projector-3000-lumens.webp",
+    "alt": "Epson CO-W01 multimedia projector in its box",
+    "badge_class": "badge--in-stock",
+    "badge_label": "Restocked",
+    "name": "Epson CO-W01 Multimedia Projector – 3,000 Lumens",
+    "tags": [
+     "Projector",
+     "3,000 Lumens",
+     "3LCD",
+     "HDMI"
+    ],
+    "price": "49,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20CO-W01%20Multimedia%20Projector%20%E2%80%93%203%2C000%20Lumens%20%E2%80%94%20KES%2049%2C000"
+   },
+   {
+    "url": "/shop/accessories/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m/",
+    "image": "assets/images/products/hdtv-premium-hdmi-cable-4k-uhd-2-0-5m.webp",
+    "alt": "HDTV Premium HDMI cable 4K UHD 2.0, 5 metres, black cable with blue connectors",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HDTV Premium HDMI Cable 4K UHD 2.0 – 5 Metres",
+    "tags": [
+     "HDMI 2.0",
+     "4K UHD",
+     "5 Metres",
+     "Gold-plated"
+    ],
+    "price": "1,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HDTV%20Premium%20HDMI%20Cable%204K%20UHD%202.0%20%E2%80%93%205%20Metres%20%E2%80%94%20KES%201%2C200"
+   },
+   {
+    "url": "/shop/accessories/usb-c-5-in-1-hub-hdmi-lan/",
+    "image": "assets/images/products/usb-c-5-in-1-hub-hdmi-lan.webp",
+    "alt": "5-in-1 USB-C hub retail box showing HDMI, LAN and USB 3.0 ports",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0",
+    "tags": [
+     "5-in-1",
+     "HDMI 4K",
+     "LAN"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%205-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20LAN%2C%20USB%203.0%20%E2%80%94%20KES%202%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Projector Questions",
+ "faqs": [
+  {
+   "question": "Can I connect my laptop?",
+   "answer": "Yes. Connect a laptop or streaming device with an HDMI cable. If your laptop only has USB-C, you'll need a USB-C to HDMI adapter or hub."
+  },
+  {
+   "question": "Is it bright enough for a classroom or office?",
+   "answer": "With 3,600 lumens it suits classrooms, meeting rooms and homes. For the best picture, dim the lights in very bright rooms."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

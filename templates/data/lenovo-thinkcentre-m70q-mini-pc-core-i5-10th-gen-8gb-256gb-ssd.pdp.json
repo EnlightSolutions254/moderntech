@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre M70q Mini PC Core i5 10th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre M70q tiny mini PC with Core i5 10th Gen, 8GB RAM and 256GB SSD. KES 39,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre M70q Mini PC – Core i5 10th Gen, 8GB / 256GB SSD | Zanatechnologies",
+  "description": "Intel Core i5 10th Gen, 8GB RAM, 256GB SSD. KES 39,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd/",
+  "name": "Lenovo ThinkCentre M70q Mini PC – Core i5 10th Gen, 8GB / 256GB SSD",
+  "full_name": "Lenovo ThinkCentre M70q Tiny Mini PC — Intel Core i5 10th Gen, 8GB RAM, 256GB SSD",
+  "sku": "DESKTOP-LENOVO-M70Q-I5-10G-8GB-256GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "39,000",
+  "price_raw": "39000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd.webp",
+    "alt": "Lenovo ThinkCentre M70q mini PC, front view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd-alt.webp",
+    "alt": "Lenovo ThinkCentre M70q mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre M70q, a tiny business mini PC that fits behind a monitor or in a drawer. An Intel Core i5 10th Gen processor, 8GB of RAM and a fast 256GB SSD make it quick to boot and smooth for office work, school, POS and reception desks. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M70q%20Mini%20PC%20%E2%80%93%20Core%20i5%2010th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20DESKTOP-LENOVO-M70Q-I5-10G-8GB-256GB%29%20%E2%80%94%20KES%2039%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkCentre%20M70q%20mini%20PC%2C%20Core%20i5%2010th%20Gen%208GB%20%2F%20256GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkCentre M70q"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (10th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "Core i5 9th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "25,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2025%2C000"
+   },
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M75q Gen 2 mini PC, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre M75q Gen 2 Mini PC – AMD Ryzen (5650GE), 8GB / 500GB HDD",
+    "tags": [
+     "AMD Ryzen 5650GE",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "28,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2028%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkCentre M70q mini PC with an Intel Core i5 10th generation processor, 8GB of RAM and a 256GB SSD."
+  },
+  {
+   "question": "Does it come with a monitor, keyboard or mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

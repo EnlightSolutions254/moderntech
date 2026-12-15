@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "title": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard | Price in Kenya | Zanatechnologies",
+  "description": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard, wired. KES 6,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard | Zanatechnologies",
+  "description": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard, wired. KES 6,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/msi-gk50z-v2-mechanical-rgb-gaming-keyboard/",
+  "name": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard",
+  "full_name": "MSI GK50Z V2 Mechanical RGB Gaming Keyboard (Wired)",
+  "sku": "GAME-MSI-GK50Z-V2-MECHANICAL-RGB-GA",
+  "brand_name": "MSI",
+  "brand_slug": "msi",
+  "price": "6,500",
+  "price_raw": "6500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "gaming keyboard",
+  "type_label_cap": "Gaming Keyboard",
+  "images": [
+   {
+    "src": "assets/images/products/msi-gk50z-v2-mechanical-rgb-gaming-keyboard.webp",
+    "alt": "MSI GK50Z V2 mechanical RGB gaming keyboards in black and white with rainbow backlight"
+   },
+   {
+    "src": "assets/images/products/msi-gk50z-v2-mechanical-rgb-gaming-keyboard-alt.webp",
+    "alt": "MSI GK50Z V2 mechanical gaming keyboard, black and white versions"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "MSI GK50Z V2 mechanical gaming keyboard with RGB lighting, in white and black. Mechanical switches give crisp, responsive key presses, the RGB backlight looks great on any gaming setup, and the wired connection means no lag. KES 6,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MSI%20GK50Z%20V2%20Mechanical%20RGB%20Gaming%20Keyboard%20%E2%80%94%20KES%206%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20MSI%20GK50Z%20V2%20Mechanical%20RGB%20Gaming%20Keyboard%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "MSI"
+   },
+   {
+    "label": "Model",
+    "value": "GK50Z V2"
+   },
+   {
+    "label": "Type",
+    "value": "Mechanical RGB gaming keyboard"
+   },
+   {
+    "label": "Colour",
+    "value": "White & Black"
+   },
+   {
+    "label": "Connection",
+    "value": "Wired (USB)"
+   }
+  ],
+  "compatible_models": [
+   "Laptops and desktops with a USB port"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/hp-gk100s-mechanical-gaming-keyboard-white/",
+    "image": "assets/images/products/hp-gk100s-mechanical-gaming-keyboard-white.webp",
+    "alt": "HP GK100S Mechanical Gaming Keyboard – White, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP GK100S Mechanical Gaming Keyboard – White",
+    "tags": [
+     "Mechanical",
+     "Wired",
+     "White"
+    ],
+    "price": "6,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GK100S%20Mechanical%20Gaming%20Keyboard%20%E2%80%93%20White%20%E2%80%94%20KES%206%2C500"
+   },
+   {
+    "url": "/shop/accessories/hp-gk400f-mechanical-gaming-keyboard-black/",
+    "image": "assets/images/products/hp-gk400f-mechanical-gaming-keyboard-black.webp",
+    "alt": "HP GK400F Mechanical Gaming Keyboard – Black, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP GK400F Mechanical Gaming Keyboard – Black",
+    "tags": [
+     "Mechanical",
+     "Wired",
+     "Black"
+    ],
+    "price": "5,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20GK400F%20Mechanical%20Gaming%20Keyboard%20%E2%80%93%20Black%20%E2%80%94%20KES%205%2C500"
+   },
+   {
+    "url": "/shop/accessories/hp-km300f-gaming-keyboard-and-mouse-combo/",
+    "image": "assets/images/products/hp-km300f-gaming-keyboard-and-mouse-combo.webp",
+    "alt": "HP KM300F Gaming Keyboard and Mouse Combo, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP KM300F Gaming Keyboard and Mouse Combo",
+    "tags": [
+     "Combo",
+     "Wired",
+     "Black"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20KM300F%20Gaming%20Keyboard%20and%20Mouse%20Combo%20%E2%80%94%20KES%204%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Gaming Keyboard Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my computer?",
+   "answer": "Yes. It plugs into a USB port and works with Windows laptops and desktops without drivers."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

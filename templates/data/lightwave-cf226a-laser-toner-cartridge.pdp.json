@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Lightwave CF226A (26A) Toner Cartridge | Price in Kenya | Zanatechnologies",
+  "description": "Lightwave compatible CF226A (26A) black laser toner cartridge for HP printers. KES 2,650. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lightwave CF226A (26A) Laser Toner Cartridge | Zanatechnologies",
+  "description": "Compatible CF226A (26A) black toner. KES 2,650. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lightwave-cf226a-laser-toner-cartridge/",
+  "name": "Lightwave CF226A (26A) Laser Toner Cartridge",
+  "full_name": "Lightwave Compatible CF226A (26A) Black Laser Toner Cartridge for HP",
+  "sku": "TONER-LW-CF226A",
+  "brand_name": "Lightwave",
+  "brand_slug": "lightwave",
+  "price": "2,650",
+  "price_raw": "2650",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "toner cartridge",
+  "type_label_cap": "Toner Cartridge",
+  "images": [
+   {
+    "src": "assets/images/products/lightwave-cf226a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes"
+   },
+   {
+    "src": "assets/images/products/lightwave-cf226a-laser-toner-cartridge-alt.webp",
+    "alt": "Lightwave CF226A (26A) laser toner cartridge"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lightwave compatible CF226A (26A) black laser toner cartridge, a lower-cost replacement for the HP original. Lightwave's Eco Print premium-quality toner gives sharp, clean black text and graphics. Fits HP LaserJet Pro M402, M426. KES 2,650, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF226A%20%2826A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C650",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lightwave%20CF226A%20%2826A%29%20toner%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lightwave"
+   },
+   {
+    "label": "Cartridge",
+    "value": "CF226A (26A)"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Type",
+    "value": "Compatible laser toner cartridge"
+   },
+   {
+    "label": "Fits",
+    "value": "HP LaserJet Pro M402, M426"
+   }
+  ],
+  "compatible_models": [
+   "HP LaserJet Pro M402, M426"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lightwave-cf259a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-cf259a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CF259A (59A) Laser Toner Cartridge",
+    "tags": [
+     "CF259A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "3,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF259A%20%2859A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C500"
+   },
+   {
+    "url": "/shop/accessories/lightwave-ce505a-cf280a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-ce505a-cf280a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CE505A / CF280A (05A / 80A) Laser Toner Cartridge",
+    "tags": [
+     "CE505A / CF280A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "7,250",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE505A%20%2F%20CF280A%20%2805A%20%2F%2080A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%207%2C250"
+   },
+   {
+    "url": "/shop/accessories/lightwave-w1500a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-w1500a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave W1500A (150A) Black Laser Toner Cartridge",
+    "tags": [
+     "W1500A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "3,600",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1500A%20%28150A%29%20Black%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C600"
+   }
+  ]
+ },
+ "faq_heading": "Toner Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my printer?",
+   "answer": "It fits HP LaserJet Pro M402, M426. Send us your printer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Is it original HP?",
+   "answer": "No. It is a Lightwave compatible toner, made to work in place of the HP original at a lower price."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

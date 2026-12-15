@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "title": "MacBook Pro 15 A1990 2018 Core i7 16GB 512GB SSD Radeon 4GB | Price in Kenya | Zanatechnologies",
+  "description": "MacBook Pro 15-inch A1990 (2018) with Intel Core i7, 16GB RAM, 512GB SSD and 4GB Radeon graphics. KSh 70,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "MacBook Pro 15\" A1990 (2018) – Core i7, 16GB / 512GB SSD, Radeon 4GB | Zanatechnologies",
+  "description": "Core i7, 16GB RAM, 512GB SSD, 4GB Radeon graphics. KSh 70,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb/",
+  "name": "MacBook Pro 15\" A1990 (2018) – Core i7, 16GB / 512GB SSD, Radeon 4GB",
+  "full_name": "Apple MacBook Pro 15-inch A1990 (2018) — Intel Core i7, 16GB RAM, 512GB SSD, 4GB Radeon Pro Graphics",
+  "sku": "LAPTOP-APPLE-MBP15-A1990-2018-I7-16GB-512GB",
+  "brand_name": "Apple",
+  "brand_slug": "macbook",
+  "price": "70,000",
+  "price_raw": "70000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb.webp",
+    "alt": "MacBook Pro 15-inch A1990 2018, open view"
+   },
+   {
+    "src": "assets/images/products/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb-alt.webp",
+    "alt": "MacBook Pro 15-inch A1990 2018, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The MacBook Pro 15-inch A1990 (2018), a powerful MacBook for creative and professional work. An Intel Core i7 processor and dedicated Radeon graphics with 4GB of memory handle video editing, design, music production and development, with 16GB of RAM and a fast 512GB SSD. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2015%22%20A1990%20%282018%29%20%E2%80%93%20Core%20i7%2C%2016GB%20%2F%20512GB%20SSD%2C%20Radeon%204GB%20%28SKU%3A%20LAPTOP-APPLE-MBP15-A1990-2018-I7-16GB-512GB%29%20%E2%80%94%20KES%2070%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20MacBook%20Pro%20A1990%202018%2C%20Core%20i7%2016GB%20%2F%20512GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Apple"
+   },
+   {
+    "label": "Model",
+    "value": "MacBook Pro 15-inch A1990 (2018)"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7"
+   },
+   {
+    "label": "Memory",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Graphics",
+    "value": "Radeon 4GB (dedicated)"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/macbook-pro-2015-core-i5-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-pro-2015-core-i5-8gb-256gb-ssd.webp",
+    "alt": "MacBook Pro 2015 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Pro 2015 – Core i5, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5",
+     "8GB RAM",
+     "256GB SSD",
+     "2015"
+    ],
+    "price": "35,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2035%2C000"
+   },
+   {
+    "url": "/shop/laptops/macbook-pro-m1-8gb-256gb-ssd/",
+    "image": "assets/images/products/macbook-pro-m1-8gb-256gb-ssd.webp",
+    "alt": "Apple MacBook Pro M1 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MacBook Pro M1 – 8GB / 256GB SSD",
+    "tags": [
+     "Apple M1",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "85,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%20M1%20%E2%80%93%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2085%2C000"
+   }
+  ]
+ },
+ "faq_heading": "MacBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a MacBook Pro 15-inch A1990 (2018) with an Intel Core i7 processor, 16GB of RAM, a 512GB SSD and 4GB Radeon graphics."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

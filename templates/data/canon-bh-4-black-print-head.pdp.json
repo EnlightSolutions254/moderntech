@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "title": "Canon PIXMA BH-4 Black Print Head | Price in Kenya | Zanatechnologies",
+  "description": "Genuine Canon PIXMA BH-4 black print head for Canon PIXMA G-series ink tank printers. KES 3,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Canon BH-4 Black Print Head | Zanatechnologies",
+  "description": "Genuine Canon PIXMA BH-4 black print head. KES 3,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-bh-4-black-print-head/",
+  "name": "Canon BH-4 Black Print Head",
+  "full_name": "Genuine Canon PIXMA BH-4 Black Print Head (Made in Japan)",
+  "sku": "PRN-CANON-BH-4",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "3,500",
+  "price_raw": "3500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "print head",
+  "type_label_cap": "Print Head",
+  "images": [
+   {
+    "src": "assets/images/products/canon-bh-4-black-print-head.webp",
+    "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes"
+   },
+   {
+    "src": "assets/images/products/canon-bh-4-black-print-head-alt.webp",
+    "alt": "Canon PIXMA BH-4 black print head"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Genuine Canon PIXMA BH-4 black print head, made in Japan. Replace a worn or clogged black print head to restore clean, sharp prints on your Canon PIXMA G-series ink tank printer. KES 3,500, in stock in Nairobi with delivery countrywide. Send us your printer model on WhatsApp and we'll confirm it fits before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20BH-4%20Black%20Print%20Head%20%E2%80%94%20KES%203%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Canon%20BH-4%20print%20head%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "BH-4"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Type",
+    "value": "Print head"
+   },
+   {
+    "label": "Fits",
+    "value": "Canon PIXMA G-series ink tank printers (confirm your model)"
+   },
+   {
+    "label": "Condition",
+    "value": "Genuine, new in box (made in Japan)"
+   }
+  ],
+  "compatible_models": [
+   "Canon PIXMA G-series ink tank printers — send us your model on WhatsApp to confirm"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/canon-ch-4-color-print-head/",
+    "image": "assets/images/products/canon-ch-4-color-print-head.webp",
+    "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon CH-4 Color Print Head",
+    "tags": [
+     "Genuine",
+     "Color",
+     "PIXMA"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CH-4%20Color%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+   },
+   {
+    "url": "/shop/accessories/canon-bh-40-black-print-head/",
+    "image": "assets/images/products/canon-bh-40-black-print-head.webp",
+    "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon BH-40 Black Print Head",
+    "tags": [
+     "Genuine",
+     "Black",
+     "PIXMA"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20BH-40%20Black%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+   },
+   {
+    "url": "/shop/accessories/canon-ch-40-color-print-head/",
+    "image": "assets/images/products/canon-ch-40-color-print-head.webp",
+    "alt": "Genuine Canon PIXMA CH-4, BH-4, CH-40 and BH-40 print heads in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon CH-40 Color Print Head",
+    "tags": [
+     "Genuine",
+     "Color",
+     "PIXMA"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20CH-40%20Color%20Print%20Head%20%E2%80%94%20KES%204%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Print Head Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my printer?",
+   "answer": "It fits Canon PIXMA G-series ink tank printers that use the BH-4 head. Send us your printer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Do I need both the black and colour heads?",
+   "answer": "Only replace the one that is faulty. The BH-4 is the black head; its partner is the CH-4."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

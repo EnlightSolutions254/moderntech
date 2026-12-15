@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "title": "Dell Precision 3430 Core i7 8th Gen P1000 + Dell P2422H 24 Inch Complete Set | Price in Kenya | Zanatechnologies",
+  "description": "Complete set: Dell Precision 3430 SFF workstation, Core i7 8th Gen, 8GB RAM, 500GB HDD, NVIDIA Quadro P1000 4GB, with Dell P2422H 24-inch monitor. KES 51,000."
+ },
+ "og": {
+  "title": "Complete Workstation Set – Dell Precision 3430, Core i7 8th Gen, 8GB / 500GB HDD, P1000 4GB + Dell P2422H 24\" Monitor | Zanatechnologies",
+  "description": "Precision 3430 i7 8th Gen + P1000 4GB with Dell P2422H 24-inch. KES 51,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/dell-precision-3430-core-i7-8th-gen-p1000-4gb-dell-p2422h-24-inch-complete-set/",
+  "name": "Complete Workstation Set – Dell Precision 3430, Core i7 8th Gen, 8GB / 500GB HDD, P1000 4GB + Dell P2422H 24\" Monitor",
+  "full_name": "Dell Precision 3430 SFF Workstation (Intel Core i7 8th Gen, 8GB RAM, 500GB HDD, NVIDIA Quadro P1000 4GB, Windows 11 Pro) + Dell P2422H 24-inch Monitor",
+  "sku": "SET-DELL-PRECISION-3430-I7-8G-P1000-P2422H",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "51,000",
+  "price_raw": "51000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "workstation set",
+  "type_label_cap": "Workstation Set",
+  "images": [
+   {
+    "src": "assets/images/products/dell-precision-3430-core-i7-8th-gen-p1000-4gb-dell-p2422h-24-inch-complete-set.webp",
+    "alt": "Dell Precision 3430 SFF workstation with Dell 24-inch frameless monitor, front view"
+   },
+   {
+    "src": "assets/images/products/dell-precision-3430-core-i7-8th-gen-p1000-4gb-dell-p2422h-24-inch-complete-set-alt.webp",
+    "alt": "Dell Precision 3430 and Dell 24-inch monitor, side and back ports"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "A complete Dell workstation set, ready to use. The Dell Precision 3430 small form factor workstation has an Intel Core i7 8th Gen processor (6 cores / 12 threads, 3.2GHz), 8GB of RAM, a 500GB hard drive, dedicated NVIDIA Quadro P1000 graphics with 4GB of memory and Windows 11 Pro. It comes with a Dell P2422H 24-inch frameless monitor with a height-adjustable stand. Ideal for CAD, design, engineering, editing and demanding office work. Message us on WhatsApp to confirm what is included, such as the keyboard and mouse, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203430%2C%20Core%20i7%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%2C%20P1000%204GB%20%2B%20Dell%20P2422H%2024%22%20Monitor%20%28SKU%3A%20SET-DELL-PRECISION-3430-I7-8G-P1000-P2422H%29%20%E2%80%94%20KES%2051%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Precision%203430%20%2B%20P2422H%20complete%20set%3F",
+  "specs": [
+   {
+    "label": "Computer",
+    "value": "Dell Precision 3430 SFF workstation"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 8th Gen (6 cores / 12 threads, 3.2GHz)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA Quadro P1000 (4GB)"
+   },
+   {
+    "label": "Operating system",
+    "value": "Windows 11 Pro"
+   },
+   {
+    "label": "Monitor",
+    "value": "Dell P2422H 24-inch frameless, height-adjustable stand"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/dell-precision-3430-core-i7-8th-gen-p1000-4gb-dell-p2419h-24-inch-complete-set/",
+    "image": "assets/images/products/dell-precision-3430-core-i7-8th-gen-p1000-4gb-dell-p2419h-24-inch-complete-set.webp",
+    "alt": "Dell Precision 3430 SFF workstation with Dell 24-inch frameless monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Complete Workstation Set – Dell Precision 3430, Core i7 8th Gen, 8GB / 500GB HDD, P1000 4GB + Dell P2419H 24\" Monitor",
+    "tags": [
+     "Core i7 8th Gen",
+     "P1000 4GB",
+     "P2419H 24\"",
+     "Complete Set"
+    ],
+    "price": "50,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203430%2C%20Core%20i7%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%2C%20P1000%204GB%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2050%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set/",
+    "image": "assets/images/products/dell-precision-3431-xeon-nvidia-4gb-dell-p2419h-24-inch-complete-set.webp",
+    "alt": "Dell Precision 3431 workstation with Dell P2419H 24-inch monitor, complete set",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Complete Workstation Set – Dell Precision 3431 Xeon, 8GB / 500GB HDD, 4GB NVIDIA + Dell P2419H 24\" Monitor",
+    "tags": [
+     "Intel Xeon",
+     "4GB NVIDIA",
+     "8GB / 500GB",
+     "Dell 24\" Monitor"
+    ],
+    "price": "50,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Workstation%20Set%20%E2%80%93%20Dell%20Precision%203431%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%204GB%20NVIDIA%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2050%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-p2419h-24-inch-frameless-monitor/",
+    "image": "assets/images/products/dell-p2419h-24-inch-frameless-monitor.webp",
+    "alt": "Dell P2419H 24-inch frameless monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell P2419H 24\" Frameless Monitor",
+    "tags": [
+     "24\"",
+     "Frameless",
+     "DP + HDMI + VGA"
+    ],
+    "price": "11,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2419H%2024%22%20Frameless%20Monitor%20%E2%80%94%20KES%2011%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Workstation Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "It is a complete set: a Dell Precision 3430 workstation (Core i7 8th Gen, 8GB RAM, 500GB HDD, NVIDIA P1000 4GB) with a Dell P2422H 24-inch monitor."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

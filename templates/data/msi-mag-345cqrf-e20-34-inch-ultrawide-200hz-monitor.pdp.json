@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "title": "MSI MAG 345CQRF E20 34 Inch Ultrawide 200Hz Gaming Monitor | Price in Kenya | Zanatechnologies",
+  "description": "MSI MAG 345CQRF E20 34-inch curved ultrawide gaming monitor, 3440 × 1440, 200Hz, 0.5ms. KES 70,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "MSI MAG 345CQRF E20 34\" Ultrawide Monitor – 200Hz | Zanatechnologies",
+  "description": "34-inch curved ultrawide, 3440 × 1440, 200Hz, 0.5ms. KES 70,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/msi-mag-345cqrf-e20-34-inch-ultrawide-200hz-monitor/",
+  "name": "MSI MAG 345CQRF E20 34\" Ultrawide Monitor – 200Hz",
+  "full_name": "MSI MAG 345CQRF E20 34-inch Curved Ultrawide Gaming Monitor — 3440 × 1440 (UWQHD), 200Hz, 0.5ms",
+  "sku": "MON-MSI-MAG-345CQRF-E20",
+  "brand_name": "MSI",
+  "brand_slug": "msi",
+  "price": "70,000",
+  "price_raw": "70000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/msi-mag-345cqrf-e20-34-inch-ultrawide-200hz-monitor.webp",
+    "alt": "MSI MAG 345CQRF E20 34-inch ultrawide monitor, front view"
+   },
+   {
+    "src": "assets/images/products/msi-mag-345cqrf-e20-34-inch-ultrawide-200hz-monitor-alt.webp",
+    "alt": "MSI MAG 345CQRF E20 34-inch ultrawide monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "MSI MAG 345CQRF E20, a 34-inch curved ultrawide gaming monitor. Its 3440 × 1440 (UWQHD) resolution gives you a wide, immersive view for games, editing timelines and side-by-side multitasking. A super-fast 200Hz refresh rate and 0.5ms response time keep fast-moving games smooth and sharp. Message us on WhatsApp to confirm the ports and what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MSI%20MAG%20345CQRF%20E20%2034%22%20Ultrawide%20Monitor%20%E2%80%93%20200Hz%20%28SKU%3A%20MON-MSI-MAG-345CQRF-E20%29%20%E2%80%94%20KES%2070%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20MSI%20MAG%20345CQRF%20E20%2034-inch%20monitor%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "MSI"
+   },
+   {
+    "label": "Model",
+    "value": "MAG 345CQRF E20"
+   },
+   {
+    "label": "Screen Size",
+    "value": "34 inches, curved ultrawide"
+   },
+   {
+    "label": "Resolution",
+    "value": "3440 × 1440 (UWQHD)"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "200Hz"
+   },
+   {
+    "label": "Response Time",
+    "value": "0.5ms"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/msi-mpg-491cqpx-qd-oled-49-inch-curved-240hz-monitor/",
+    "image": "assets/images/products/msi-mpg-491cqpx-qd-oled-49-inch-curved-240hz-monitor.webp",
+    "alt": "MSI MPG 491CQPX 49-inch QD-OLED curved monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "MSI MPG 491CQPX QD-OLED 49\" Curved Monitor – 240Hz",
+    "tags": [
+     "49\" QD-OLED",
+     "5120×1440",
+     "240Hz",
+     "USB-C"
+    ],
+    "price": "165,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MSI%20MPG%20491CQPX%20QD-OLED%2049%22%20Curved%20Monitor%20%E2%80%93%20240Hz%20%E2%80%94%20KES%20165%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-ultrasharp-u3417w-34-inch-curved-monitor/",
+    "image": "assets/images/products/dell-ultrasharp-u3417w-34-inch-curved-monitor.webp",
+    "alt": "Dell UltraSharp U3417W 34 inch curved ultra-wide monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell UltraSharp U3417W 34\" Curved Monitor – QHD Ultra-Wide",
+    "tags": [
+     "34\" Curved",
+     "QHD",
+     "Ultra-Wide"
+    ],
+    "price": "50,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20UltraSharp%20U3417W%2034%22%20Curved%20Monitor%20%E2%80%93%20QHD%20Ultra-Wide%20%E2%80%94%20KES%2050%2C000"
+   },
+   {
+    "url": "/shop/monitors/jsnovaedge-veon-40-inch-5k-120hz-monitor/",
+    "image": "assets/images/products/jsnovaedge-veon-40-inch-5k-120hz-monitor.webp",
+    "alt": "JSNovaEdge Veon 40-inch 5K monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "JSNovaEdge Veon 40\" 5K Monitor – 120Hz",
+    "tags": [
+     "40\"",
+     "5K",
+     "120Hz",
+     "FreeSync Premium"
+    ],
+    "price": "98,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNovaEdge%20Veon%2040%22%205K%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2098%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is an MSI MAG 345CQRF E20 34-inch curved ultrawide monitor with 3440 × 1440 resolution, a 200Hz refresh rate and 0.5ms response time."
+  },
+  {
+   "question": "Is it good for gaming?",
+   "answer": "Yes. The 200Hz refresh rate and 0.5ms response time make it ideal for fast games, and the ultrawide screen gives a more immersive view."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "title": "Epson EcoTank L6490 Print Scan Copy Fax Ink Tank Printer | Price in Kenya | Zanatechnologies",
+  "description": "Epson EcoTank L6490 4-in-1 ink tank printer: print, scan, copy and fax, automatic duplex printing and ADF. KES 70,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Epson EcoTank L6490 4-in-1 Ink Tank Printer | Zanatechnologies",
+  "description": "Epson L6490: print, scan, copy, fax, duplex, ADF. KES 70,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/epson-ecotank-l6490-4-in-1-ink-tank-printer/",
+  "name": "Epson EcoTank L6490 4-in-1 Ink Tank Printer",
+  "full_name": "Epson EcoTank L6490 4-in-1 Ink Tank Printer — Print, Scan, Copy, Fax, Duplex, ADF",
+  "sku": "PRN-EPSON-L6490",
+  "brand_name": "Epson",
+  "brand_slug": "epson",
+  "price": "70,000",
+  "price_raw": "70000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/epson-ecotank-l6490-4-in-1-ink-tank-printer.webp",
+    "alt": "Epson EcoTank L6490 ink tank printer, front view"
+   },
+   {
+    "src": "assets/images/products/epson-ecotank-l6490-4-in-1-ink-tank-printer-alt.webp",
+    "alt": "Epson EcoTank L6490 ink tank printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Epson EcoTank L6490, a 4-in-1 business ink tank printer that prints, scans, copies and faxes. Automatic duplex printing saves paper by printing on both sides, and the automatic document feeder (ADF) handles multi-page scanning, copying and faxing without feeding pages one by one. Refillable ink tanks keep running costs low for busy offices, schools and cyber cafés. KES 70,000, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20EcoTank%20L6490%204-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2070%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Epson%20EcoTank%20L6490%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Epson"
+   },
+   {
+    "label": "Model",
+    "value": "EcoTank L6490"
+   },
+   {
+    "label": "Type",
+    "value": "Ink tank printer"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, Scan, Copy, Fax"
+   },
+   {
+    "label": "Duplex",
+    "value": "Automatic two-sided printing"
+   },
+   {
+    "label": "ADF",
+    "value": "Yes"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/canon-megatank-gx6140-3-in-1-ink-tank-printer/",
+    "image": "assets/images/products/canon-megatank-gx6140-3-in-1-ink-tank-printer.webp",
+    "alt": "Canon MegaTank GX6140 ink tank printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Canon MegaTank GX6140 3-in-1 Ink Tank Printer",
+    "tags": [
+     "3-in-1",
+     "Duplex",
+     "ADF",
+     "Wi-Fi"
+    ],
+    "price": "85,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20MegaTank%20GX6140%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2085%2C000"
+   },
+   {
+    "url": "/shop/accessories/epson-l3260-3-in-1-ink-tank-printer/",
+    "image": "assets/images/products/epson-l3260-3-in-1-ink-tank-printer.webp",
+    "alt": "Epson L3260 3-in-1 ink tank printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Epson L3260 3-in-1 Ink Tank Printer",
+    "tags": [
+     "3-in-1",
+     "Ink Tank"
+    ],
+    "price": "31,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3260%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2031%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Can it print on both sides?",
+   "answer": "Yes. It has automatic duplex printing, and its ADF lets you scan, copy and fax multi-page documents automatically."
+  },
+  {
+   "question": "Is it good for an office?",
+   "answer": "Yes. With print, scan, copy, fax, duplex and an ADF, plus low-cost refillable ink, it is built for busy offices, schools and cyber cafés."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

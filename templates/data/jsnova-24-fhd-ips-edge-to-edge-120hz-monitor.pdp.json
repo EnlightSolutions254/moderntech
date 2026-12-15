@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "title": "JSNova 24 Inch FHD IPS Edge-to-Edge 120Hz Monitor | Price in Kenya | Zanatechnologies",
+  "description": "JSNova 24-inch Full HD (1920 × 1080) IPS edge-to-edge monitor, 120Hz, HDMI, DisplayPort, VGA and audio out. KES 14,500. In stock in Nairobi."
+ },
+ "og": {
+  "title": "JSNova 24\" FHD IPS Edge-to-Edge Monitor – 120Hz | Zanatechnologies",
+  "description": "24-inch FHD IPS, 120Hz, HDMI + DP + VGA + audio. KES 14,500."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/jsnova-24-fhd-ips-edge-to-edge-120hz-monitor/",
+  "name": "JSNova 24\" FHD IPS Edge-to-Edge Monitor – 120Hz",
+  "full_name": "JSNova 24-inch Full HD (1920 × 1080) IPS Edge-to-Edge Monitor — 120Hz, HDMI, DisplayPort, VGA, Audio Out",
+  "sku": "MON-JSNOVA-24-FHD-120HZ",
+  "brand_name": "JSNova",
+  "brand_slug": "jsnovaedge",
+  "price": "14,500",
+  "price_raw": "14500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/jsnova-24-fhd-ips-edge-to-edge-120hz-monitor.webp",
+    "alt": "JSNova 24-inch FHD IPS edge-to-edge monitor, front view"
+   },
+   {
+    "src": "assets/images/products/jsnova-24-fhd-ips-edge-to-edge-120hz-monitor-alt.webp",
+    "alt": "JSNova 24-inch FHD IPS edge-to-edge monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "JSNova 24-inch Full HD monitor with a 1920 × 1080 IPS panel and thin edge-to-edge bezels. A smooth 120Hz refresh rate makes scrolling, video and games feel fluid, while IPS gives rich colour and wide viewing angles. Connect with HDMI, DisplayPort or VGA, so it works with new and older computers, plus an audio-out port for speakers or headphones. Great for office work, school, CCTV and casual gaming. Message us on WhatsApp to confirm what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2024%22%20FHD%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%28SKU%3A%20MON-JSNOVA-24-FHD-120HZ%29%20%E2%80%94%20KES%2014%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20JSNova%2024-inch%20FHD%20120Hz%20monitor%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "JSNova"
+   },
+   {
+    "label": "Screen Size",
+    "value": "24 inches"
+   },
+   {
+    "label": "Resolution",
+    "value": "Full HD (1920 × 1080)"
+   },
+   {
+    "label": "Panel",
+    "value": "IPS"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "120Hz"
+   },
+   {
+    "label": "Design",
+    "value": "Edge-to-edge (thin bezels)"
+   },
+   {
+    "label": "Inputs",
+    "value": "HDMI, DisplayPort, VGA"
+   },
+   {
+    "label": "Audio",
+    "value": "Audio out"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/jsnova-24-auren-2k-ips-usb-c-120hz-monitor/",
+    "image": "assets/images/products/jsnova-24-auren-2k-ips-usb-c-120hz-monitor.webp",
+    "alt": "JSNova 2K flat monitor with Type-C, Auren Series retail box",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "JSNova 24 Auren Series 2K IPS USB-C Monitor – 120Hz",
+    "tags": [
+     "24\"",
+     "2K",
+     "USB-C",
+     "120Hz"
+    ],
+    "price": "24,400",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2024%20Auren%20Series%202K%20IPS%20USB-C%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2024%2C400"
+   },
+   {
+    "url": "/shop/monitors/27-inch-fhd-ips-edge-to-edge-120hz-monitor/",
+    "image": "assets/images/products/27-inch-fhd-ips-edge-to-edge-120hz-monitor.webp",
+    "alt": "27-inch FHD IPS edge-to-edge monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "27\" FHD IPS Edge-to-Edge Monitor – 120Hz",
+    "tags": [
+     "27\"",
+     "Full HD",
+     "120Hz",
+     "IPS"
+    ],
+    "price": "19,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%20FHD%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2019%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a JSNova 24-inch Full HD (1920 × 1080) IPS edge-to-edge monitor with a 120Hz refresh rate, HDMI, DisplayPort and VGA inputs and an audio-out port."
+  },
+  {
+   "question": "Will it work with my older computer?",
+   "answer": "Yes. Along with HDMI and DisplayPort it has a VGA input, so it also works with older desktops and laptops."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Lightwave CF217A (17A) Toner Cartridge | Price in Kenya | Zanatechnologies",
+  "description": "Lightwave compatible CF217A (17A) black laser toner cartridge for HP printers. KES 2,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lightwave CF217A (17A) Laser Toner Cartridge | Zanatechnologies",
+  "description": "Compatible CF217A (17A) black toner. KES 2,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lightwave-cf217a-laser-toner-cartridge/",
+  "name": "Lightwave CF217A (17A) Laser Toner Cartridge",
+  "full_name": "Lightwave Compatible CF217A (17A) Black Laser Toner Cartridge for HP",
+  "sku": "TONER-LW-CF217A",
+  "brand_name": "Lightwave",
+  "brand_slug": "lightwave",
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "toner cartridge",
+  "type_label_cap": "Toner Cartridge",
+  "images": [
+   {
+    "src": "assets/images/products/lightwave-cf217a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes"
+   },
+   {
+    "src": "assets/images/products/lightwave-cf217a-laser-toner-cartridge-alt.webp",
+    "alt": "Lightwave CF217A (17A) laser toner cartridge"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lightwave compatible CF217A (17A) black laser toner cartridge, a lower-cost replacement for the HP original. Lightwave's Eco Print premium-quality toner gives sharp, clean black text and graphics. Fits HP LaserJet Pro M102, M130. KES 2,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF217A%20%2817A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lightwave%20CF217A%20%2817A%29%20toner%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lightwave"
+   },
+   {
+    "label": "Cartridge",
+    "value": "CF217A (17A)"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Type",
+    "value": "Compatible laser toner cartridge"
+   },
+   {
+    "label": "Fits",
+    "value": "HP LaserJet Pro M102, M130"
+   }
+  ],
+  "compatible_models": [
+   "HP LaserJet Pro M102, M130"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lightwave-cf230a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-cf230a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CF230A (30A) Laser Toner Cartridge",
+    "tags": [
+     "CF230A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF230A%20%2830A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C500"
+   },
+   {
+    "url": "/shop/accessories/lightwave-w1106a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-w1106a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave W1106A (106A) Laser Toner Cartridge",
+    "tags": [
+     "W1106A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,650",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1106A%20%28106A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C650"
+   },
+   {
+    "url": "/shop/accessories/lightwave-cf226a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-cf226a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CF226A (26A) Laser Toner Cartridge",
+    "tags": [
+     "CF226A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,650",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CF226A%20%2826A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C650"
+   }
+  ]
+ },
+ "faq_heading": "Toner Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my printer?",
+   "answer": "It fits HP LaserJet Pro M102, M130. Send us your printer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Is it original HP?",
+   "answer": "No. It is a Lightwave compatible toner, made to work in place of the HP original at a lower price."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "title": "Syble 2D Wired Barcode Scanner | Price in Kenya | Zanatechnologies",
+  "description": "Syble 2D wired barcode scanner reads barcodes and QR codes for POS and stock taking. KES 5,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Syble 2D Wired Barcode Scanner | Zanatechnologies",
+  "description": "Syble 2D wired barcode / QR scanner. KES 5,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/syble-2d-wired-barcode-scanner/",
+  "name": "Syble 2D Wired Barcode Scanner",
+  "full_name": "Syble XB-D10 2D Wired Handheld Barcode and QR Code Scanner with Stand",
+  "sku": "POS-SYBLE-2D-WIRED",
+  "brand_name": "Syble",
+  "brand_slug": "syble",
+  "price": "5,500",
+  "price_raw": "5500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "barcode scanner",
+  "type_label_cap": "Barcode Scanner",
+  "images": [
+   {
+    "src": "assets/images/products/syble-2d-wired-barcode-scanner.webp",
+    "alt": "Syble 2D wired barcode scanner XB-D10 on its stand with box"
+   },
+   {
+    "src": "assets/images/products/syble-2d-wired-barcode-scanner-alt.webp",
+    "alt": "Xprinter 80mm printer, portable thermal printer and Syble 2D scanner"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Syble XB-D10 2D wired barcode scanner, supplied with a stand for hands-free scanning. As a 2D scanner it reads both regular 1D barcodes and 2D codes such as QR codes, including codes shown on a phone screen, which makes it useful for M-Pesa QR codes, tickets and loyalty cards as well as product barcodes. Plug-and-play over a wired connection to your computer or POS system. KES 5,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Syble%202D%20Wired%20Barcode%20Scanner%20%E2%80%94%20KES%205%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Syble%202D%20scanner%20work%20with%20my%20system%3F%20My%20POS%20%2F%20computer%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Syble"
+   },
+   {
+    "label": "Model",
+    "value": "XB-D10"
+   },
+   {
+    "label": "Type",
+    "value": "2D handheld barcode scanner with stand"
+   },
+   {
+    "label": "Reads",
+    "value": "1D barcodes and 2D codes (QR)"
+   },
+   {
+    "label": "Interface",
+    "value": "USB (wired)"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   }
+  ],
+  "compatible_models": [
+   "Computers and POS systems (confirm on WhatsApp)"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/wired-handheld-barcode-scanner-with-stand/",
+    "image": "assets/images/products/wired-handheld-barcode-scanner-with-stand.webp",
+    "alt": "Wired handheld barcode scanner with stand, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Wired Handheld Barcode Scanner with Stand",
+    "tags": [
+     "Wired",
+     "With Stand"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wired%20Handheld%20Barcode%20Scanner%20with%20Stand%20%E2%80%94%20KES%204%2C500"
+   },
+   {
+    "url": "/shop/accessories/wireless-handheld-barcode-scanner-with-stand/",
+    "image": "assets/images/products/wireless-handheld-barcode-scanner-with-stand.webp",
+    "alt": "Wireless handheld barcode scanner with stand, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Wireless Handheld Barcode Scanner with Stand",
+    "tags": [
+     "Wireless",
+     "With Stand"
+    ],
+    "price": "6,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Wireless%20Handheld%20Barcode%20Scanner%20with%20Stand%20%E2%80%94%20KES%206%2C500"
+   },
+   {
+    "url": "/shop/accessories/circular-desktop-barcode-scanner/",
+    "image": "assets/images/products/circular-desktop-barcode-scanner.webp",
+    "alt": "Circular desktop barcode scanner, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Circular Desktop Barcode Scanner",
+    "tags": [
+     "Table Mount",
+     "Hands-free"
+    ],
+    "price": "8,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Circular%20Desktop%20Barcode%20Scanner%20%E2%80%94%20KES%208%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Barcode Scanner Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my POS system?",
+   "answer": "It works with most computers and POS software. Tell us your system on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "What is the difference between 1D and 2D scanners?",
+   "answer": "A 2D scanner reads both regular barcodes and QR codes, including codes on a phone screen. A basic 1D scanner reads standard product barcodes only."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

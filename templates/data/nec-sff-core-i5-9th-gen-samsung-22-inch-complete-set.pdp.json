@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "title": "NEC Core i5 9th Gen + Samsung 22 Inch Complete Desktop Set | Price in Kenya | Zanatechnologies",
+  "description": "Complete set: NEC SFF Core i5 9th Gen, 8GB RAM, 500GB HDD with a Samsung 22-inch monitor and all accessories. KES 30,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "Complete Desktop Set – NEC SFF Core i5 9th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor | Zanatechnologies",
+  "description": "NEC Core i5 9th Gen + Samsung 22-inch, with all accessories. KES 30,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/nec-sff-core-i5-9th-gen-samsung-22-inch-complete-set/",
+  "name": "Complete Desktop Set – NEC SFF Core i5 9th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+  "full_name": "Complete Desktop Set — NEC SFF (Intel Core i5 9th Gen, 8GB RAM, 500GB HDD) + Samsung 22-inch Framed Monitor, with All Accessories",
+  "sku": "SET-NEC-I5-9G-SAMSUNG-22",
+  "brand_name": "NEC",
+  "brand_slug": "nec",
+  "price": "30,000",
+  "price_raw": "30000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/nec-sff-core-i5-9th-gen-samsung-22-inch-complete-set.webp",
+    "alt": "NEC SFF desktop with Samsung 22-inch monitor complete set"
+   },
+   {
+    "src": "assets/images/products/nec-sff-core-i5-9th-gen-samsung-22-inch-complete-set-alt.webp",
+    "alt": "NEC and Samsung complete desktop set, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "A complete desktop set, ready to plug in and use. The NEC small form factor desktop has an Intel Core i5 9th Gen processor, 8GB of RAM and a 500GB hard drive, and it comes with a Samsung 22-inch framed monitor and all accessories. Ideal for offices, schools, cyber cafés, reception desks and POS. Message us on WhatsApp to confirm exactly which accessories are included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20SFF%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%28SKU%3A%20SET-NEC-I5-9G-SAMSUNG-22%29%20%E2%80%94%20KES%2030%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20NEC%20Core%20i5%209th%20Gen%20%2B%20Samsung%2022-inch%20complete%20set%3F%20Which%20accessories%20are%20included%3F",
+  "specs": [
+   {
+    "label": "CPU Brand",
+    "value": "NEC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (9th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Monitor",
+    "value": "Samsung 22-inch framed"
+   },
+   {
+    "label": "Includes",
+    "value": "All accessories (confirm on WhatsApp)"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set/",
+    "image": "assets/images/products/nec-core-i5-9th-gen-dell-p2419h-24-inch-complete-set.webp",
+    "alt": "NEC desktop with Dell P2419H 24-inch frameless monitor, complete set",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Complete Desktop Set – NEC Core i5 9th Gen, 8GB / 500GB HDD + Dell P2419H 24\" Monitor",
+    "tags": [
+     "Core i5 9th Gen",
+     "8GB / 500GB",
+     "Dell 24\" Monitor",
+     "Accessories"
+    ],
+    "price": "37,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Dell%20P2419H%2024%22%20Monitor%20%E2%80%94%20KES%2037%2C000"
+   },
+   {
+    "url": "/shop/monitors/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set/",
+    "image": "assets/images/products/lenovo-core-i3-8th-gen-samsung-22-inch-complete-set.webp",
+    "alt": "Lenovo desktop with Samsung 22-inch framed monitor, complete set",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Complete Desktop Set – Lenovo Core i3 8th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+    "tags": [
+     "Core i3 8th Gen",
+     "8GB / 500GB",
+     "Samsung 22\" Monitor",
+     "Accessories"
+    ],
+    "price": "25,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20Lenovo%20Core%20i3%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%E2%80%94%20KES%2025%2C000"
+   },
+   {
+    "url": "/shop/accessories/nec-sff-desktop-core-i5-9th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/nec-sff-desktop-core-i5-9th-gen-8gb-500gb-hdd.webp",
+    "alt": "NEC SFF desktop, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "NEC SFF Desktop – Core i5 9th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "SFF",
+     "Core i5 9th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "23,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20SFF%20Desktop%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "It is a complete set: an NEC SFF desktop (Core i5 9th Gen, 8GB RAM, 500GB HDD) with a Samsung 22-inch framed monitor and all accessories."
+  },
+  {
+   "question": "Is it in stock?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm availability and what's included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "title": "Lightwave CE505A / CF280A (05A / 80A) Toner Cartridge | Price in Kenya | Zanatechnologies",
+  "description": "Lightwave compatible CE505A / CF280A (05A / 80A) black laser toner cartridge for HP printers. KES 7,250. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lightwave CE505A / CF280A (05A / 80A) Laser Toner Cartridge | Zanatechnologies",
+  "description": "Compatible CE505A / CF280A (05A / 80A) black toner. KES 7,250. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lightwave-ce505a-cf280a-laser-toner-cartridge/",
+  "name": "Lightwave CE505A / CF280A (05A / 80A) Laser Toner Cartridge",
+  "full_name": "Lightwave Compatible CE505A / CF280A (05A / 80A) Black Laser Toner Cartridge for HP",
+  "sku": "TONER-LW-CE505A-CF280A",
+  "brand_name": "Lightwave",
+  "brand_slug": "lightwave",
+  "price": "7,250",
+  "price_raw": "7250",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "toner cartridge",
+  "type_label_cap": "Toner Cartridge",
+  "images": [
+   {
+    "src": "assets/images/products/lightwave-ce505a-cf280a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes"
+   },
+   {
+    "src": "assets/images/products/lightwave-ce505a-cf280a-laser-toner-cartridge-alt.webp",
+    "alt": "Lightwave CE505A / CF280A (05A / 80A) laser toner cartridge"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lightwave compatible CE505A / CF280A (05A / 80A) black laser toner cartridge, a lower-cost replacement for the HP original. Lightwave's Eco Print premium-quality toner gives sharp, clean black text and graphics. Fits HP LaserJet P2035, P2055, Pro 400 M401, M425. KES 7,250, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE505A%20%2F%20CF280A%20%2805A%20%2F%2080A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%207%2C250",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Lightwave%20CE505A%20%2F%20CF280A%20%2805A%20%2F%2080A%29%20toner%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lightwave"
+   },
+   {
+    "label": "Cartridge",
+    "value": "CE505A / CF280A (05A / 80A)"
+   },
+   {
+    "label": "Colour",
+    "value": "Black"
+   },
+   {
+    "label": "Type",
+    "value": "Compatible laser toner cartridge"
+   },
+   {
+    "label": "Fits",
+    "value": "HP LaserJet P2035, P2055, Pro 400 M401, M425"
+   }
+  ],
+  "compatible_models": [
+   "HP LaserJet P2035, P2055, Pro 400 M401, M425"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lightwave-w1500a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-w1500a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave W1500A (150A) Black Laser Toner Cartridge",
+    "tags": [
+     "W1500A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "3,600",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1500A%20%28150A%29%20Black%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C600"
+   },
+   {
+    "url": "/shop/accessories/lightwave-w1510a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-w1510a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave W1510A (151A) Laser Toner Cartridge",
+    "tags": [
+     "W1510A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "3,100",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20W1510A%20%28151A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%203%2C100"
+   },
+   {
+    "url": "/shop/accessories/lightwave-ce285a-laser-toner-cartridge/",
+    "image": "assets/images/products/lightwave-ce285a-laser-toner-cartridge.webp",
+    "alt": "Lightwave laser toner cartridges in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lightwave CE285A (85A) Laser Toner Cartridge",
+    "tags": [
+     "CE285A",
+     "Black",
+     "Compatible"
+    ],
+    "price": "2,450",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20CE285A%20%2885A%29%20Laser%20Toner%20Cartridge%20%E2%80%94%20KES%202%2C450"
+   }
+  ]
+ },
+ "faq_heading": "Toner Questions",
+ "faqs": [
+  {
+   "question": "Will it fit my printer?",
+   "answer": "It fits HP LaserJet P2035, P2055, Pro 400 M401, M425. Send us your printer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Is it original HP?",
+   "answer": "No. It is a Lightwave compatible toner, made to work in place of the HP original at a lower price."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

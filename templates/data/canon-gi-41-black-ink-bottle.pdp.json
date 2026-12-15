@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Canon GI-41 Black (PGBK) Ink Bottle | Original Canon | Price in Kenya | Zanatechnologies",
+  "description": "Genuine original Canon GI-41 Black (PGBK) Ink Bottle for Canon PIXMA printers. KES 2,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Canon GI-41 Black (PGBK) Ink Bottle | Zanatechnologies",
+  "description": "Genuine Canon GI-41 PGBK. KES 2,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/canon-gi-41-black-ink-bottle/",
+  "name": "Canon GI-41 Black (PGBK) Ink Bottle",
+  "full_name": "Genuine Canon GI-41 PGBK Ink Bottle — Pigment black (Made in Japan)",
+  "sku": "INK-CANON-GI-41-PGBK",
+  "brand_name": "Canon",
+  "brand_slug": "canon",
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "ink bottle",
+  "type_label_cap": "Ink Bottle",
+  "images": [
+   {
+    "src": "assets/images/products/canon-gi-41-black-ink-bottle.webp",
+    "alt": "Genuine Canon GI-41 ink bottles in retail boxes"
+   },
+   {
+    "src": "assets/images/products/canon-gi-41-black-ink-bottle-alt.webp",
+    "alt": "Genuine Canon PG-445, CL-446, GI-490 and GI-41 inks"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Genuine Canon GI-41 PGBK pigment black ink bottle for Canon PIXMA MegaTank ink tank printers such as the G1420, G2420, G3420 and G3460. Made in Japan for sharp, smudge-resistant black text. KES 2,500, in stock in Nairobi with delivery countrywide. Send us your printer model on WhatsApp and we'll confirm it fits.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-41%20Black%20%28PGBK%29%20Ink%20Bottle%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20Canon%20GI-41%20PGBK%20fit%20my%20printer%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Canon"
+   },
+   {
+    "label": "Model",
+    "value": "GI-41 PGBK"
+   },
+   {
+    "label": "Colour",
+    "value": "Pigment black"
+   },
+   {
+    "label": "Type",
+    "value": "Ink Bottle"
+   },
+   {
+    "label": "Condition",
+    "value": "Genuine original, made in Japan"
+   }
+  ],
+  "compatible_models": [
+   "Canon PIXMA printers — send us your model on WhatsApp to confirm"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/canon-gi-41-color-ink-bottle/",
+    "image": "assets/images/products/canon-gi-41-color-ink-bottle.webp",
+    "alt": "Genuine Canon GI-41 ink bottles in retail boxes",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Canon GI-41 Color Ink Bottle (Cyan / Magenta / Yellow)",
+    "tags": [
+     "Genuine",
+     "Cyan / Magenta / Yellow",
+     "MegaTank"
+    ],
+    "price": "2,400",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Canon%20GI-41%20Color%20Ink%20Bottle%20%28Cyan%20%2F%20Magenta%20%2F%20Yellow%29%20%E2%80%94%20KES%202%2C400"
+   }
+  ]
+ },
+ "faq_heading": "Ink Questions",
+ "faqs": [
+  {
+   "question": "Is it original Canon?",
+   "answer": "Yes. It is genuine Canon ink, made in Japan."
+  },
+  {
+   "question": "Will it fit my printer?",
+   "answer": "Send us your printer model on WhatsApp and we'll confirm it is the right ink before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

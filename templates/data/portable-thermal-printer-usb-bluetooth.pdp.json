@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "title": "Portable Thermal Mobile Printer MP58-08 USB Bluetooth | Price in Kenya | Zanatechnologies",
+  "description": "Portable thermal receipt printer with USB and Bluetooth, print from your phone or computer. KES 5,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Portable Thermal Printer – USB + Bluetooth | Zanatechnologies",
+  "description": "Portable thermal printer, USB + Bluetooth. KES 5,500."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/portable-thermal-printer-usb-bluetooth/",
+  "name": "Portable Thermal Mobile Printer MP58-08 – USB + Bluetooth",
+  "full_name": "Portable Thermal Mobile Printer MP58-08 — 58mm, USB and Bluetooth, Rechargeable",
+  "sku": "POS-PORTABLE-THERMAL-USB-BT",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "5,500",
+  "price_raw": "5500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/portable-thermal-printer-usb-bluetooth.webp",
+    "alt": "Portable thermal mobile printer MP58-08 with USB cable and box"
+   },
+   {
+    "src": "assets/images/products/portable-thermal-printer-usb-bluetooth-alt.webp",
+    "alt": "Xprinter 80mm printer, portable thermal printer and Syble 2D scanner"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Portable thermal mobile printer (model MP58-08) with USB and Bluetooth. It prints 58mm receipts and runs on a rechargeable battery with a charge indicator. Small enough to carry, it prints receipts on the go from your phone or computer, which makes it ideal for delivery riders, field sales, market stalls, matatu saccos and small shops. Thermal printing needs no ink. KES 5,500, in stock in Nairobi with delivery countrywide. Message us on WhatsApp to confirm it works with your app before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Portable%20Thermal%20Printer%20%E2%80%93%20USB%20%2B%20Bluetooth%20%E2%80%94%20KES%205%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%20portable%20thermal%20printer%20work%20with%20my%20phone%20%2F%20app%3F%20My%20app%20is%3A%20",
+  "specs": [
+   {
+    "label": "Model",
+    "value": "MP58-08"
+   },
+   {
+    "label": "Type",
+    "value": "Portable thermal mobile printer"
+   },
+   {
+    "label": "Paper width",
+    "value": "58mm"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB + Bluetooth"
+   },
+   {
+    "label": "Power",
+    "value": "5V / 1A, battery with charge indicator"
+   },
+   {
+    "label": "Use",
+    "value": "Mobile receipts, field sales, deliveries, small shops"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/thermal-paper-rolls/",
+    "image": "assets/images/products/thermal-paper-rolls-79x80.webp",
+    "alt": "Thermal paper rolls 79x80mm, box of 50",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Thermal Paper Rolls (79x80 / 57x40)",
+    "tags": [
+     "79x80mm",
+     "57x40mm",
+     "Sold by the box"
+    ],
+    "price": "4,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20thermal%20paper%20rolls%20%E2%80%94%20please%20let%20me%20know%20availability%20for%3A%2079x80%20%28box%20of%2050%29%20or%2057x40%20%28box%20of%20100%29"
+   },
+   {
+    "url": "/shop/accessories/lightwave-t20i-receipt-printer-lan-serial-usb/",
+    "image": "assets/images/products/lightwave-t20i-receipt-printer-lan-serial-usb.webp",
+    "alt": "Lightwave T20i receipt printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Lightwave T20i Receipt Printer – LAN + Serial + USB",
+    "tags": [
+     "T20i",
+     "LAN",
+     "Serial",
+     "USB"
+    ],
+    "price": "8,200",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20T20i%20Receipt%20Printer%20%E2%80%93%20LAN%20%2B%20Serial%20%2B%20USB%20%E2%80%94%20KES%208%2C200"
+   }
+  ]
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "Can I print from my phone?",
+   "answer": "Yes. It connects to phones by Bluetooth. Tell us your POS or receipt app on WhatsApp and we'll confirm it works."
+  },
+  {
+   "question": "Do you sell receipt paper?",
+   "answer": "Yes. We stock thermal paper rolls. Ask us on WhatsApp for the sizes we have."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

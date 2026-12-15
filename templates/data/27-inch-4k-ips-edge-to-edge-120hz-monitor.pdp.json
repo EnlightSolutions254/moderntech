@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "title": "27 Inch 4K IPS Edge-to-Edge 120Hz Monitor | Price in Kenya | Zanatechnologies",
+  "description": "27-inch 4K UHD (3840 × 2160) IPS edge-to-edge monitor, 120Hz, HDMI, DisplayPort and audio out. KES 35,600. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "27\" 4K IPS Edge-to-Edge Monitor – 120Hz | Zanatechnologies",
+  "description": "27-inch 4K 3840 × 2160 IPS, 120Hz, HDMI + DP + audio. KES 35,600."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/27-inch-4k-ips-edge-to-edge-120hz-monitor/",
+  "name": "27\" 4K IPS Edge-to-Edge Monitor – 120Hz",
+  "full_name": "27-inch 4K UHD (3840 × 2160) IPS Edge-to-Edge Monitor — 120Hz, HDMI, DisplayPort, Audio Out",
+  "sku": "MON-27-4K-IPS-120HZ",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "35,600",
+  "price_raw": "35600",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/27-inch-4k-ips-edge-to-edge-120hz-monitor.webp",
+    "alt": "27-inch 4K IPS edge-to-edge monitor, front view"
+   },
+   {
+    "src": "assets/images/products/27-inch-4k-ips-edge-to-edge-120hz-monitor-alt.webp",
+    "alt": "27-inch 4K IPS edge-to-edge monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "27-inch 4K monitor with thin edge-to-edge bezels. A super-sharp 3840 × 2160 (4K UHD) IPS panel shows fine detail and rich colour for photo and video editing, design and work, while a smooth 120Hz refresh rate keeps motion fluid. Connect with HDMI or DisplayPort, with an audio-out port for speakers or headphones. Message us on WhatsApp to confirm the brand and what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%204K%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%28SKU%3A%20MON-27-4K-IPS-120HZ%29%20%E2%80%94%20KES%2035%2C600",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%2027-inch%204K%20edge-to-edge%20120Hz%20monitor%3F%20Which%20brand%20is%20it%3F",
+  "specs": [
+   {
+    "label": "Screen Size",
+    "value": "27 inches"
+   },
+   {
+    "label": "Resolution",
+    "value": "4K UHD (3840 × 2160)"
+   },
+   {
+    "label": "Panel",
+    "value": "IPS"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "120Hz"
+   },
+   {
+    "label": "Design",
+    "value": "Edge-to-edge (thin bezels)"
+   },
+   {
+    "label": "Inputs",
+    "value": "HDMI, DisplayPort"
+   },
+   {
+    "label": "Audio",
+    "value": "Audio out"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/27-inch-4k-ips-usb-c-120hz-monitor/",
+    "image": "assets/images/products/27-inch-4k-ips-usb-c-120hz-monitor.webp",
+    "alt": "27-inch 4K IPS USB-C monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "27\" 4K IPS USB-C Monitor – 120Hz",
+    "tags": [
+     "27\"",
+     "4K",
+     "USB-C",
+     "120Hz"
+    ],
+    "price": "40,900",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%204K%20IPS%20USB-C%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2040%2C900"
+   },
+   {
+    "url": "/shop/monitors/27-inch-2k-ips-edge-to-edge-120hz-monitor/",
+    "image": "assets/images/products/27-inch-2k-ips-edge-to-edge-120hz-monitor.webp",
+    "alt": "27-inch 2K IPS edge-to-edge monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "27\" 2K IPS Edge-to-Edge Monitor – 120Hz",
+    "tags": [
+     "27\"",
+     "2K",
+     "120Hz",
+     "IPS"
+    ],
+    "price": "26,800",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%202K%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2026%2C800"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a 27-inch 4K (3840 × 2160) IPS edge-to-edge monitor with HDMI and DisplayPort inputs, a 120Hz refresh rate and an audio-out port."
+  },
+  {
+   "question": "What is the difference from the USB-C edition?",
+   "answer": "This version connects by HDMI or DisplayPort. The USB-C edition adds a USB-C input so you can connect a laptop with a single cable."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

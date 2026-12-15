@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "title": "Dell Precision 7560 Core i7 11th Gen 16GB 512GB SSD T1200 4GB | Price in Kenya | Zanatechnologies",
+  "description": "Dell Precision 7560 mobile workstation: Core i7 11th Gen (8 cores / 16 threads), 16GB RAM, 512GB SSD, NVIDIA T1200 4GB. KSh 80,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "Dell Precision 7560 Workstation – Core i7 11th Gen, 16GB / 512GB SSD, NVIDIA T1200 4GB | Zanatechnologies",
+  "description": "Core i7 11th Gen 8C/16T, 16GB RAM, 512GB SSD, NVIDIA T1200 4GB. KSh 80,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200/",
+  "name": "Dell Precision 7560 Workstation – Core i7 11th Gen, 16GB / 512GB SSD, NVIDIA T1200 4GB",
+  "full_name": "Dell Precision 7560 Mobile Workstation — Intel Core i7 11th Gen (8 Cores / 16 Threads), 16GB RAM, 512GB SSD, NVIDIA T1200 4GB",
+  "sku": "LAPTOP-DELL-PRECISION-7560-I7-11G-16GB-512GB-T1200",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "80,000",
+  "price_raw": "80000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200.webp",
+    "alt": "Dell Precision 7560 workstation laptop, open view"
+   },
+   {
+    "src": "assets/images/products/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200-alt.webp",
+    "alt": "Dell Precision 7560 workstation laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The Dell Precision 7560, a powerful 15.6-inch mobile workstation. An 8-core / 16-thread Intel Core i7 11th Gen processor and dedicated NVIDIA T1200 graphics with 4GB of memory handle CAD, 3D modelling, engineering, architecture and video editing software, with 16GB of RAM and a fast 512GB SSD. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%207560%20Workstation%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20NVIDIA%20T1200%204GB%20%28SKU%3A%20LAPTOP-DELL-PRECISION-7560-I7-11G-16GB-512GB-T1200%29%20%E2%80%94%20KES%2080%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Precision%207560%2C%20Core%20i7%2011th%20Gen%2016GB%20%2F%20512GB%20SSD%20T1200%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Model",
+    "value": "Precision 7560"
+   },
+   {
+    "label": "Type",
+    "value": "Mobile workstation"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (11th Gen), 8 cores / 16 threads"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA T1200 (4GB)"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-zbook-firefly-14-g8-core-i7-11th-gen-36gb-512gb-ssd-t500/",
+    "image": "assets/images/products/hp-zbook-firefly-14-g8-core-i7-11th-gen-36gb-512gb-ssd-t500.webp",
+    "alt": "HP ZBook Firefly 14 G8 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP ZBook Firefly 14 G8 – Core i7 11th Gen, 36GB / 512GB SSD, NVIDIA T500 4GB",
+    "tags": [
+     "Core i7 11th Gen",
+     "36GB RAM",
+     "512GB SSD",
+     "T500 4GB"
+    ],
+    "price": "71,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ZBook%20Firefly%2014%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2036GB%20%2F%20512GB%20SSD%2C%20NVIDIA%20T500%204GB%20%E2%80%94%20KES%2071%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Workstation Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Dell Precision 7560 with an 8-core / 16-thread Intel Core i7 11th generation processor, NVIDIA T1200 4GB graphics, 16GB of RAM and a 512GB SSD."
+  },
+  {
+   "question": "Is it good for CAD and design work?",
+   "answer": "Yes. The Precision is a mobile workstation, and its dedicated NVIDIA T1200 graphics are built for CAD, 3D design, engineering and editing software."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

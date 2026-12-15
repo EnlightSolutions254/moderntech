@@ -77,7 +77,24 @@
   "compatible_models": [
    "Complete laptop — no compatibility check needed"
   ],
-  "related": []
+  "related": [
+   {
+    "url": "/shop/laptops/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200/",
+    "image": "assets/images/products/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200.webp",
+    "alt": "Dell Precision 7560 workstation laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell Precision 7560 Workstation – Core i7 11th Gen, 16GB / 512GB SSD, NVIDIA T1200 4GB",
+    "tags": [
+     "Core i7 11th Gen",
+     "16GB RAM",
+     "512GB SSD",
+     "T1200 4GB"
+    ],
+    "price": "80,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%207560%20Workstation%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20NVIDIA%20T1200%204GB%20%E2%80%94%20KES%2080%2C000"
+   }
+  ]
  },
  "faq_heading": "ZBook Questions",
  "faqs": [

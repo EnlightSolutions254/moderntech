@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "title": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0 | Price in Kenya | Zanatechnologies",
+  "description": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0. KES 2,500. In stock in Nairobi. Order via WhatsApp, delivery countrywide."
+ },
+ "og": {
+  "title": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0 | Zanatechnologies",
+  "description": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0. KES 2,500. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/usb-c-5-in-1-hub-hdmi-lan/",
+  "name": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0",
+  "full_name": "5-in-1 USB-C Hub – HDMI, LAN, USB 3.0",
+  "sku": "HUB-USB-C-5-IN-1-HUB-HDMI-LAN",
+  "brand_name": "Zanatechnologies",
+  "brand_slug": "universal",
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "USB-C hub",
+  "type_label_cap": "USB-C Hub",
+  "images": [
+   {
+    "src": "assets/images/products/usb-c-5-in-1-hub-hdmi-lan.webp",
+    "alt": "5-in-1 USB-C hub retail box showing HDMI, LAN and USB 3.0 ports"
+   },
+   {
+    "src": "assets/images/products/usb-c-5-in-1-hub-hdmi-lan-alt.webp",
+    "alt": "USB-C hubs: 5-in-1, 8-in-1 and 11-in-1 boxes"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "5-in-1 USB-C hub that adds a 4K HDMI port, a LAN (100M) Ethernet port, 2 USB 3.0 ports and a USB-C port to your laptop. Connect your USB-C laptop to a TV or monitor, wired internet and USB devices from one small adapter. KES 2,500, in stock in Nairobi with delivery countrywide.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%205-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20LAN%2C%20USB%203.0%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%205-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20LAN%2C%20USB%203.0%20work%20with%20my%20laptop%3F%20My%20model%20is%3A%20",
+  "key_features": [
+   "4K UHD HDMI output for external displays",
+   "USB-C Power Delivery (PD) charging",
+   "USB 3.0 ports for fast data transfer",
+   "RJ45 Ethernet port for wired internet connectivity",
+   "SD and TF card readers",
+   "Compact, portable and stylish design",
+   "Plug-and-play connectivity"
+  ],
+  "specs": [
+   {
+    "label": "Interface",
+    "value": "USB Type-C"
+   },
+   {
+    "label": "Ports",
+    "value": "4K HDMI, LAN (100M), 2 × USB 3.0, USB-C"
+   },
+   {
+    "label": "Compatibility",
+    "value": "USB-C laptops and supported devices"
+   }
+  ],
+  "compatible_models": [
+   "USB-C laptops and supported devices (video output and USB-C hub functionality required)"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/usb-c-11-in-1-hub-hdmi-vga-lan/",
+    "image": "assets/images/products/usb-c-11-in-1-hub-hdmi-vga-lan.webp",
+    "alt": "11-in-1 USB-C hub retail box showing HDMI, VGA, LAN, USB and card reader ports",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "11-in-1 USB-C Hub – HDMI, VGA, LAN, SD, Audio, PD",
+    "tags": [
+     "11-in-1",
+     "HDMI + VGA",
+     "LAN",
+     "PD"
+    ],
+    "price": "3,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2011-in-1%20USB-C%20Hub%20%E2%80%93%20HDMI%2C%20VGA%2C%20LAN%2C%20SD%2C%20Audio%2C%20PD%20%E2%80%94%20KES%203%2C500"
+   },
+   {
+    "url": "/shop/accessories/type-c-8-in-1-usb-c-hub/",
+    "image": "assets/images/products/type-c-8-in-1-usb-c-hub.webp",
+    "alt": "Type-C 8-in-1 USB-C hub with HDMI, USB 3.0, Ethernet and card reader ports, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Type-C 8-in-1 USB-C Hub",
+    "tags": [
+     "8-in-1",
+     "4K HDMI",
+     "PD Charging",
+     "RJ45 Ethernet"
+    ],
+    "price": "2,800",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Type-C%208-in-1%20USB-C%20Hub%20%E2%80%94%20KES%202%2C800"
+   }
+  ]
+ },
+ "faq_heading": "USB-C Hub Questions",
+ "faqs": [
+  {
+   "question": "Will this hub work with my laptop?",
+   "answer": "It suits laptops, MacBooks and other USB-C devices that support video output and USB-C hub functionality. Send us your laptop model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "What ports does it have?",
+   "answer": "It has 4K UHD HDMI, USB 3.0, an RJ45 Ethernet port, SD and TF card readers, and USB-C Power Delivery (PD) charging."
+  },
+  {
+   "question": "Can I charge my laptop through it?",
+   "answer": "Yes, it supports USB-C Power Delivery (PD) charging."
+  },
+  {
+   "question": "Do I need to install anything?",
+   "answer": "No. It is plug-and-play."
+  }
+ ]
+}

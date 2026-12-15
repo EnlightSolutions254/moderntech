@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "title": "27 Inch 4K IPS USB-C 120Hz Monitor | Price in Kenya | Zanatechnologies",
+  "description": "27-inch 4K UHD (3840 × 2160) IPS monitor with USB-C, 120Hz, HDMI, DisplayPort and audio out. KES 40,900. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "27\" 4K IPS USB-C Monitor – 120Hz | Zanatechnologies",
+  "description": "27-inch 4K 3840 × 2160 IPS, 120Hz, USB-C + HDMI + DP + audio. KES 40,900."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/27-inch-4k-ips-usb-c-120hz-monitor/",
+  "name": "27\" 4K IPS USB-C Monitor – 120Hz",
+  "full_name": "27-inch 4K UHD (3840 × 2160) IPS Monitor, USB-C Edition — 120Hz, HDMI, DisplayPort, Audio Out",
+  "sku": "MON-27-4K-IPS-USBC-120HZ",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "40,900",
+  "price_raw": "40900",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "monitor",
+  "type_label_cap": "Monitor",
+  "images": [
+   {
+    "src": "assets/images/products/27-inch-4k-ips-usb-c-120hz-monitor.webp",
+    "alt": "27-inch 4K IPS USB-C monitor, front view"
+   },
+   {
+    "src": "assets/images/products/27-inch-4k-ips-usb-c-120hz-monitor-alt.webp",
+    "alt": "27-inch 4K IPS USB-C monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "27-inch 4K monitor, USB-C edition. A super-sharp 3840 × 2160 (4K UHD) IPS panel shows fine detail and rich colour for photo and video editing, design and work, while a smooth 120Hz refresh rate keeps motion fluid. Connect a laptop with a single USB-C cable, or use HDMI or DisplayPort, with an audio-out port for speakers or headphones. Message us on WhatsApp to confirm the brand and what is included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%204K%20IPS%20USB-C%20Monitor%20%E2%80%93%20120Hz%20%28SKU%3A%20MON-27-4K-IPS-USBC-120HZ%29%20%E2%80%94%20KES%2040%2C900",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%2027-inch%204K%20USB-C%20120Hz%20monitor%3F%20Which%20brand%20is%20it%3F",
+  "specs": [
+   {
+    "label": "Screen Size",
+    "value": "27 inches"
+   },
+   {
+    "label": "Resolution",
+    "value": "4K UHD (3840 × 2160)"
+   },
+   {
+    "label": "Panel",
+    "value": "IPS"
+   },
+   {
+    "label": "Refresh Rate",
+    "value": "120Hz"
+   },
+   {
+    "label": "Inputs",
+    "value": "USB-C, HDMI, DisplayPort"
+   },
+   {
+    "label": "Audio",
+    "value": "Audio out"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/27-inch-4k-ips-edge-to-edge-120hz-monitor/",
+    "image": "assets/images/products/27-inch-4k-ips-edge-to-edge-120hz-monitor.webp",
+    "alt": "27-inch 4K IPS edge-to-edge monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "27\" 4K IPS Edge-to-Edge Monitor – 120Hz",
+    "tags": [
+     "27\"",
+     "4K",
+     "120Hz",
+     "IPS"
+    ],
+    "price": "35,600",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2027%22%204K%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2035%2C600"
+   },
+   {
+    "url": "/shop/monitors/jsnova-27-2k-ips-usb-c-120hz-monitor/",
+    "image": "assets/images/products/jsnova-27-2k-ips-usb-c-120hz-monitor.webp",
+    "alt": "JSNova 2K flat monitor with Type-C, Auren Series retail box",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "JSNova 27 2K IPS USB-C Monitor – 120Hz",
+    "tags": [
+     "27\"",
+     "2K",
+     "USB-C",
+     "120Hz"
+    ],
+    "price": "30,900",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2027%202K%20IPS%20USB-C%20Monitor%20%E2%80%93%20120Hz%20%E2%80%94%20KES%2030%2C900"
+   },
+   {
+    "url": "/shop/monitors/lg-27-inch-4k-usb-c-monitor-speakers/",
+    "image": "assets/images/products/lg-27-inch-4k-usb-c-monitor-speakers.webp",
+    "alt": "LG 27-inch 4K monitor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "LG 27\" 4K Monitor – USB-C, HDMI, DisplayPort, Speakers",
+    "tags": [
+     "27\"",
+     "4K",
+     "USB-C",
+     "Speakers"
+    ],
+    "price": "30,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20LG%2027%22%204K%20Monitor%20%E2%80%93%20USB-C%2C%20HDMI%2C%20DisplayPort%2C%20Speakers%20%E2%80%94%20KES%2030%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Monitor Questions",
+ "faqs": [
+  {
+   "question": "What are the features?",
+   "answer": "It is a 27-inch 4K (3840 × 2160) IPS monitor with USB-C, HDMI and DisplayPort inputs, a 120Hz refresh rate and an audio-out port."
+  },
+  {
+   "question": "Can I connect my laptop with one cable?",
+   "answer": "Yes, if your laptop has a USB-C port that supports video. Send us your laptop model on WhatsApp and we'll confirm."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

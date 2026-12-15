@@ -982,6 +982,164 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015%20%E2%80%93%20Core%20i7-13620H%2C%2016GB%20%2F%20512GB%20SSD%2C%20RTX%205060%208GB%2C%20144Hz%20%E2%80%94%20KES%20160%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-16-m5-max-36gb-2tb-silver/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New",
+   "image": "assets/images/products/macbook-pro-16-m5-max-36gb-2tb-silver.webp",
+   "alt": "MacBook Pro 16-inch M5 Max in silver, open view",
+   "name": "MacBook Pro 16\" M5 Max – 36GB / 2TB, Silver",
+   "tags": [
+    "M5 Max",
+    "36GB",
+    "2TB SSD",
+    "16.2\""
+   ],
+   "price": "535,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2016%22%20M5%20Max%20%E2%80%93%2036GB%20%2F%202TB%2C%20Silver%20%E2%80%94%20KES%20535%2C000"
+  },
+  {
+   "url": "/shop/laptops/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-precision-7560-core-i7-11th-gen-16gb-512gb-ssd-t1200.webp",
+   "alt": "Dell Precision 7560 workstation laptop, open view",
+   "name": "Dell Precision 7560 Workstation – Core i7 11th Gen, 16GB / 512GB SSD, NVIDIA T1200 4GB",
+   "tags": [
+    "Core i7 11th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "T1200 4GB"
+   ],
+   "price": "80,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%207560%20Workstation%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20NVIDIA%20T1200%204GB%20%E2%80%94%20KES%2080%2C000"
+  },
+  {
+   "url": "/shop/laptops/dell-latitude-7250-core-i5-5th-gen-8gb-256gb-ssd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/dell-latitude-7250-core-i5-5th-gen-8gb-256gb-ssd.webp",
+   "alt": "Dell Latitude 7250 laptop, open view",
+   "name": "Dell Latitude 7250 – Core i5 5th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 5th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "18,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Latitude%207250%20%E2%80%93%20Core%20i5%205th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2018%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-755-g5-amd-ryzen-5-16gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitebook-755-g5-amd-ryzen-5-16gb-256gb-ssd.webp",
+   "alt": "HP EliteBook 755 G5 laptop, open view",
+   "name": "HP EliteBook 755 G5 – AMD Ryzen 5, 16GB / 256GB SSD, Radeon 1GB",
+   "tags": [
+    "Ryzen 5",
+    "16GB RAM",
+    "256GB SSD",
+    "Radeon 1GB"
+   ],
+   "price": "35,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20755%20G5%20%E2%80%93%20AMD%20Ryzen%205%2C%2016GB%20%2F%20256GB%20SSD%2C%20Radeon%201GB%20%E2%80%94%20KES%2035%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-840-g8-core-i7-11th-gen-16gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitebook-840-g8-core-i7-11th-gen-16gb-256gb-ssd.webp",
+   "alt": "HP EliteBook 840 G8 laptop, open view",
+   "name": "HP EliteBook 840 G8 – Core i7 11th Gen, 16GB / 256GB SSD",
+   "tags": [
+    "Core i7 11th Gen",
+    "16GB RAM",
+    "256GB SSD"
+   ],
+   "price": "50,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20840%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2050%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-2012-core-i5-2-5ghz-8gb-512gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Restocked",
+   "image": "assets/images/products/macbook-pro-2012-core-i5-2-5ghz-8gb-512gb-ssd.webp",
+   "alt": "MacBook Pro 2012 laptop, open view",
+   "name": "MacBook Pro 2012 – Core i5 2.5GHz, 8GB / 512GB SSD",
+   "tags": [
+    "Core i5 2.5GHz",
+    "8GB RAM",
+    "512GB SSD",
+    "2012"
+   ],
+   "price": "23,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202012%20%E2%80%93%20Core%20i5%202.5GHz%2C%208GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2023%2C500"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-2015-core-i5-8gb-256gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-2015-core-i5-8gb-256gb-ssd.webp",
+   "alt": "MacBook Pro 2015 laptop, open view",
+   "name": "MacBook Pro 2015 – Core i5, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5",
+    "8GB RAM",
+    "256GB SSD",
+    "2015"
+   ],
+   "price": "35,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2035%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb.webp",
+   "alt": "MacBook Pro 15-inch A1990 2018, open view",
+   "name": "MacBook Pro 15\" A1990 (2018) – Core i7, 16GB / 512GB SSD, Radeon 4GB",
+   "tags": [
+    "Core i7",
+    "16GB RAM",
+    "512GB SSD",
+    "Radeon 4GB"
+   ],
+   "price": "70,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2015%22%20A1990%20%282018%29%20%E2%80%93%20Core%20i7%2C%2016GB%20%2F%20512GB%20SSD%2C%20Radeon%204GB%20%E2%80%94%20KES%2070%2C000"
   }
  ]
 }
