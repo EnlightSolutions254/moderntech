@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "title": "HP Z2 Mini G3 Workstation Core i7 7th Gen 8GB 500GB HDD | Price in Kenya | Zanatechnologies",
+  "description": "HP Z2 Mini G3 compact workstation with Core i7 7th Gen, 8GB RAM and 500GB HDD. KES 30,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP Z2 Mini G3 Workstation – Core i7 7th Gen, 8GB / 500GB HDD | Zanatechnologies",
+  "description": "Compact HP Z workstation: Core i7 7th Gen, 8GB RAM, 500GB HDD. KES 30,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd/",
+  "name": "HP Z2 Mini G3 Workstation – Core i7 7th Gen, 8GB / 500GB HDD",
+  "full_name": "HP Z2 Mini G3 Workstation — Intel Core i7 7th Gen, 8GB RAM, 500GB HDD",
+  "sku": "WS-HP-Z2-MINI-G3-I7-7G-8GB-500GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "30,000",
+  "price_raw": "30000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd.webp",
+    "alt": "HP Z2 Mini G3 workstations stacked, showing top, ports and front"
+   },
+   {
+    "src": "assets/images/products/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd-alt.webp",
+    "alt": "HP Z2 Mini G3 workstation rear ports: DisplayPort, USB 3.0 and Ethernet"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP Z2 Mini G3, a compact workstation from HP's professional Z range, built for reliable 24/7 work in a box small enough to sit on your desk or mount behind a monitor. An Intel Core i7 7th Gen processor, 8GB of RAM and a 500GB hard drive handle office, design and multi-screen work. The back has DisplayPort outputs for multiple monitors, USB 3.0 and Ethernet. Message us on WhatsApp to confirm what is included, such as the power adapter, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Z2%20Mini%20G3%20Workstation%20%E2%80%93%20Core%20i7%207th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%28SKU%3A%20WS-HP-Z2-MINI-G3-I7-7G-8GB-500GB%29%20%E2%80%94%20KES%2030%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Z2%20Mini%20G3%20workstation%2C%20Core%20i7%207th%20Gen%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Z2 Mini G3 Workstation"
+   },
+   {
+    "label": "Type",
+    "value": "Mini workstation"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (7th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB HDD"
+   },
+   {
+    "label": "Ports (rear)",
+    "value": "DisplayPort outputs, 2 × USB 3.0, Ethernet"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd/",
+    "image": "assets/images/products/lenovo-thinkcentre-m70q-mini-pc-core-i5-10th-gen-8gb-256gb-ssd.webp",
+    "alt": "Lenovo ThinkCentre M70q mini PC, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre M70q Mini PC – Core i5 10th Gen, 8GB / 256GB SSD",
+    "tags": [
+     "Mini PC",
+     "Core i5 10th Gen",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "39,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M70q%20Mini%20PC%20%E2%80%93%20Core%20i5%2010th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2039%2C000"
+   },
+   {
+    "url": "/shop/accessories/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/hp-mini-pc-core-i5-8th-gen-8gb-500gb-hdd.webp",
+    "alt": "HP mini PC with Intel Core i5 8th generation processor, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP Mini PC – Core i5 8th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "Core i5 8th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "23,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Mini%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C500"
+   }
+  ]
+ },
+ "faq_heading": "Workstation Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP Z2 Mini G3 workstation with an Intel Core i7 7th generation processor, 8GB of RAM and a 500GB hard drive (HDD)."
+  },
+  {
+   "question": "Can I connect more than one monitor?",
+   "answer": "Yes. It has several DisplayPort outputs on the back for a multi-monitor setup. Ask us on WhatsApp for the right cables."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

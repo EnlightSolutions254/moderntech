@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "title": "Dell All-in-One 5400 Core i5 12th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Dell 5400 all-in-one PC with Core i5 12th Gen, 8GB RAM, 256GB SSD, webcam, non-touch display, HDMI, DisplayPort, USB-C and Ethernet. KES 62,000. In stock in Nairobi."
+ },
+ "og": {
+  "title": "Dell All-in-One 5400 – Core i5 12th Gen, 8GB / 256GB SSD, Non-Touch | Zanatechnologies",
+  "description": "Core i5 12th Gen, 8GB RAM, 256GB SSD, webcam, 2 HDMI, DP, USB-C. KES 62,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/dell-all-in-one-5400-core-i5-12th-gen-8gb-256gb-ssd-non-touch/",
+  "name": "Dell All-in-One 5400 – Core i5 12th Gen, 8GB / 256GB SSD, Non-Touch",
+  "full_name": "Dell All-in-One 5400 — Intel Core i5 12th Gen, 8GB RAM, 256GB SSD, Non-Touch, Built-in Webcam",
+  "sku": "AIO-DELL-5400-I5-12G-8GB-256GB",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "62,000",
+  "price_raw": "62000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "all-in-one PC",
+  "type_label_cap": "All-in-One PC",
+  "images": [
+   {
+    "src": "assets/images/products/dell-all-in-one-5400-core-i5-12th-gen-8gb-256gb-ssd-non-touch.webp",
+    "alt": "Dell 5400 all-in-one PC, front view"
+   },
+   {
+    "src": "assets/images/products/dell-all-in-one-5400-core-i5-12th-gen-8gb-256gb-ssd-non-touch-alt.webp",
+    "alt": "Dell 5400 all-in-one PC, ports view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dell 5400 all-in-one PC with the computer built into the display, so there is no separate tower to fit on your desk. A modern Intel Core i5 12th Gen processor, 8GB of RAM and a fast 256GB SSD keep office work, school and video calls smooth, and the built-in webcam is ready for meetings. It has 2 HDMI ports, a DisplayPort, a USB-C port, Ethernet and 5 USB ports, so you can add a second screen and all your accessories. Message us on WhatsApp to confirm what is included, such as a keyboard and mouse, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%205400%20%E2%80%93%20Core%20i5%2012th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%28SKU%3A%20AIO-DELL-5400-I5-12G-8GB-256GB%29%20%E2%80%94%20KES%2062%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%205400%20all-in-one%2C%20Core%20i5%2012th%20Gen%208GB%20%2F%20256GB%20SSD%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Model",
+    "value": "All-in-One 5400"
+   },
+   {
+    "label": "Type",
+    "value": "All-in-One PC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (12th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   },
+   {
+    "label": "Touch Screen",
+    "value": "No (non-touch)"
+   },
+   {
+    "label": "Webcam",
+    "value": "Built-in"
+   },
+   {
+    "label": "Ports",
+    "value": "2 × HDMI, 1 × DisplayPort, 1 × USB-C, 1 × Ethernet, 5 × USB"
+   }
+  ],
+  "compatible_models": [
+   "Complete all-in-one PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/monitors/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd/",
+    "image": "assets/images/products/dell-all-in-one-pc-i5-8th-gen-8gb-256gb-ssd.webp",
+    "alt": "Dell all-in-one PC, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell All-in-One PC – Core i5 8th Gen, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 8th Gen",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "47,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch/",
+    "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch.webp",
+    "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 6th Gen",
+     "Non-Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "37,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2037%2C000"
+   },
+   {
+    "url": "/shop/monitors/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+    "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
+    "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 8th Gen",
+     "24\" Non-Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "52,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+   }
+  ]
+ },
+ "faq_heading": "All-in-One PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Dell 5400 all-in-one with an Intel Core i5 12th generation processor, 8GB of RAM, a 256GB SSD, a non-touch display and a built-in webcam."
+  },
+  {
+   "question": "Can I connect a second monitor?",
+   "answer": "Yes. It has HDMI and DisplayPort connections. Ask us on WhatsApp and we'll help you set up a dual-screen."
+  },
+  {
+   "question": "Does it come with a keyboard and mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

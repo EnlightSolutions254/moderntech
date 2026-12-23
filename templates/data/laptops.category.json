@@ -1140,6 +1140,25 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2015%22%20A1990%20%282018%29%20%E2%80%93%20Core%20i7%2C%2016GB%20%2F%20512GB%20SSD%2C%20Radeon%204GB%20%E2%80%94%20KES%2070%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd.webp",
+   "alt": "HP ProBook 450 G8 laptop, open view",
+   "name": "HP ProBook 450 G8 – Core i7 11th Gen, 16GB / 256GB SSD",
+   "tags": [
+    "Core i7 11th Gen",
+    "16GB RAM",
+    "256GB SSD"
+   ],
+   "price": "47,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20450%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
   }
  ]
 }

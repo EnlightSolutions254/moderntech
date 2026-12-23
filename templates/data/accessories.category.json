@@ -1659,24 +1659,6 @@
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3310%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C000"
   },
   {
-   "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer/",
-   "brand_slug": "epson",
-   "stock": "in_stock",
-   "badge_class": "badge--in-stock",
-   "badge_label": "In Stock",
-   "image": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer.webp",
-   "alt": "Epson L3250 3-in-1 ink tank printer, front view",
-   "name": "Epson L3250 3-in-1 Ink Tank Printer",
-   "tags": [
-    "3-in-1",
-    "Ink Tank"
-   ],
-   "price": "25,500",
-   "cta_class": "btn--whatsapp",
-   "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C500"
-  },
-  {
    "url": "/shop/accessories/epson-l3260-3-in-1-ink-tank-printer/",
    "brand_slug": "epson",
    "stock": "in_stock",
@@ -2461,6 +2443,66 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20SFF%20Desktop%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd.webp",
+   "alt": "HP Z2 Mini G3 workstations stacked, showing top, ports and front",
+   "name": "HP Z2 Mini G3 Workstation – Core i7 7th Gen, 8GB / 500GB HDD",
+   "tags": [
+    "Mini Workstation",
+    "Core i7 7th Gen",
+    "8GB RAM",
+    "500GB HDD"
+   ],
+   "price": "30,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Z2%20Mini%20G3%20Workstation%20%E2%80%93%20Core%20i7%207th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2030%2C000"
+  },
+  {
+   "url": "/shop/accessories/16gb-ddr5-4800-laptop-ram-sodimm/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/16gb-ddr5-4800-laptop-ram-sodimm.webp",
+   "alt": "16GB DDR5-4800 laptop RAM stick, front view",
+   "name": "16GB DDR5-4800 Laptop RAM (SODIMM)",
+   "tags": [
+    "16GB",
+    "DDR5",
+    "4800MHz",
+    "Laptop"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2016GB%20DDR5-4800%20Laptop%20RAM%20%28SODIMM%29%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/16gb-ddr5-5600-laptop-ram-sodimm/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/16gb-ddr5-5600-laptop-ram-sodimm.webp",
+   "alt": "16GB DDR5-5600 laptop RAM stick, front view",
+   "name": "16GB DDR5-5600 Laptop RAM (SODIMM)",
+   "tags": [
+    "16GB",
+    "DDR5",
+    "5600MHz",
+    "Laptop"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2016GB%20DDR5-5600%20Laptop%20RAM%20%28SODIMM%29%20%E2%80%94%20KES%2023%2C000"
   }
  ]
 }

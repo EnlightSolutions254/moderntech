@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "title": "16GB DDR5 4800MHz Laptop RAM SODIMM | Price in Kenya | Zanatechnologies",
+  "description": "16GB DDR5-4800 laptop RAM (SODIMM) to upgrade your laptop's speed and multitasking. KES 23,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "16GB DDR5-4800 Laptop RAM (SODIMM) | Zanatechnologies",
+  "description": "16GB DDR5 4800MHz laptop RAM. KES 23,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/16gb-ddr5-4800-laptop-ram-sodimm/",
+  "name": "16GB DDR5-4800 Laptop RAM (SODIMM)",
+  "full_name": "16GB DDR5 4800MHz Laptop Memory (SODIMM)",
+  "sku": "RAM-16GB-DDR5-4800-SODIMM",
+  "brand_name": "Universal",
+  "brand_slug": "universal",
+  "price": "23,000",
+  "price_raw": "23000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "RAM module",
+  "type_label_cap": "RAM Module",
+  "images": [
+   {
+    "src": "assets/images/products/16gb-ddr5-4800-laptop-ram-sodimm.webp",
+    "alt": "16GB DDR5-4800 laptop RAM stick, front view"
+   },
+   {
+    "src": "assets/images/products/16gb-ddr5-4800-laptop-ram-sodimm-alt.webp",
+    "alt": "16GB DDR5-4800 laptop RAM stick, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "16GB DDR5 laptop RAM running at 4800MHz, in the SODIMM size that fits laptops and mini PCs with DDR5 slots. Adding RAM makes your laptop faster when many apps, browser tabs or large files are open. KES 23,000, in stock in Nairobi with delivery countrywide. Send us your laptop model on WhatsApp and we'll confirm it supports DDR5 before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2016GB%20DDR5-4800%20Laptop%20RAM%20%28SODIMM%29%20%E2%80%94%20KES%2023%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20will%20the%2016GB%20DDR5-4800%20RAM%20work%20with%20my%20laptop%3F%20My%20model%20is%3A%20",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "DDR5 laptop RAM"
+   },
+   {
+    "label": "Capacity",
+    "value": "16GB"
+   },
+   {
+    "label": "Speed",
+    "value": "4800MHz (DDR5-4800)"
+   },
+   {
+    "label": "Form Factor",
+    "value": "SODIMM (laptop / mini PC)"
+   }
+  ],
+  "compatible_models": [
+   "Any laptop with a free DDR5 SODIMM slot"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/16gb-ddr5-5600-laptop-ram-sodimm/",
+    "image": "assets/images/products/16gb-ddr5-5600-laptop-ram-sodimm.webp",
+    "alt": "16GB DDR5-5600 laptop RAM stick, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "16GB DDR5-5600 Laptop RAM (SODIMM)",
+    "tags": [
+     "16GB",
+     "DDR5",
+     "5600MHz",
+     "Laptop"
+    ],
+    "price": "23,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2016GB%20DDR5-5600%20Laptop%20RAM%20%28SODIMM%29%20%E2%80%94%20KES%2023%2C000"
+   },
+   {
+    "url": "/shop/accessories/sk-hynix-32gb-ddr5-5600-sodimm/",
+    "image": "assets/images/products/sk-hynix-32gb-ddr5-5600-sodimm.webp",
+    "alt": "SK Hynix 32GB DDR5-5600 SODIMM laptop RAM, label view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "SK Hynix 32GB DDR5-5600 SODIMM",
+    "tags": [
+     "DDR5",
+     "32GB",
+     "SODIMM"
+    ],
+    "price": "50,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20SK%20Hynix%2032GB%20DDR5-5600%20SODIMM%20Laptop%20RAM%20%E2%80%94%20KES%2050%2C000"
+   },
+   {
+    "url": "/shop/accessories/lexar-nm620-1tb-m2-nvme-ssd/",
+    "image": "assets/images/products/lexar-nm620-1tb-m2-nvme-ssd.webp",
+    "alt": "Lexar NM620 1TB M.2 NVMe SSD in retail box, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lexar NM620 1TB M.2 NVMe SSD",
+    "tags": [
+     "1TB",
+     "M.2 NVMe",
+     "3500MB/s"
+    ],
+    "price": "22,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lexar%20NM620%201TB%20M.2%20NVMe%20SSD%20%E2%80%94%20KES%2022%2C000"
+   }
+  ]
+ },
+ "faq_heading": "RAM Questions",
+ "faqs": [
+  {
+   "question": "Is this desktop or laptop RAM?",
+   "answer": "It is laptop RAM (SODIMM). It also fits mini PCs that take DDR5 SODIMM. It will not fit desktop slots."
+  },
+  {
+   "question": "Will this work with my laptop?",
+   "answer": "It works in laptops with DDR5 SODIMM slots, usually 12th Gen Intel / Ryzen 6000 and newer. Send us your laptop model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Can I mix this with my existing RAM?",
+   "answer": "Mixing is usually fine as long as both sticks are DDR5 and your laptop supports the combined capacity, but for guaranteed dual-channel performance matching speed and rank helps. Message us your existing stick's details and we'll advise."
+  }
+ ]
+}

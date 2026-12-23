@@ -1000,6 +1000,26 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Samsung%2022%22%20Framed%20Monitor%20%E2%80%94%20KES%205%2C800"
+  },
+  {
+   "url": "/shop/monitors/dell-all-in-one-5400-core-i5-12th-gen-8gb-256gb-ssd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-all-in-one-5400-core-i5-12th-gen-8gb-256gb-ssd-non-touch.webp",
+   "alt": "Dell 5400 all-in-one PC, front view",
+   "name": "Dell All-in-One 5400 – Core i5 12th Gen, 8GB / 256GB SSD, Non-Touch",
+   "tags": [
+    "Core i5 12th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "Webcam"
+   ],
+   "price": "62,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%205400%20%E2%80%93%20Core%20i5%2012th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2062%2C000"
   }
  ]
 }
