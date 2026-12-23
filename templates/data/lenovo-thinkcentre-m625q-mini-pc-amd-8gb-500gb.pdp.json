@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkCentre M625q Mini PC AMD 8GB 500GB | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkCentre M625q mini PC with AMD processor, 8GB RAM and 500GB storage. KES 15,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkCentre M625q Mini PC – AMD, 8GB / 500GB | Zanatechnologies",
+  "description": "AMD processor, 8GB RAM, 500GB storage. KES 15,000. In stock in Nairobi."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lenovo-thinkcentre-m625q-mini-pc-amd-8gb-500gb/",
+  "name": "Lenovo ThinkCentre M625q Mini PC – AMD, 8GB / 500GB",
+  "full_name": "Lenovo ThinkCentre M625q Mini PC — AMD Processor, 8GB RAM, 500GB Storage",
+  "sku": "DESKTOP-LENOVO-M625Q-AMD-8GB-500GB",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "15,000",
+  "price_raw": "15000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m625q-mini-pc-amd-8gb-500gb.webp",
+    "alt": "Lenovo ThinkCentre M625q mini PCs stacked, showing front and rear ports"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkcentre-m625q-mini-pc-amd-8gb-500gb-alt.webp",
+    "alt": "Lenovo ThinkCentre M625q mini PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lenovo ThinkCentre M625q, a small business mini PC that takes up very little desk space. An AMD processor, 8GB of RAM and 500GB of storage suit office work, browsing, school, POS and reception desks. The back has two DisplayPort outputs, VGA, a serial port, USB and Ethernet. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M625q%20Mini%20PC%20%E2%80%93%20AMD%2C%208GB%20%2F%20500GB%20%28SKU%3A%20DESKTOP-LENOVO-M625Q-AMD-8GB-500GB%29%20%E2%80%94%20KES%2015%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkCentre%20M625q%20mini%20PC%2C%20AMD%208GB%20%2F%20500GB%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkCentre M625q"
+   },
+   {
+    "label": "Type",
+    "value": "Mini PC"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB"
+   },
+   {
+    "label": "Ports (rear)",
+    "value": "2 × DisplayPort, VGA, serial, USB, Ethernet"
+   }
+  ],
+  "compatible_models": [
+   "Complete mini PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-mini-pc-core-i5-9th-gen-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre Mini PC – Core i5 9th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "Core i5 9th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "25,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20Mini%20PC%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2025%2C000"
+   },
+   {
+    "url": "/shop/accessories/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd/",
+    "image": "assets/images/products/lenovo-thinkcentre-m75q-gen-2-amd-ryzen-5650ge-8gb-500gb-hdd.webp",
+    "alt": "Lenovo ThinkCentre M75q Gen 2 mini PC, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Lenovo ThinkCentre M75q Gen 2 Mini PC – AMD Ryzen (5650GE), 8GB / 500GB HDD",
+    "tags": [
+     "AMD Ryzen 5650GE",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "28,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M75q%20Gen%202%20Mini%20PC%20%E2%80%93%20AMD%20Ryzen%20(5650GE)%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2028%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Mini PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkCentre M625q mini PC with an AMD processor, 8GB of RAM and 500GB of storage."
+  },
+  {
+   "question": "Does it come with a monitor, keyboard or mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

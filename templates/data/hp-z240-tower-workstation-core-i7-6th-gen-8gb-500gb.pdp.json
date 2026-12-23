@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "title": "HP Z240 Tower Workstation Core i7 6th Gen 8GB 500GB | Price in Kenya | Zanatechnologies",
+  "description": "HP Z240 tower workstation with Core i7 6th Gen, 8GB RAM and 500GB storage. KES 28,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP Z240 Tower Workstation – Core i7 6th Gen, 8GB / 500GB | Zanatechnologies",
+  "description": "HP Z240 tower: Core i7 6th Gen, 8GB RAM, 500GB storage. KES 28,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-z240-tower-workstation-core-i7-6th-gen-8gb-500gb/",
+  "name": "HP Z240 Tower Workstation – Core i7 6th Gen, 8GB / 500GB",
+  "full_name": "HP Z240 Tower Workstation — Intel Core i7 6th Gen, 8GB RAM, 500GB Storage",
+  "sku": "WS-HP-Z240-TOWER-I7-6G-8GB-500GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "28,000",
+  "price_raw": "28000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop",
+  "type_label_cap": "Desktop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-z240-tower-workstation-core-i7-6th-gen-8gb-500gb.webp",
+    "alt": "HP Z240 tower workstation, front view"
+   },
+   {
+    "src": "assets/images/products/hp-z240-tower-workstation-core-i7-6th-gen-8gb-500gb-alt.webp",
+    "alt": "HP Z240 tower workstation, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "HP Z240, a full tower workstation from HP's professional Z range. An Intel Core i7 6th Gen processor, 8GB of RAM and 500GB of storage handle office work, accounting and design software, and the tower case leaves room to upgrade later. Message us on WhatsApp to confirm what is included, such as the power cable, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Z240%20Tower%20Workstation%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20%28SKU%3A%20WS-HP-Z240-TOWER-I7-6G-8GB-500GB%29%20%E2%80%94%20KES%2028%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Z240%20Tower%20Workstation%2C%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Z240 Tower Workstation"
+   },
+   {
+    "label": "Type",
+    "value": "Tower workstation"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i7 (6th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB"
+   }
+  ],
+  "compatible_models": [
+   "Complete desktop PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd/",
+    "image": "assets/images/products/hp-z2-mini-g3-workstation-core-i7-7th-gen-8gb-500gb-hdd.webp",
+    "alt": "HP Z2 Mini G3 workstations stacked, showing top, ports and front",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP Z2 Mini G3 Workstation – Core i7 7th Gen, 8GB / 500GB HDD",
+    "tags": [
+     "Mini Workstation",
+     "Core i7 7th Gen",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "30,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Z2%20Mini%20G3%20Workstation%20%E2%80%93%20Core%20i7%207th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2030%2C000"
+   },
+   {
+    "url": "/shop/accessories/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb/",
+    "image": "assets/images/products/dell-precision-3431-xeon-8gb-500gb-hdd-nvidia-4gb.webp",
+    "alt": "Dell Precision 3431 workstation, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell Precision 3431 Workstation – Intel Xeon, 8GB / 500GB HDD, NVIDIA 4GB",
+    "tags": [
+     "Intel Xeon",
+     "8GB / 500GB",
+     "NVIDIA 4GB"
+    ],
+    "price": "40,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203431%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%208GB%20%2F%20500GB%20HDD%2C%20NVIDIA%204GB%20%E2%80%94%20KES%2040%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Workstation Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP Z240 tower workstation with an Intel Core i7 6th generation processor, 8GB of RAM and 500GB of storage."
+  },
+  {
+   "question": "Does it come with a monitor?",
+   "answer": "The price is for the tower. Ask us on WhatsApp if you also need a monitor, keyboard or mouse."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

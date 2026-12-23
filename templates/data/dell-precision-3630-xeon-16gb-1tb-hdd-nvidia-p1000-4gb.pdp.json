@@ -1,11 +1,11 @@
 {
  "meta": {
   "title": "Dell Precision 3630 Xeon 16GB 1TB NVIDIA P1000 4GB | Price in Kenya | Zanatechnologies",
-  "description": "Dell Precision 3630 workstation with Intel Xeon, 16GB RAM, 1TB HDD and NVIDIA Quadro P1000 4GB graphics. KES 50,000. In stock in Nairobi. Order via WhatsApp."
+  "description": "Dell Precision 3630 workstation with Intel Xeon, 16GB RAM, 1TB HDD and NVIDIA Quadro P1000 4GB graphics. KES 55,000. In stock in Nairobi. Order via WhatsApp."
  },
  "og": {
   "title": "Dell Precision 3630 – Xeon, 16GB / 1TB, P1000 4GB | Zanatechnologies",
-  "description": "Intel Xeon, 16GB RAM, 1TB HDD, NVIDIA P1000 4GB. KES 50,000. In stock in Nairobi."
+  "description": "Intel Xeon, 16GB RAM, 1TB HDD, NVIDIA P1000 4GB. KES 55,000. In stock in Nairobi."
  },
  "category": {
   "slug": "accessories",
@@ -20,8 +20,8 @@
   "sku": "DESKTOP-DELL-PRECISION-3630-XEON-16GB-1TB-P1000",
   "brand_name": "Dell",
   "brand_slug": "dell",
-  "price": "50,000",
-  "price_raw": "50000",
+  "price": "55,000",
+  "price_raw": "55000",
   "schema_availability": "https://schema.org/InStock",
   "type_label": "workstation",
   "type_label_cap": "Workstation",
@@ -42,7 +42,7 @@
    }
   ],
   "description": "Dell Precision 3630 tower workstation with an Intel Xeon processor, 16GB of RAM, a 1TB hard drive and an NVIDIA P1000 4GB graphics card. Built for CAD, design, video editing and heavy multitasking. Message us on WhatsApp to confirm what is included before you order.",
-  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203630%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%2016GB%20%2F%201TB%20HDD%2C%20NVIDIA%20P1000%204GB%20(SKU%3A%20DESKTOP-DELL-PRECISION-3630-XEON-16GB-1TB-P1000)%20%E2%80%94%20KES%2050%2C000",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203630%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%2016GB%20%2F%201TB%20HDD%2C%20NVIDIA%20P1000%204GB%20(SKU%3A%20DESKTOP-DELL-PRECISION-3630-XEON-16GB-1TB-P1000)%20%E2%80%94%20KES%2055%2C000",
   "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%20Precision%203630%20Xeon%20workstation%20(16GB%20%2F%201TB%2C%20P1000)%3F",
   "specs": [
    {

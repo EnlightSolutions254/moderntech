@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "Lightwave 650VA Backup UPS | Price in Kenya | Zanatechnologies",
+  "description": "Lightwave 650VA backup UPS keeps your equipment running when power goes off. 13 minutes backup time. KES 5,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lightwave 650VA Backup UPS | Zanatechnologies",
+  "description": "Lightwave 650VA backup UPS keeps your equipment running when power goes off. 13 minutes backup time. KES 5,500."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/lightwave-650va-backup-ups/",
+  "name": "Lightwave 650VA Backup UPS",
+  "full_name": "Lightwave 650VA Backup UPS (Uninterruptible Power Supply)",
+  "sku": "UPS-LIGHTWAVE-650VA",
+  "brand_name": "Lightwave",
+  "brand_slug": "lightwave",
+  "price": "5,500",
+  "price_raw": "5500",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "UPS",
+  "type_label_cap": "UPS",
+  "images": [
+   {
+    "src": "assets/images/products/lightwave-650va-backup-ups.webp",
+    "alt": "Lightwave 650VA backup UPS, front view"
+   },
+   {
+    "src": "assets/images/products/lightwave-650va-backup-ups-alt.webp",
+    "alt": "Lightwave 650VA backup UPS, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Lightwave 650VA backup UPS for a desktop, router or POS. When KPLC power goes off, it switches to battery so you can save your work and shut down safely. Backup time is about 13 minutes, depending on what you connect. Tell us what you want to power on WhatsApp and we'll confirm it is the right size.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20650VA%20Backup%20UPS%20%28SKU%3A%20UPS-LIGHTWAVE-650VA%29%20%E2%80%94%20KES%205%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lightwave%20650VA%20UPS%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lightwave"
+   },
+   {
+    "label": "Capacity",
+    "value": "650VA"
+   },
+   {
+    "label": "Type",
+    "value": "Backup UPS"
+   },
+   {
+    "label": "Backup Time",
+    "value": "13 minutes"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/hikvision-600va-backup-ups/",
+    "image": "assets/images/products/hikvision-600va-backup-ups.webp",
+    "alt": "Hikvision 600VA backup UPS, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Hikvision 600VA Backup UPS",
+    "tags": [
+     "UPS",
+     "600VA"
+    ],
+    "price": "6,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%20600VA%20Backup%20UPS%20%E2%80%94%20KES%206%2C000"
+   },
+   {
+    "url": "/shop/accessories/hikvision-1kva-backup-ups/",
+    "image": "assets/images/products/hikvision-1kva-backup-ups.webp",
+    "alt": "Hikvision 1KVA backup UPS, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Hikvision 1KVA Backup UPS",
+    "tags": [
+     "UPS",
+     "1KVA"
+    ],
+    "price": "9,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Hikvision%201KVA%20Backup%20UPS%20%E2%80%94%20KES%209%2C500"
+   }
+  ]
+ },
+ "faq_heading": "UPS Questions",
+ "faqs": [
+  {
+   "question": "Is this size enough for my setup?",
+   "answer": "Tell us what you want to power on WhatsApp and we'll advise you."
+  },
+  {
+   "question": "How long will it run during a power cut?",
+   "answer": "About 13 minutes. It lasts longer with a light load and shorter with a heavy one."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

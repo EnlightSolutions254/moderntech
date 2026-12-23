@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "title": "HP 400 G5 AiO Bundle Core i5 9th Gen 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "HP 400 G5 AiO bundle: Core i5 9th Gen, 8GB RAM, 256GB SSD, 22-inch frameless monitor and all accessories. KES 41,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP 400 G5 AiO Bundle – Core i5 9th Gen, 8GB / 256GB SSD, 22\" Frameless | Zanatechnologies",
+  "description": "HP 400 G5 AiO bundle: Core i5 9th Gen, 8GB RAM, 256GB SSD, 22-inch frameless monitor and all accessories. KES 41,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/hp-400-g5-aio-bundle-core-i5-9th-gen-8gb-256gb-ssd-22-inch/",
+  "name": "HP 400 G5 AiO Bundle – Core i5 9th Gen, 8GB / 256GB SSD, 22\" Frameless",
+  "full_name": "HP 400 G5 AiO Bundle — Intel Core i5 9th Gen, 8GB RAM, 256GB SSD, 22-inch Frameless Monitor, with All Accessories",
+  "sku": "SET-HP-400G5-AIO-I5-9G-22",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "41,000",
+  "price_raw": "41000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "desktop set",
+  "type_label_cap": "Desktop Set",
+  "images": [
+   {
+    "src": "assets/images/products/hp-400-g5-aio-bundle-core-i5-9th-gen-8gb-256gb-ssd-22-inch.webp",
+    "alt": "HP 400 G5 AiO bundle with 22-inch frameless monitor, front view"
+   },
+   {
+    "src": "assets/images/products/hp-400-g5-aio-bundle-core-i5-9th-gen-8gb-256gb-ssd-22-inch-alt.webp",
+    "alt": "HP 400 G5 AiO bundle with 22-inch frameless monitor, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The HP 400 G5 AiO bundle comes with a 22-inch frameless monitor and all accessories, so you can set it up and start working the same day. An Intel Core i5 9th Gen processor, 8GB of RAM and a 256GB SSD keep it quick for office work, accounting, school and front desks. Message us on WhatsApp to confirm exactly which accessories are included before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20400%20G5%20AiO%20Bundle%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%2022%22%20Frameless%20%28SKU%3A%20SET-HP-400G5-AIO-I5-9G-22%29%20%E2%80%94%20KES%2041%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20400%20G5%20AiO%20bundle%2C%20Core%20i5%209th%20Gen%3F",
+  "specs": [
+   {
+    "label": "Model",
+    "value": "HP 400 G5 AiO Bundle"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (9th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   },
+   {
+    "label": "Monitor",
+    "value": "22-inch frameless"
+   },
+   {
+    "label": "Includes",
+    "value": "All accessories (confirm on WhatsApp)"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/monitors/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd/",
+    "image": "assets/images/products/hp-proone-600-g4-all-in-one-pc-22-inch-8gb-256gb-ssd.webp",
+    "alt": "HP ProOne 600 G4 all-in-one PC with 22 inch non-touch display, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP ProOne 600 G4 All-in-One PC – 22\" Non-Touch, 8GB / 256GB SSD",
+    "tags": [
+     "22 Inch",
+     "Non-Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "52,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProOne%20600%20G4%20All-in-One%20PC%20%E2%80%93%2022%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+   },
+   {
+    "url": "/shop/monitors/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar/",
+    "image": "assets/images/products/hp-complete-set-22-inch-frameless-amd-ryzen-speaker-bar.webp",
+    "alt": "HP desktop with 22-inch frameless monitor and speaker bar, complete set",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP Complete Desktop Set – AMD Ryzen 3 / Ryzen 5, 8GB / 500GB HDD + 22\" Frameless Monitor & Speaker Bar",
+    "tags": [
+     "Ryzen 3 / Ryzen 5",
+     "8GB / 500GB",
+     "22\" Frameless",
+     "Speaker Bar"
+    ],
+    "price": "33,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%20the%20HP%20Complete%20Set%20%E2%80%94%20Ryzen%203%202200G%20(KES%2033%2C000)%20or%20Ryzen%205%202400G%20(KES%2036%2C000)%3F"
+   },
+   {
+    "url": "/shop/monitors/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd/",
+    "image": "assets/images/products/hp-eliteone-800-g4-all-in-one-pc-i5-8th-gen-24-inch-8gb-256gb-ssd.webp",
+    "alt": "HP EliteOne 800 G4 all-in-one PC with 24 inch non-touch display, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP EliteOne 800 G4 All-in-One PC – Core i5 8th Gen, 24\" Non-Touch, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 8th Gen",
+     "24\" Non-Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "52,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteOne%20800%20G4%20All-in-One%20PC%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2024%22%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2052%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Desktop Set Questions",
+ "faqs": [
+  {
+   "question": "What is included?",
+   "answer": "It is an HP 400 G5 AiO bundle with a Core i5 9th Gen processor, 8GB of RAM, a 256GB SSD, a 22-inch frameless monitor and all accessories."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  },
+  {
+   "question": "How fast can I get it?",
+   "answer": "We deliver the same day in Nairobi and within 1–2 days upcountry."
+  }
+ ]
+}

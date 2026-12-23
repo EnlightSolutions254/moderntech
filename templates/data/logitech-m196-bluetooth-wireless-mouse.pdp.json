@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "title": "Logitech M196 Bluetooth Wireless Mouse | Price in Kenya | Zanatechnologies",
+  "description": "Logitech M196 wireless mouse with Bluetooth, long battery life and a compact design for either hand. KES 2,300. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Logitech M196 Bluetooth Wireless Mouse | Zanatechnologies",
+  "description": "Logitech M196 wireless mouse with Bluetooth, long battery life and a compact design for either hand. KES 2,300."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "product": {
+  "url": "/shop/accessories/logitech-m196-bluetooth-wireless-mouse/",
+  "brand_slug": "logitech",
+  "brand_name": "Logitech",
+  "sku": "MOUSE-LOGITECH-M196",
+  "type_label": "mouse",
+  "type_label_cap": "Mouse",
+  "name": "Logitech M196 Bluetooth Wireless Mouse",
+  "full_name": "Logitech M196 Wireless Mouse — Bluetooth, Compact, Ambidextrous",
+  "images": [
+   {
+    "src": "assets/images/products/logitech-m196-bluetooth-wireless-mouse.webp",
+    "alt": "Logitech M196 Bluetooth wireless mouse, front view"
+   },
+   {
+    "src": "assets/images/products/logitech-m196-bluetooth-wireless-mouse-alt.webp",
+    "alt": "Logitech M196 Bluetooth wireless mouse, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "price": "2,300",
+  "price_raw": "2300",
+  "schema_availability": "https://schema.org/InStock",
+  "description": "The Logitech M196 connects over Bluetooth, so there is no cable and no USB port taken up. It is compact and comfortable, has long battery life, and its even shape suits both left- and right-handed users. Handy for laptops, travel and small desks. Message us on WhatsApp to order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20M196%20Bluetooth%20Wireless%20Mouse%20%28SKU%3A%20MOUSE-LOGITECH-M196%29%20%E2%80%94%20KES%202%2C300",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Logitech%20M196%20wireless%20mouse%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Logitech"
+   },
+   {
+    "label": "Model",
+    "value": "M196"
+   },
+   {
+    "label": "Connection",
+    "value": "Bluetooth wireless"
+   },
+   {
+    "label": "Battery",
+    "value": "Long battery life"
+   },
+   {
+    "label": "Design",
+    "value": "Compact, ambidextrous (left or right hand)"
+   }
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/mouse-pad/",
+    "image": "assets/images/products/mouse-pad.webp",
+    "alt": "Mouse pad with smooth surface, top view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Mouse Pad",
+    "tags": [
+     "Smooth Surface",
+     "Non-slip Base"
+    ],
+    "price": "2,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Mouse%20Pad%20%E2%80%94%20KES%202%2C000"
+   },
+   {
+    "url": "/shop/accessories/logitech-h111-stereo-headset/",
+    "image": "assets/images/products/logitech-h111-stereo-headset.webp",
+    "alt": "Logitech H111 stereo headset with microphone",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Logitech H111 Stereo Headset",
+    "tags": [
+     "Wired",
+     "Microphone",
+     "3.5mm"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H111%20Stereo%20Headset%20%E2%80%94%20KES%202%2C500"
+   },
+   {
+    "url": "/shop/accessories/bluetooth-rechargeable-keyboard-mouse-combo/",
+    "image": "assets/images/products/bluetooth-rechargeable-keyboard-mouse-combo.webp",
+    "alt": "Bluetooth rechargeable wireless keyboard and mouse combo, slim compact design",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Bluetooth Rechargeable Keyboard + Mouse Combo – Multi-Device",
+    "tags": [
+     "Bluetooth",
+     "Rechargeable",
+     "Multi-Device",
+     "5 Colours"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Bluetooth%20Rechargeable%20Keyboard%20%2B%20Mouse%20Combo%20%E2%80%93%20Multi-Device%20%E2%80%94%20KES%202%2C500%0APreferred%20colour%20%28Black%2C%20Orange%2C%20Green%2C%20Yellow%20or%20Purple%29%3A%20"
+   }
+  ],
+  "compatible_models": []
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "faq_heading": "Mouse Questions",
+ "faqs": [
+  {
+   "question": "Does it need a USB receiver?",
+   "answer": "No. It connects over Bluetooth, so your laptop or computer needs to have Bluetooth."
+  },
+  {
+   "question": "Can left-handed people use it?",
+   "answer": "Yes. The shape is the same on both sides, so it works in either hand."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

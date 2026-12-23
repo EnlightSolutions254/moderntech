@@ -1159,6 +1159,185 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20450%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-omnibook-5-flip-core-7-15th-gen-16gb-512gb-ssd-open-box/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "Open Box",
+   "image": "assets/images/products/hp-omnibook-5-flip-core-7-15th-gen-16gb-512gb-ssd-open-box.webp",
+   "alt": "HP OmniBook 5 Flip laptop, front view",
+   "name": "HP OmniBook 5 Flip – Core 7 15th Gen, 16GB / 512GB SSD (Open Box)",
+   "tags": [
+    "Core 7 15th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "Flip"
+   ],
+   "price": "135,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%205%20Flip%20%E2%80%93%20Core%207%2015th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%28Open%20Box%29%20%E2%80%94%20KES%20135%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-15-a1990-2018-core-i9-16gb-512gb-ssd-radeon-4gb/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-15-a1990-2018-core-i9-16gb-512gb-ssd-radeon-4gb.webp",
+   "alt": "MacBook Pro 15-inch A1990 2018 Core i9, open view",
+   "name": "MacBook Pro 15\" A1990 (2018) – Core i9, 16GB / 512GB SSD, Radeon 4GB",
+   "tags": [
+    "Core i9",
+    "16GB RAM",
+    "512GB SSD",
+    "Radeon 4GB"
+   ],
+   "price": "75,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2015%22%20A1990%20%282018%29%20%E2%80%93%20Core%20i9%2C%2016GB%20%2F%20512GB%20SSD%2C%20Radeon%204GB%20%E2%80%94%20KES%2075%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-2020-core-i5-16gb-512gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-2020-core-i5-16gb-512gb-ssd.webp",
+   "alt": "MacBook Pro 2020 laptop, open view",
+   "name": "MacBook Pro 2020 – Core i5, 16GB / 512GB SSD",
+   "tags": [
+    "Core i5",
+    "16GB RAM",
+    "512GB SSD",
+    "2020"
+   ],
+   "price": "67,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202020%20%E2%80%93%20Core%20i5%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2067%2C000"
+  },
+  {
+   "url": "/shop/laptops/lenovo-thinkpad-t495-amd-ryzen-5-8gb-256gb-ssd-touch/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkpad-t495-amd-ryzen-5-8gb-256gb-ssd-touch.webp",
+   "alt": "Lenovo ThinkPad T495 laptop, front view",
+   "name": "Lenovo ThinkPad T495 – AMD Ryzen 5, 8GB / 256GB SSD, Touch",
+   "tags": [
+    "AMD Ryzen 5",
+    "8GB RAM",
+    "256GB SSD",
+    "Touch"
+   ],
+   "price": "30,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T495%20%E2%80%93%20AMD%20Ryzen%205%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2030%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-touch.webp",
+   "alt": "HP EliteBook 830 G8 touch laptop, front view",
+   "name": "HP EliteBook 830 G8 – Core i7 11th Gen, 16GB / 512GB SSD, Touch",
+   "tags": [
+    "Core i7 11th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "Touch"
+   ],
+   "price": "48,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%20%E2%80%94%20KES%2048%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-non-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-non-touch.webp",
+   "alt": "HP EliteBook 830 G8 non-touch laptop, front view",
+   "name": "HP EliteBook 830 G8 – Core i7 11th Gen, 16GB / 512GB SSD, Non-Touch",
+   "tags": [
+    "Core i7 11th Gen",
+    "16GB RAM",
+    "512GB SSD",
+    "Non-Touch"
+   ],
+   "price": "51,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2051%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-probook-635-aero-g8-amd-ryzen-5-16gb-256gb-ssd/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-probook-635-aero-g8-amd-ryzen-5-16gb-256gb-ssd.webp",
+   "alt": "HP ProBook 635 Aero G8 Ryzen 5 laptop, front view",
+   "name": "HP ProBook 635 Aero G8 – AMD Ryzen 5, 16GB / 256GB SSD",
+   "tags": [
+    "AMD Ryzen 5",
+    "16GB RAM",
+    "256GB SSD"
+   ],
+   "price": "38,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20635%20Aero%20G8%20%E2%80%93%20AMD%20Ryzen%205%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-15-fd1133nia-core-5-120u-8gb-512gb-ssd-silver/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-15-fd1133nia-core-5-120u-8gb-512gb-ssd-silver.webp",
+   "alt": "New HP 15 Core 5 120U laptops in sealed boxes, front view",
+   "name": "HP 15 – Core 5 120U, 8GB / 512GB SSD, Silver",
+   "tags": [
+    "Core 5 120U",
+    "8GB RAM",
+    "512GB SSD",
+    "Backlit FHD"
+   ],
+   "price": "90,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2015%20%E2%80%93%20Core%205%20120U%2C%208GB%20%2F%20512GB%20SSD%2C%20Silver%20%E2%80%94%20KES%2090%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-15-fd2102tu-core-ultra-7-255u-8gb-512gb-ssd-silver/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-15-fd2102tu-core-ultra-7-255u-8gb-512gb-ssd-silver.webp",
+   "alt": "New HP 15 Core Ultra 7 255U laptops in sealed boxes, front view",
+   "name": "HP 15 – Core Ultra 7 255U, 8GB / 512GB SSD, Silver",
+   "tags": [
+    "Core Ultra 7 255U",
+    "8GB RAM",
+    "512GB SSD",
+    "Backlit FHD"
+   ],
+   "price": "107,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2015%20%E2%80%93%20Core%20Ultra%207%20255U%2C%208GB%20%2F%20512GB%20SSD%2C%20Silver%20%E2%80%94%20KES%20107%2C000"
   }
  ]
 }

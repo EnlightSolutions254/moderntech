@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "title": "HP ProBook 635 Aero G8 AMD Ryzen 5 16GB 256GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "HP ProBook 635 Aero G8 with AMD Ryzen 5, 16GB RAM and 256GB SSD. KES 38,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP ProBook 635 Aero G8 – AMD Ryzen 5, 16GB / 256GB SSD | Zanatechnologies",
+  "description": "HP ProBook 635 Aero G8 with AMD Ryzen 5, 16GB RAM and 256GB SSD. KES 38,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-probook-635-aero-g8-amd-ryzen-5-16gb-256gb-ssd/",
+  "name": "HP ProBook 635 Aero G8 – AMD Ryzen 5, 16GB / 256GB SSD",
+  "full_name": "HP ProBook 635 Aero G8 — AMD Ryzen 5, 16GB RAM, 256GB SSD",
+  "sku": "LAPTOP-HP-635-AERO-G8-R5-16GB-256GB",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "38,000",
+  "price_raw": "38000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-probook-635-aero-g8-amd-ryzen-5-16gb-256gb-ssd.webp",
+    "alt": "HP ProBook 635 Aero G8 Ryzen 5 laptop, front view"
+   },
+   {
+    "src": "assets/images/products/hp-probook-635-aero-g8-amd-ryzen-5-16gb-256gb-ssd-alt.webp",
+    "alt": "HP ProBook 635 Aero G8 Ryzen 5 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The HP ProBook 635 Aero G8 is a slim, light laptop made for carrying around. An AMD Ryzen 5 processor, 16GB of RAM and a 256GB SSD keep it smooth for office work, study and plenty of browser tabs. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20635%20Aero%20G8%20%E2%80%93%20AMD%20Ryzen%205%2C%2016GB%20%2F%20256GB%20SSD%20%28SKU%3A%20LAPTOP-HP-635-AERO-G8-R5-16GB-256GB%29%20%E2%80%94%20KES%2038%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20ProBook%20635%20Aero%20G8%2C%20AMD%20Ryzen%205%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "ProBook 635 Aero G8"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD Ryzen 5"
+   },
+   {
+    "label": "RAM",
+    "value": "16GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-probook-635-aero-g8-amd-ryzen-7-5800u-16gb-512gb-ssd/",
+    "image": "assets/images/products/hp-probook-635-aero-g8-amd-ryzen-7-5800u-16gb-512gb-ssd.webp",
+    "alt": "HP ProBook 635 Aero G8 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "Restocked",
+    "name": "HP ProBook 635 Aero G8 – AMD Ryzen 7 5800U, 16GB / 512GB SSD",
+    "tags": [
+     "Ryzen 7 5800U",
+     "16GB RAM",
+     "512GB SSD"
+    ],
+    "price": "45,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20635%20Aero%20G8%20%E2%80%93%20AMD%20Ryzen%207%205800U%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2045%2C000"
+   },
+   {
+    "url": "/shop/laptops/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd/",
+    "image": "assets/images/products/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd.webp",
+    "alt": "HP ProBook 450 G8 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP ProBook 450 G8 – Core i7 11th Gen, 16GB / 256GB SSD",
+    "tags": [
+     "Core i7 11th Gen",
+     "16GB RAM",
+     "256GB SSD"
+    ],
+    "price": "47,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20450%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
+   }
+  ]
+ },
+ "faq_heading": "ProBook Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP ProBook 635 Aero G8 with an AMD Ryzen 5 processor, 16GB of RAM and a 256GB SSD."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

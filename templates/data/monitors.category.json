@@ -1020,6 +1020,184 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%205400%20%E2%80%93%20Core%20i5%2012th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2062%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-all-in-one-5250-core-i5-7th-gen-8gb-256gb-ssd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-all-in-one-5250-core-i5-7th-gen-8gb-256gb-ssd-non-touch.webp",
+   "alt": "Dell 5250 all-in-one PC, front view",
+   "name": "Dell All-in-One 5250 – Core i5 7th Gen, 8GB / 256GB SSD, Non-Touch",
+   "tags": [
+    "Core i5 7th Gen",
+    "8GB RAM",
+    "256GB SSD",
+    "Webcam"
+   ],
+   "price": "35,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%205250%20%E2%80%93%20Core%20i5%207th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2035%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-elitedesk-800-g5-core-i9-9th-gen-hp-e233-23-inch-complete-set/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-elitedesk-800-g5-core-i9-9th-gen-hp-e233-23-inch-complete-set.webp",
+   "alt": "HP EliteDesk 800 G5 desktop with HP E233 23-inch monitor, complete set",
+   "name": "Complete Desktop Set – HP EliteDesk 800 G5 Core i9 9th Gen, 8GB / 500GB HDD + HP E233 23\" Monitor",
+   "tags": [
+    "Core i9 9th Gen",
+    "8GB / 500GB",
+    "HP 23\" Monitor",
+    "Accessories"
+   ],
+   "price": "60,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20HP%20EliteDesk%20800%20G5%20Core%20i9%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20HP%20E233%2023%22%20Monitor%20%E2%80%94%20KES%2060%2C000"
+  },
+  {
+   "url": "/shop/monitors/nec-core-i3-9th-gen-samsung-22-inch-complete-set/",
+   "brand_slug": "nec",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/nec-core-i3-9th-gen-samsung-22-inch-complete-set.webp",
+   "alt": "NEC desktop with Samsung 22-inch framed monitor, complete set, front view",
+   "name": "Complete Desktop Set – NEC Core i3 9th Gen, 8GB / 500GB HDD + Samsung 22\" Monitor",
+   "tags": [
+    "Core i3 9th Gen",
+    "8GB / 500GB",
+    "Samsung 22\" Monitor",
+    "Accessories"
+   ],
+   "price": "23,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Complete%20Desktop%20Set%20%E2%80%93%20NEC%20Core%20i3%209th%20Gen%2C%208GB%20%2F%20500GB%20HDD%20%2B%20Samsung%2022%22%20Monitor%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-series-5-524sa-monitor-100hz/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-series-5-524sa-monitor-100hz.webp",
+   "alt": "HP Series 5 524sa monitor, front view",
+   "name": "HP Series 5 524sa Monitor – Full HD, 100Hz",
+   "tags": [
+    "Full HD",
+    "100Hz",
+    "Series 5"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Series%205%20524sa%20Monitor%20%E2%80%93%20Full%20HD%2C%20100Hz%20%E2%80%94%20KES%2025%2C000"
+  },
+  {
+   "url": "/shop/monitors/hp-400-g5-aio-bundle-core-i5-9th-gen-8gb-256gb-ssd-22-inch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-400-g5-aio-bundle-core-i5-9th-gen-8gb-256gb-ssd-22-inch.webp",
+   "alt": "HP 400 G5 AiO bundle with 22-inch frameless monitor, front view",
+   "name": "HP 400 G5 AiO Bundle – Core i5 9th Gen, 8GB / 256GB SSD, 22\" Frameless",
+   "tags": [
+    "Core i5 9th Gen",
+    "8GB / 256GB SSD",
+    "22\" Frameless",
+    "Accessories"
+   ],
+   "price": "41,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20400%20G5%20AiO%20Bundle%20%E2%80%93%20Core%20i5%209th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%2022%22%20Frameless%20%E2%80%94%20KES%2041%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-p2418hzm-24-inch-monitor-webcam-speakers/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-p2418hzm-24-inch-monitor-webcam-speakers.webp",
+   "alt": "Dell P2418HZm 24-inch monitor with webcam, front view",
+   "name": "Dell P2418HZm 24\" Monitor – Webcam & Speakers",
+   "tags": [
+    "24\"",
+    "Webcam",
+    "Speakers"
+   ],
+   "price": "9,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20P2418HZm%2024%22%20Monitor%20%E2%80%93%20Webcam%20%26%20Speakers%20%E2%80%94%20KES%209%2C000"
+  },
+  {
+   "url": "/shop/monitors/jsnova-65-inch-4k-interactive-flat-panel/",
+   "brand_slug": "jsnovaedge",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/jsnova-65-inch-4k-interactive-flat-panel.webp",
+   "alt": "JSNova 65-inch interactive flat panel on its stand",
+   "name": "JSNova 65\" 4K Interactive Flat Panel – Touchscreen, Android, with Stand",
+   "tags": [
+    "65\"",
+    "4K Touch",
+    "Android",
+    "With Stand"
+   ],
+   "price": "320,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2065%22%204K%20Interactive%20Flat%20Panel%20%E2%80%93%20Touchscreen%2C%20Android%2C%20with%20Stand%20%E2%80%94%20KES%20320%2C000"
+  },
+  {
+   "url": "/shop/monitors/jsnova-75-inch-4k-interactive-flat-panel/",
+   "brand_slug": "jsnovaedge",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/jsnova-75-inch-4k-interactive-flat-panel.webp",
+   "alt": "JSNova 75-inch interactive flat panel on its stand",
+   "name": "JSNova 75\" 4K Interactive Flat Panel – Touchscreen, Android, with Stand",
+   "tags": [
+    "75\"",
+    "4K Touch",
+    "Android",
+    "With Stand"
+   ],
+   "price": "370,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2075%22%204K%20Interactive%20Flat%20Panel%20%E2%80%93%20Touchscreen%2C%20Android%2C%20with%20Stand%20%E2%80%94%20KES%20370%2C000"
+  },
+  {
+   "url": "/shop/monitors/dell-all-in-one-9010-core-i5-3rd-gen-8gb-500gb-ssd-non-touch/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-all-in-one-9010-core-i5-3rd-gen-8gb-500gb-ssd-non-touch.webp",
+   "alt": "Dell 9010 all-in-one PC, front view",
+   "name": "Dell All-in-One 9010 – Core i5 3rd Gen, 8GB / 500GB SSD, Non-Touch",
+   "tags": [
+    "Core i5 3rd Gen",
+    "8GB RAM",
+    "500GB SSD",
+    "Webcam"
+   ],
+   "price": "25,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%209010%20%E2%80%93%20Core%20i5%203rd%20Gen%2C%208GB%20%2F%20500GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2025%2C000"
   }
  ]
 }

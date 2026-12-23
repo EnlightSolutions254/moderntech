@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "title": "Full HD Webcam | Price in Kenya | Zanatechnologies",
+  "description": "Full HD webcam for video calls, online classes and meetings. KES 2,500. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Full HD Webcam | Zanatechnologies",
+  "description": "Full HD webcam for video calls, online classes and meetings. KES 2,500."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "product": {
+  "url": "/shop/accessories/full-hd-webcam/",
+  "brand_slug": "universal",
+  "brand_name": "Zanatechnologies",
+  "sku": "WEBCAM-FULL-HD",
+  "type_label": "webcam",
+  "type_label_cap": "Webcam",
+  "name": "Full HD Webcam",
+  "full_name": "Full HD Webcam for PC and Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/full-hd-webcam.webp",
+    "alt": "Full HD webcam, front view"
+   },
+   {
+    "src": "assets/images/products/full-hd-webcam-alt.webp",
+    "alt": "Full HD webcam, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "price": "2,500",
+  "price_raw": "2500",
+  "schema_availability": "https://schema.org/InStock",
+  "description": "A Full HD webcam for desktops, and for laptops whose built-in camera is poor or broken. Use it for Zoom, Teams and Google Meet calls, online classes, interviews and recording. Message us on WhatsApp with your computer model and we will confirm it works with your setup before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Full%20HD%20Webcam%20%28SKU%3A%20WEBCAM-FULL-HD%29%20%E2%80%94%20KES%202%2C500",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Full%20HD%20webcam%3F",
+  "specs": [
+   {
+    "label": "Type",
+    "value": "Webcam"
+   },
+   {
+    "label": "Video Quality",
+    "value": "Full HD"
+   },
+   {
+    "label": "Use",
+    "value": "Video calls, online classes, meetings, recording"
+   }
+  ],
+  "related": [
+   {
+    "url": "/shop/accessories/logitech-h111-stereo-headset/",
+    "image": "assets/images/products/logitech-h111-stereo-headset.webp",
+    "alt": "Logitech H111 stereo headset with microphone",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Logitech H111 Stereo Headset",
+    "tags": [
+     "Wired",
+     "Microphone",
+     "3.5mm"
+    ],
+    "price": "2,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H111%20Stereo%20Headset%20%E2%80%94%20KES%202%2C500"
+   },
+   {
+    "url": "/shop/accessories/logitech-h390-usb-headset-noise-cancelling/",
+    "image": "assets/images/products/logitech-h390-usb-headset-noise-cancelling.webp",
+    "alt": "Logitech H390 USB headset with noise-cancelling microphone",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Logitech H390 USB Headset – Noise-Cancelling Mic",
+    "tags": [
+     "USB",
+     "Noise-Cancelling Mic"
+    ],
+    "price": "6,500",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20H390%20USB%20Headset%20%E2%80%93%20Noise-Cancelling%20Mic%20%E2%80%94%20KES%206%2C500"
+   },
+   {
+    "url": "/shop/accessories/logitech-m196-bluetooth-wireless-mouse/",
+    "image": "assets/images/products/logitech-m196-bluetooth-wireless-mouse.webp",
+    "alt": "Logitech M196 Bluetooth wireless mouse, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Logitech M196 Bluetooth Wireless Mouse",
+    "tags": [
+     "Bluetooth",
+     "Wireless",
+     "Ambidextrous"
+    ],
+    "price": "2,300",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20M196%20Bluetooth%20Wireless%20Mouse%20%E2%80%94%20KES%202%2C300"
+   }
+  ],
+  "compatible_models": []
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "faq_heading": "Webcam Questions",
+ "faqs": [
+  {
+   "question": "Will it work with my computer?",
+   "answer": "Send us your computer model on WhatsApp and we'll confirm before you order."
+  },
+  {
+   "question": "Does it have a microphone?",
+   "answer": "Ask us on WhatsApp and we'll confirm for the unit in stock. If you need clear sound, we also sell headsets."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

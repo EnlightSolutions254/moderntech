@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "title": "Lenovo ThinkPad T495 AMD Ryzen 5 8GB 256GB SSD Touch | Price in Kenya | Zanatechnologies",
+  "description": "Lenovo ThinkPad T495 with AMD Ryzen 5, 8GB RAM, 256GB SSD, 2GB graphics and touchscreen. KES 30,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Lenovo ThinkPad T495 – AMD Ryzen 5, 8GB / 256GB SSD, Touch | Zanatechnologies",
+  "description": "Lenovo ThinkPad T495 with AMD Ryzen 5, 8GB RAM, 256GB SSD, 2GB graphics and touchscreen. KES 30,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/lenovo-thinkpad-t495-amd-ryzen-5-8gb-256gb-ssd-touch/",
+  "name": "Lenovo ThinkPad T495 – AMD Ryzen 5, 8GB / 256GB SSD, Touch",
+  "full_name": "Lenovo ThinkPad T495 — AMD Ryzen 5, 8GB RAM, 256GB SSD, 2GB Graphics, Touchscreen",
+  "sku": "LAPTOP-LENOVO-T495-R5-8GB-256GB-TOUCH",
+  "brand_name": "Lenovo",
+  "brand_slug": "lenovo",
+  "price": "30,000",
+  "price_raw": "30000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/lenovo-thinkpad-t495-amd-ryzen-5-8gb-256gb-ssd-touch.webp",
+    "alt": "Lenovo ThinkPad T495 laptop, front view"
+   },
+   {
+    "src": "assets/images/products/lenovo-thinkpad-t495-amd-ryzen-5-8gb-256gb-ssd-touch-alt.webp",
+    "alt": "Lenovo ThinkPad T495 laptop, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The Lenovo ThinkPad T495 is a tough business laptop with a touchscreen. An AMD Ryzen 5 processor with 2GB graphics, 8GB of RAM and a 256GB SSD handle office work, school and video calls. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T495%20%E2%80%93%20AMD%20Ryzen%205%2C%208GB%20%2F%20256GB%20SSD%2C%20Touch%20%28SKU%3A%20LAPTOP-LENOVO-T495-R5-8GB-256GB-TOUCH%29%20%E2%80%94%20KES%2030%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Lenovo%20ThinkPad%20T495%2C%20AMD%20Ryzen%205%20with%20touchscreen%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Lenovo"
+   },
+   {
+    "label": "Model",
+    "value": "ThinkPad T495"
+   },
+   {
+    "label": "Processor",
+    "value": "AMD Ryzen 5"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB SSD"
+   },
+   {
+    "label": "Graphics",
+    "value": "2GB"
+   },
+   {
+    "label": "Touch Screen",
+    "value": "Yes"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd/",
+    "image": "assets/images/products/lenovo-thinkpad-t490s-core-i5-8th-gen-16gb-256gb-ssd.webp",
+    "alt": "Lenovo ThinkPad T490s laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Lenovo ThinkPad T490s – Core i5 8th Gen, 16GB / 256GB SSD",
+    "tags": [
+     "Core i5 8th Gen",
+     "16GB RAM",
+     "256GB SSD"
+    ],
+    "price": "31,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i5%208th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2031%2C000"
+   },
+   {
+    "url": "/shop/laptops/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd/",
+    "image": "assets/images/products/lenovo-thinkpad-t490s-core-i7-8th-gen-16gb-512gb-ssd.webp",
+    "alt": "Lenovo ThinkPad T490s laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "Lenovo ThinkPad T490s – Core i7 8th Gen, 16GB / 512GB SSD",
+    "tags": [
+     "Core i7 8th Gen",
+     "16GB RAM",
+     "512GB SSD"
+    ],
+    "price": "38,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20T490s%20%E2%80%93%20Core%20i7%208th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2038%2C000"
+   }
+  ]
+ },
+ "faq_heading": "ThinkPad Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Lenovo ThinkPad T495 with an AMD Ryzen 5 processor, 8GB of RAM, a 256GB SSD, 2GB graphics and a touchscreen."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

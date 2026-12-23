@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "title": "Dell All-in-One 9010 Core i5 3rd Gen 8GB 500GB SSD | Price in Kenya | Zanatechnologies",
+  "description": "Dell 9010 all-in-one PC with Core i5 3rd Gen, 8GB RAM, 500GB SSD, webcam and non-touch display. KES 25,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "Dell All-in-One 9010 – Core i5 3rd Gen, 8GB / 500GB SSD, Non-Touch | Zanatechnologies",
+  "description": "Dell 9010 all-in-one PC with Core i5 3rd Gen, 8GB RAM, 500GB SSD, webcam and non-touch display. KES 25,000."
+ },
+ "category": {
+  "slug": "monitors",
+  "url": "/shop/monitors/",
+  "name": "Monitors"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/monitors/dell-all-in-one-9010-core-i5-3rd-gen-8gb-500gb-ssd-non-touch/",
+  "name": "Dell All-in-One 9010 – Core i5 3rd Gen, 8GB / 500GB SSD, Non-Touch",
+  "full_name": "Dell All-in-One 9010 — Intel Core i5 3rd Gen, 8GB RAM, 500GB SSD, Non-Touch, Built-in Webcam",
+  "sku": "AIO-DELL-9010-I5-3G-8GB-500GB",
+  "brand_name": "Dell",
+  "brand_slug": "dell",
+  "price": "25,000",
+  "price_raw": "25000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "all-in-one PC",
+  "type_label_cap": "All-in-One PC",
+  "images": [
+   {
+    "src": "assets/images/products/dell-all-in-one-9010-core-i5-3rd-gen-8gb-500gb-ssd-non-touch.webp",
+    "alt": "Dell 9010 all-in-one PC, front view"
+   },
+   {
+    "src": "assets/images/products/dell-all-in-one-9010-core-i5-3rd-gen-8gb-500gb-ssd-non-touch-alt.webp",
+    "alt": "Dell 9010 all-in-one PC, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "Dell 9010 all-in-one PC, a low-cost way to get a full computer without a separate tower. An Intel Core i5 3rd Gen processor, 8GB of RAM and a 500GB SSD suit typing, browsing, school work, cyber cafés and front desks, and the webcam is built in. It has HDMI, VGA, Ethernet and 8 USB ports. Message us on WhatsApp to confirm what is included, such as a keyboard and mouse, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%209010%20%E2%80%93%20Core%20i5%203rd%20Gen%2C%208GB%20%2F%20500GB%20SSD%2C%20Non-Touch%20%28SKU%3A%20AIO-DELL-9010-I5-3G-8GB-500GB%29%20%E2%80%94%20KES%2025%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20Dell%209010%20all-in-one%2C%20Core%20i5%203rd%20Gen%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "Dell"
+   },
+   {
+    "label": "Model",
+    "value": "All-in-One 9010"
+   },
+   {
+    "label": "Type",
+    "value": "All-in-One PC"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (3rd Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "500GB SSD"
+   },
+   {
+    "label": "Touch Screen",
+    "value": "No (non-touch)"
+   },
+   {
+    "label": "Webcam",
+    "value": "Built-in"
+   },
+   {
+    "label": "Ports",
+    "value": "1 × HDMI, 1 × VGA, 1 × Ethernet, 8 × USB"
+   }
+  ],
+  "compatible_models": [
+   "Complete all-in-one PC — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/monitors/dell-all-in-one-5250-core-i5-7th-gen-8gb-256gb-ssd-non-touch/",
+    "image": "assets/images/products/dell-all-in-one-5250-core-i5-7th-gen-8gb-256gb-ssd-non-touch.webp",
+    "alt": "Dell 5250 all-in-one PC, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell All-in-One 5250 – Core i5 7th Gen, 8GB / 256GB SSD, Non-Touch",
+    "tags": [
+     "Core i5 7th Gen",
+     "8GB RAM",
+     "256GB SSD",
+     "Webcam"
+    ],
+    "price": "35,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20All-in-One%205250%20%E2%80%93%20Core%20i5%207th%20Gen%2C%208GB%20%2F%20256GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2035%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch/",
+    "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-500gb-hdd-non-touch.webp",
+    "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 500GB HDD",
+    "tags": [
+     "Core i5 6th Gen",
+     "Non-Touch",
+     "8GB RAM",
+     "500GB HDD"
+    ],
+    "price": "34,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20500GB%20HDD%20%E2%80%94%20KES%2034%2C000"
+   },
+   {
+    "url": "/shop/monitors/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch/",
+    "image": "assets/images/products/dell-optiplex-7440-all-in-one-pc-i5-6th-gen-8gb-256gb-ssd-non-touch.webp",
+    "alt": "Dell OptiPlex 7440 all-in-one PC, non-touch, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Dell OptiPlex 7440 All-in-One PC – Core i5 6th Gen, Non-Touch, 8GB / 256GB SSD",
+    "tags": [
+     "Core i5 6th Gen",
+     "Non-Touch",
+     "8GB RAM",
+     "256GB SSD"
+    ],
+    "price": "37,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20OptiPlex%207440%20All-in-One%20PC%20%E2%80%93%20Core%20i5%206th%20Gen%2C%20Non-Touch%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2037%2C000"
+   }
+  ]
+ },
+ "faq_heading": "All-in-One PC Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a Dell 9010 all-in-one with an Intel Core i5 3rd generation processor, 8GB of RAM, a 500GB SSD, a non-touch display and a built-in webcam."
+  },
+  {
+   "question": "Does it come with a keyboard and mouse?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

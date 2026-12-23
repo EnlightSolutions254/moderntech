@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "title": "HP Color LaserJet Enterprise MFP X58045dn Printer | Price in Kenya | Zanatechnologies",
+  "description": "HP X58045dn colour laser multifunction printer: print, copy, scan, automatic duplex and 8-inch touchscreen. KES 155,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP Color LaserJet Enterprise MFP X58045dn – Print, Copy & Scan | Zanatechnologies",
+  "description": "HP X58045dn colour laser multifunction printer: print, copy, scan, automatic duplex and 8-inch touchscreen. KES 155,000."
+ },
+ "category": {
+  "slug": "accessories",
+  "url": "/shop/accessories/",
+  "name": "Accessories"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/accessories/hp-color-laserjet-enterprise-mfp-x58045dn-printer/",
+  "name": "HP Color LaserJet Enterprise MFP X58045dn – Print, Copy & Scan",
+  "full_name": "HP Color LaserJet Enterprise MFP X58045dn — Colour Laser Print, Copy, Scan, Automatic Duplex",
+  "sku": "PRN-HP-X58045DN",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "155,000",
+  "price_raw": "155000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "printer",
+  "type_label_cap": "Printer",
+  "images": [
+   {
+    "src": "assets/images/products/hp-color-laserjet-enterprise-mfp-x58045dn-printer.webp",
+    "alt": "HP Color LaserJet Enterprise MFP X58045dn printer, front view"
+   },
+   {
+    "src": "assets/images/products/hp-color-laserjet-enterprise-mfp-x58045dn-printer-alt.webp",
+    "alt": "HP Color LaserJet Enterprise MFP X58045dn printer, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "In Stock"
+   }
+  ],
+  "description": "The HP Color LaserJet Enterprise MFP X58045dn prints, copies and scans in colour for busy offices, corporates, schools and government offices with high print volumes. It prints on both sides automatically, and the 8-inch colour touchscreen makes jobs easy to set up. It has 6GB of memory and 32GB of eMMC storage. Wi-Fi is optional, so message us on WhatsApp to confirm the connection you need before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Color%20LaserJet%20Enterprise%20MFP%20X58045dn%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%20%28SKU%3A%20PRN-HP-X58045DN%29%20%E2%80%94%20KES%20155%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Color%20LaserJet%20Enterprise%20MFP%20X58045dn%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Color LaserJet Enterprise MFP X58045dn"
+   },
+   {
+    "label": "Functions",
+    "value": "Print, copy, scan"
+   },
+   {
+    "label": "Technology",
+    "value": "Colour laser"
+   },
+   {
+    "label": "Duplex Printing",
+    "value": "Automatic 2-sided"
+   },
+   {
+    "label": "Display",
+    "value": "8-inch (20.3 cm) colour touchscreen"
+   },
+   {
+    "label": "Memory",
+    "value": "6GB RAM"
+   },
+   {
+    "label": "Storage",
+    "value": "32GB eMMC"
+   },
+   {
+    "label": "Wireless",
+    "value": "Optional Wi-Fi"
+   }
+  ],
+  "compatible_models": [],
+  "related": [
+   {
+    "url": "/shop/accessories/kyocera-ecosys-fs-1025mfp-printer/",
+    "image": "assets/images/products/kyocera-ecosys-fs-1025mfp-printer.webp",
+    "alt": "Kyocera ECOSYS FS-1025MFP Printer, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "Kyocera ECOSYS FS-1025MFP Printer",
+    "tags": [
+     "Multifunction",
+     "Laser"
+    ],
+    "price": "47,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Kyocera%20ECOSYS%20FS-1025MFP%20Printer%20%E2%80%94%20KES%2047%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Printer Questions",
+ "faqs": [
+  {
+   "question": "What can it do?",
+   "answer": "It prints, copies and scans in colour, with automatic 2-sided printing."
+  },
+  {
+   "question": "Does it have Wi-Fi?",
+   "answer": "Wi-Fi is optional on this model. Ask us on WhatsApp to confirm before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

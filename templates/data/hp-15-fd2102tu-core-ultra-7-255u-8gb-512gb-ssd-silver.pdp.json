@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "title": "HP 15 Core Ultra 7 255U 8GB 512GB SSD (15-fd2102TU) | Price in Kenya | Zanatechnologies",
+  "description": "New HP 15 (15-fd2102TU) with Intel Core Ultra 7 255U, 8GB RAM, 512GB SSD, 15.6-inch Full HD screen and backlit keyboard. KES 107,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP 15 – Core Ultra 7 255U, 8GB / 512GB SSD, Silver | Zanatechnologies",
+  "description": "New HP 15 (15-fd2102TU) with Intel Core Ultra 7 255U, 8GB RAM, 512GB SSD, 15.6-inch Full HD screen and backlit keyboard. KES 107,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-15-fd2102tu-core-ultra-7-255u-8gb-512gb-ssd-silver/",
+  "name": "HP 15 – Core Ultra 7 255U, 8GB / 512GB SSD, Silver",
+  "full_name": "HP Laptop AI 15-fd2102TU — Intel Core Ultra 7 255U, 8GB DDR5, 512GB SSD, 15.6-inch Full HD, Backlit Keyboard, Silver",
+  "sku": "LAPTOP-HP-15-FD2102TU",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "107,000",
+  "price_raw": "107000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-15-fd2102tu-core-ultra-7-255u-8gb-512gb-ssd-silver.webp",
+    "alt": "New HP 15 Core Ultra 7 255U laptops in sealed boxes, front view"
+   },
+   {
+    "src": "assets/images/products/hp-15-fd2102tu-core-ultra-7-255u-8gb-512gb-ssd-silver-alt.webp",
+    "alt": "New HP 15 Core Ultra 7 255U laptops in sealed boxes, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "Brand new, boxed HP 15 laptop in silver (model 15-fd2102TU). An Intel Core Ultra 7 255U processor, 8GB of DDR5 RAM and a 512GB SSD suit heavier multitasking, coding and creative work. It has a 15.6-inch Full HD screen and a backlit keyboard for working in low light. It ships with FreeDOS, which means Windows is not pre-installed, so ask us on WhatsApp about setup before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2015%20%E2%80%93%20Core%20Ultra%207%20255U%2C%208GB%20%2F%20512GB%20SSD%2C%20Silver%20%28SKU%3A%20LAPTOP-HP-15-FD2102TU%29%20%E2%80%94%20KES%20107%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%2015%20Core%20Ultra%207%20255U%20%2815-fd2102TU%29%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "HP 15 (15-fd2102TU)"
+   },
+   {
+    "label": "Condition",
+    "value": "New, boxed"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core Ultra 7 255U"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB DDR5"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Display",
+    "value": "15.6\" Full HD LED, 250 nits"
+   },
+   {
+    "label": "Keyboard",
+    "value": "Backlit"
+   },
+   {
+    "label": "Battery",
+    "value": "3-cell, 41Wh"
+   },
+   {
+    "label": "Operating System",
+    "value": "FreeDOS (no Windows pre-installed)"
+   },
+   {
+    "label": "Colour",
+    "value": "Silver"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-15-fd1133nia-core-5-120u-8gb-512gb-ssd-silver/",
+    "image": "assets/images/products/hp-15-fd1133nia-core-5-120u-8gb-512gb-ssd-silver.webp",
+    "alt": "New HP 15 Core 5 120U laptops in sealed boxes, front view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New Stock",
+    "name": "HP 15 – Core 5 120U, 8GB / 512GB SSD, Silver",
+    "tags": [
+     "Core 5 120U",
+     "8GB RAM",
+     "512GB SSD",
+     "Backlit FHD"
+    ],
+    "price": "90,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2015%20%E2%80%93%20Core%205%20120U%2C%208GB%20%2F%20512GB%20SSD%2C%20Silver%20%E2%80%94%20KES%2090%2C000"
+   },
+   {
+    "url": "/shop/laptops/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd/",
+    "image": "assets/images/products/hp-probook-450-g8-core-i7-11th-gen-16gb-256gb-ssd.webp",
+    "alt": "HP ProBook 450 G8 laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP ProBook 450 G8 – Core i7 11th Gen, 16GB / 256GB SSD",
+    "tags": [
+     "Core i7 11th Gen",
+     "16GB RAM",
+     "256GB SSD"
+    ],
+    "price": "47,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ProBook%20450%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2047%2C000"
+   },
+   {
+    "url": "/shop/laptops/hp-omnibook-5-16-core-ultra-7-16gb-1tb-ssd-touch/",
+    "image": "assets/images/products/hp-omnibook-5-16-core-ultra-7-16gb-1tb-ssd-touch.webp",
+    "alt": "HP OmniBook 5 AI 16-inch laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New",
+    "name": "HP OmniBook 5 AI 16\" – Core Ultra 7, 16GB / 1TB SSD, Touch",
+    "tags": [
+     "Core Ultra 7 255U",
+     "16GB RAM",
+     "1TB SSD",
+     "16\" Touch"
+    ],
+    "price": "135,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%205%20AI%2016%22%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20Touch%20%E2%80%94%20KES%20135%2C000"
+   }
+  ]
+ },
+ "faq_heading": "HP 15 Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is a new HP 15 (15-fd2102TU) with an Intel Core Ultra 7 255U processor, 8GB of DDR5 RAM, a 512GB SSD, a 15.6-inch Full HD screen and a backlit keyboard."
+  },
+  {
+   "question": "Does it come with Windows?",
+   "answer": "No. It ships with FreeDOS. Ask us on WhatsApp about Windows setup before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

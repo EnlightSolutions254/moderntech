@@ -153,10 +153,10 @@
     "16GB / 1TB",
     "NVIDIA P1000 4GB"
    ],
-   "price": "50,000",
+   "price": "55,000",
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203630%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%2016GB%20%2F%201TB%20HDD%2C%20NVIDIA%20P1000%204GB%20%E2%80%94%20KES%2050%2C000"
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Precision%203630%20Workstation%20%E2%80%93%20Intel%20Xeon%2C%2016GB%20%2F%201TB%20HDD%2C%20NVIDIA%20P1000%204GB%20%E2%80%94%20KES%2055%2C000"
   },
   {
    "url": "/shop/accessories/dell-xps-8900-core-i7-6th-gen-8gb-500gb-hdd/",
@@ -2503,6 +2503,139 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%2016GB%20DDR5-5600%20Laptop%20RAM%20%28SODIMM%29%20%E2%80%94%20KES%2023%2C000"
+  },
+  {
+   "url": "/shop/accessories/hp-z240-tower-workstation-core-i7-6th-gen-8gb-500gb/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-z240-tower-workstation-core-i7-6th-gen-8gb-500gb.webp",
+   "alt": "HP Z240 tower workstation, front view",
+   "name": "HP Z240 Tower Workstation – Core i7 6th Gen, 8GB / 500GB",
+   "tags": [
+    "Tower",
+    "Core i7 6th Gen",
+    "8GB RAM",
+    "500GB"
+   ],
+   "price": "28,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Z240%20Tower%20Workstation%20%E2%80%93%20Core%20i7%206th%20Gen%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2028%2C000"
+  },
+  {
+   "url": "/shop/accessories/lenovo-thinkcentre-m625q-mini-pc-amd-8gb-500gb/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lenovo-thinkcentre-m625q-mini-pc-amd-8gb-500gb.webp",
+   "alt": "Lenovo ThinkCentre M625q mini PCs stacked, showing front and rear ports",
+   "name": "Lenovo ThinkCentre M625q Mini PC – AMD, 8GB / 500GB",
+   "tags": [
+    "Mini PC",
+    "AMD",
+    "8GB RAM",
+    "500GB"
+   ],
+   "price": "15,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkCentre%20M625q%20Mini%20PC%20%E2%80%93%20AMD%2C%208GB%20%2F%20500GB%20%E2%80%94%20KES%2015%2C000"
+  },
+  {
+   "url": "/shop/accessories/logitech-m196-bluetooth-wireless-mouse/",
+   "brand_slug": "logitech",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/logitech-m196-bluetooth-wireless-mouse.webp",
+   "alt": "Logitech M196 Bluetooth wireless mouse, front view",
+   "name": "Logitech M196 Bluetooth Wireless Mouse",
+   "tags": [
+    "Bluetooth",
+    "Wireless",
+    "Ambidextrous"
+   ],
+   "price": "2,300",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Logitech%20M196%20Bluetooth%20Wireless%20Mouse%20%E2%80%94%20KES%202%2C300"
+  },
+  {
+   "url": "/shop/accessories/lightwave-650va-backup-ups/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-650va-backup-ups.webp",
+   "alt": "Lightwave 650VA backup UPS, front view",
+   "name": "Lightwave 650VA Backup UPS",
+   "tags": [
+    "UPS",
+    "650VA",
+    "13 Min Backup"
+   ],
+   "price": "5,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%20650VA%20Backup%20UPS%20%E2%80%94%20KES%205%2C500"
+  },
+  {
+   "url": "/shop/accessories/lightwave-1200va-backup-ups/",
+   "brand_slug": "lightwave",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/lightwave-1200va-backup-ups.webp",
+   "alt": "Lightwave 1200VA backup UPS, front view",
+   "name": "Lightwave 1200VA Backup UPS",
+   "tags": [
+    "UPS",
+    "1200VA"
+   ],
+   "price": "11,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lightwave%201200VA%20Backup%20UPS%20%E2%80%94%20KES%2011%2C500"
+  },
+  {
+   "url": "/shop/accessories/hp-color-laserjet-enterprise-mfp-x58045dn-printer/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/hp-color-laserjet-enterprise-mfp-x58045dn-printer.webp",
+   "alt": "HP Color LaserJet Enterprise MFP X58045dn printer, front view",
+   "name": "HP Color LaserJet Enterprise MFP X58045dn – Print, Copy & Scan",
+   "tags": [
+    "Colour Laser",
+    "Print / Copy / Scan",
+    "Auto Duplex"
+   ],
+   "price": "155,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Color%20LaserJet%20Enterprise%20MFP%20X58045dn%20%E2%80%93%20Print%2C%20Copy%20%26%20Scan%20%E2%80%94%20KES%20155%2C000"
+  },
+  {
+   "url": "/shop/accessories/full-hd-webcam/",
+   "brand_slug": "universal",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/full-hd-webcam.webp",
+   "alt": "Full HD webcam, front view",
+   "name": "Full HD Webcam",
+   "tags": [
+    "Full HD",
+    "Video Calls"
+   ],
+   "price": "2,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Full%20HD%20Webcam%20%E2%80%94%20KES%202%2C500"
   }
  ]
 }
