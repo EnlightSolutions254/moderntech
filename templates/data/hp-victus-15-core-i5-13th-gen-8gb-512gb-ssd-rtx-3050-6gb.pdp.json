@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "title": "HP Victus 15 Core i5 13th Gen 8GB 512GB SSD RTX 3050 | Price in Kenya | Zanatechnologies",
+  "description": "HP Victus 15.6-inch with Core i5 13th Gen, 8GB RAM, 512GB SSD and NVIDIA RTX 3050 6GB. KES 130,000. In stock in Nairobi. Order via WhatsApp."
+ },
+ "og": {
+  "title": "HP Victus 15.6\" – Core i5 13th Gen, 8GB / 512GB SSD, RTX 3050 6GB | Zanatechnologies",
+  "description": "HP Victus 15.6-inch with Core i5 13th Gen, 8GB RAM, 512GB SSD and NVIDIA RTX 3050 6GB. KES 130,000."
+ },
+ "category": {
+  "slug": "laptops",
+  "url": "/shop/laptops/",
+  "name": "Laptops"
+ },
+ "delivery_note": "Same-day delivery in Nairobi &middot; 1–2 days upcountry",
+ "product": {
+  "url": "/shop/laptops/hp-victus-15-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb/",
+  "name": "HP Victus 15.6\" – Core i5 13th Gen, 8GB / 512GB SSD, RTX 3050 6GB",
+  "full_name": "HP Victus 15.6-inch Gaming Laptop — Intel Core i5 13th Gen, 8GB RAM, 512GB SSD, NVIDIA GeForce RTX 3050 6GB",
+  "sku": "LAPTOP-HP-VICTUS-15-I5-13G-RTX3050",
+  "brand_name": "HP",
+  "brand_slug": "hp",
+  "price": "130,000",
+  "price_raw": "130000",
+  "schema_availability": "https://schema.org/InStock",
+  "type_label": "laptop",
+  "type_label_cap": "Laptop",
+  "images": [
+   {
+    "src": "assets/images/products/hp-victus-15-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb.webp",
+    "alt": "HP Victus 15.6-inch gaming laptop with RTX 3050, front view"
+   },
+   {
+    "src": "assets/images/products/hp-victus-15-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb-alt.webp",
+    "alt": "HP Victus 15.6-inch gaming laptop with RTX 3050, second view"
+   }
+  ],
+  "badges": [
+   {
+    "class": "badge--in-stock",
+    "label": "New Stock"
+   }
+  ],
+  "description": "The HP Victus 15.6-inch is a gaming laptop with an NVIDIA GeForce RTX 3050 graphics card and 6GB of video memory. The Intel Core i5 13th Gen processor, 8GB of RAM and 512GB SSD handle popular games, video editing, CAD and design software. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015.6%22%20%E2%80%93%20Core%20i5%2013th%20Gen%2C%208GB%20%2F%20512GB%20SSD%2C%20RTX%203050%206GB%20%28SKU%3A%20LAPTOP-HP-VICTUS-15-I5-13G-RTX3050%29%20%E2%80%94%20KES%20130%2C000",
+  "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20HP%20Victus%2015.6-inch%2C%20Core%20i5%20with%20RTX%203050%3F",
+  "specs": [
+   {
+    "label": "Brand",
+    "value": "HP"
+   },
+   {
+    "label": "Model",
+    "value": "Victus 15.6-inch"
+   },
+   {
+    "label": "Processor",
+    "value": "Intel Core i5 (13th Gen)"
+   },
+   {
+    "label": "RAM",
+    "value": "8GB"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD"
+   },
+   {
+    "label": "Graphics",
+    "value": "NVIDIA GeForce RTX 3050 6GB"
+   },
+   {
+    "label": "Screen Size",
+    "value": "15.6 inches"
+   }
+  ],
+  "compatible_models": [
+   "Complete laptop — no compatibility check needed"
+  ],
+  "related": [
+   {
+    "url": "/shop/laptops/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb/",
+    "image": "assets/images/products/hp-victus-15-core-i7-13620h-16gb-512gb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP Victus 15 gaming laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "In Stock",
+    "name": "HP Victus 15 – Core i7-13620H, 16GB / 512GB SSD, RTX 5060 8GB, 144Hz",
+    "tags": [
+     "Core i7 13th Gen",
+     "RTX 5060 8GB",
+     "16GB DDR5",
+     "144Hz"
+    ],
+    "price": "160,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015%20%E2%80%93%20Core%20i7-13620H%2C%2016GB%20%2F%20512GB%20SSD%2C%20RTX%205060%208GB%2C%20144Hz%20%E2%80%94%20KES%20160%2C000"
+   },
+   {
+    "url": "/shop/laptops/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb/",
+    "image": "assets/images/products/hp-hyperx-omen-15-core-ultra-7-16gb-1tb-ssd-rtx-5060-8gb.webp",
+    "alt": "HP HyperX OMEN 15 gaming laptop, open view",
+    "badge_class": "badge--in-stock",
+    "badge_label": "New",
+    "name": "HP HyperX OMEN 15 – Core Ultra 7, 16GB / 1TB SSD, RTX 5060 8GB",
+    "tags": [
+     "Core Ultra 7",
+     "RTX 5060 8GB",
+     "16GB RAM",
+     "1TB SSD"
+    ],
+    "price": "235,000",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20HyperX%20OMEN%2015%20%E2%80%93%20Core%20Ultra%207%2C%2016GB%20%2F%201TB%20SSD%2C%20RTX%205060%208GB%20%E2%80%94%20KES%20235%2C000"
+   }
+  ]
+ },
+ "faq_heading": "Gaming Laptop Questions",
+ "faqs": [
+  {
+   "question": "What are the specs?",
+   "answer": "It is an HP Victus 15.6-inch with an Intel Core i5 13th generation processor, 8GB of RAM, a 512GB SSD and NVIDIA GeForce RTX 3050 6GB graphics."
+  },
+  {
+   "question": "Does it come with a charger?",
+   "answer": "Ask us on WhatsApp and we'll confirm exactly what is included before you order."
+  },
+  {
+   "question": "Can you confirm availability before I order?",
+   "answer": "Yes. Message us on WhatsApp and we'll confirm it is in stock and arrange delivery."
+  }
+ ]
+}

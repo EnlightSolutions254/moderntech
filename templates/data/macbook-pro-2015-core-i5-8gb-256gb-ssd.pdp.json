@@ -1,11 +1,11 @@
 {
  "meta": {
   "title": "MacBook Pro 2015 Core i5 8GB 256GB SSD | Price in Kenya | Zanatechnologies",
-  "description": "MacBook Pro 2015 with Intel Core i5, 8GB RAM, 256GB SSD and Intel Iris Graphics 6100. KSh 35,000. In stock in Nairobi. Order via WhatsApp."
+  "description": "MacBook Pro 2015 with Intel Core i5, 8GB RAM, 256GB SSD and Intel Iris Graphics 6100. KSh 39,000. In stock in Nairobi. Order via WhatsApp."
  },
  "og": {
   "title": "MacBook Pro 2015 – Core i5, 8GB / 256GB SSD | Zanatechnologies",
-  "description": "Intel Core i5, 8GB RAM, 256GB SSD, Iris Graphics 6100. KSh 35,000."
+  "description": "Intel Core i5, 8GB RAM, 256GB SSD, Iris Graphics 6100. KSh 39,000."
  },
  "category": {
   "slug": "laptops",
@@ -20,8 +20,8 @@
   "sku": "LAPTOP-APPLE-MBP-2015-I5-8GB-256GB",
   "brand_name": "Apple",
   "brand_slug": "macbook",
-  "price": "35,000",
-  "price_raw": "35000",
+  "price": "39,000",
+  "price_raw": "39000",
   "schema_availability": "https://schema.org/InStock",
   "type_label": "laptop",
   "type_label_cap": "Laptop",
@@ -42,7 +42,7 @@
    }
   ],
   "description": "The MacBook Pro 2015, a reliable and affordable MacBook with a sharp Retina display. It has an Intel Core i5 processor, 8GB of RAM, a fast 256GB SSD and Intel Iris Graphics 6100 (1536MB). Good for students, office work, browsing and media. Message us on WhatsApp to confirm what is included, such as the charger, before you order.",
-  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20LAPTOP-APPLE-MBP-2015-I5-8GB-256GB%29%20%E2%80%94%20KES%2035%2C000",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%28SKU%3A%20LAPTOP-APPLE-MBP-2015-I5-8GB-256GB%29%20%E2%80%94%20KES%2039%2C000",
   "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20MacBook%20Pro%202015%2C%20Core%20i5%208GB%20%2F%20256GB%20SSD%3F",
   "specs": [
    {

@@ -1116,10 +1116,10 @@
     "256GB SSD",
     "2015"
    ],
-   "price": "35,000",
+   "price": "39,000",
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
-   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2035%2C000"
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%202015%20%E2%80%93%20Core%20i5%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2039%2C000"
   },
   {
    "url": "/shop/laptops/macbook-pro-15-a1990-2018-core-i7-16gb-512gb-ssd-radeon-4gb/",
@@ -1338,6 +1338,204 @@
    "cta_class": "btn--whatsapp",
    "cta_label": "Order on WhatsApp",
    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%2015%20%E2%80%93%20Core%20Ultra%207%20255U%2C%208GB%20%2F%20512GB%20SSD%2C%20Silver%20%E2%80%94%20KES%20107%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-victus-15-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/hp-victus-15-core-i5-13th-gen-8gb-512gb-ssd-rtx-3050-6gb.webp",
+   "alt": "HP Victus 15.6-inch gaming laptop with RTX 3050, front view",
+   "name": "HP Victus 15.6\" – Core i5 13th Gen, 8GB / 512GB SSD, RTX 3050 6GB",
+   "tags": [
+    "Core i5 13th Gen",
+    "RTX 3050 6GB",
+    "8GB RAM",
+    "512GB SSD"
+   ],
+   "price": "130,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20Victus%2015.6%22%20%E2%80%93%20Core%20i5%2013th%20Gen%2C%208GB%20%2F%20512GB%20SSD%2C%20RTX%203050%206GB%20%E2%80%94%20KES%20130%2C000"
+  },
+  {
+   "url": "/shop/laptops/hp-omnibook-3-ai-core-7-16gb-512gb-ssd-touch/",
+   "brand_slug": "hp",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New",
+   "image": "assets/images/products/hp-omnibook-3-ai-core-7-16gb-512gb-ssd-touch.webp",
+   "alt": "HP OmniBook 3 AI touchscreen laptop, front view",
+   "name": "HP OmniBook 3 AI – Core 7, 16GB / 512GB SSD, Touch, with Bag",
+   "tags": [
+    "Core 7",
+    "16GB RAM",
+    "512GB SSD",
+    "Touch + Bag"
+   ],
+   "price": "155,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OmniBook%203%20AI%20%E2%80%93%20Core%207%2C%2016GB%20%2F%20512GB%20SSD%2C%20Touch%2C%20with%20Bag%20%E2%80%94%20KES%20155%2C000"
+  },
+  {
+   "url": "/shop/laptops/lenovo-ideapad-slim-3-core-5-8gb-512gb-ssd-15-3-inch/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lenovo-ideapad-slim-3-core-5-8gb-512gb-ssd-15-3-inch.webp",
+   "alt": "Lenovo IdeaPad Slim 3 15.3-inch laptop, front view",
+   "name": "Lenovo IdeaPad Slim 3 15.3\" – Core 5, 8GB / 512GB SSD",
+   "tags": [
+    "Core 5",
+    "8GB RAM",
+    "512GB SSD",
+    "15.3\""
+   ],
+   "price": "93,500",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20IdeaPad%20Slim%203%2015.3%22%20%E2%80%93%20Core%205%2C%208GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2093%2C500"
+  },
+  {
+   "url": "/shop/laptops/lenovo-thinkpad-e14-g7-core-ultra-5-16gb-512gb-ssd/",
+   "brand_slug": "lenovo",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "New Stock",
+   "image": "assets/images/products/lenovo-thinkpad-e14-g7-core-ultra-5-16gb-512gb-ssd.webp",
+   "alt": "Lenovo ThinkPad E14 Gen 7 laptop, front view",
+   "name": "Lenovo ThinkPad E14 Gen 7 – Core Ultra 5, 16GB / 512GB SSD",
+   "tags": [
+    "Core Ultra 5",
+    "16GB RAM",
+    "512GB SSD"
+   ],
+   "price": "155,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20E14%20Gen%207%20%E2%80%93%20Core%20Ultra%205%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%20155%2C000"
+  },
+  {
+   "url": "/shop/laptops/dell-latitude-5420-core-i5-11th-gen-8gb-256gb-ssd/",
+   "brand_slug": "dell",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/dell-latitude-5420-core-i5-11th-gen-8gb-256gb-ssd.webp",
+   "alt": "Dell Latitude 5420 laptop, front view",
+   "name": "Dell Latitude 5420 – Core i5 11th Gen, 8GB / 256GB SSD",
+   "tags": [
+    "Core i5 11th Gen",
+    "8GB RAM",
+    "256GB SSD"
+   ],
+   "price": "30,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20Latitude%205420%20%E2%80%93%20Core%20i5%2011th%20Gen%2C%208GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2030%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-13-2019-core-i5-16gb-512gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-13-2019-core-i5-16gb-512gb-ssd.webp",
+   "alt": "Apple MacBook Pro 13-inch (2019) laptop, open view",
+   "name": "MacBook Pro 13\" (2019) – Core i5, 16GB / 512GB SSD",
+   "tags": [
+    "Core i5",
+    "16GB RAM",
+    "512GB SSD",
+    "2019"
+   ],
+   "price": "70,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2013%22%20%282019%29%20%E2%80%93%20Core%20i5%2C%2016GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2070%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-13-2019-core-i7-16gb-256gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-13-2019-core-i7-16gb-256gb-ssd.webp",
+   "alt": "Apple MacBook Pro 13-inch (2019) laptop, open view",
+   "name": "MacBook Pro 13\" (2019) – Core i7, 16GB / 256GB SSD",
+   "tags": [
+    "Core i7",
+    "16GB RAM",
+    "256GB SSD",
+    "2019"
+   ],
+   "price": "85,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2013%22%20%282019%29%20%E2%80%93%20Core%20i7%2C%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2085%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-16-2019-core-i9-32gb-512gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-16-2019-core-i9-32gb-512gb-ssd.webp",
+   "alt": "Apple MacBook Pro 16-inch (2019) laptop, open view",
+   "name": "MacBook Pro 16\" (2019) – Core i9, 32GB / 512GB SSD",
+   "tags": [
+    "Core i9",
+    "32GB RAM",
+    "512GB SSD",
+    "2019"
+   ],
+   "price": "90,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2016%22%20%282019%29%20%E2%80%93%20Core%20i9%2C%2032GB%20%2F%20512GB%20SSD%20%E2%80%94%20KES%2090%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-16-2019-core-i9-64gb-1tb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-16-2019-core-i9-64gb-1tb-ssd.webp",
+   "alt": "Apple MacBook Pro 16-inch (2019) laptop, open view",
+   "name": "MacBook Pro 16\" (2019) – Core i9, 64GB / 1TB SSD",
+   "tags": [
+    "Core i9",
+    "64GB RAM",
+    "1TB SSD",
+    "2019"
+   ],
+   "price": "120,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2016%22%20%282019%29%20%E2%80%93%20Core%20i9%2C%2064GB%20%2F%201TB%20SSD%20%E2%80%94%20KES%20120%2C000"
+  },
+  {
+   "url": "/shop/laptops/macbook-pro-m1-2020-16gb-256gb-ssd/",
+   "brand_slug": "macbook",
+   "stock": "in_stock",
+   "badge_class": "badge--in-stock",
+   "badge_label": "In Stock",
+   "image": "assets/images/products/macbook-pro-m1-2020-16gb-256gb-ssd.webp",
+   "alt": "Apple MacBook Pro M1 (2020) laptop, open view",
+   "name": "MacBook Pro M1 (2020) – 16GB / 256GB SSD",
+   "tags": [
+    "Apple M1",
+    "16GB RAM",
+    "256GB SSD",
+    "2020"
+   ],
+   "price": "93,000",
+   "cta_class": "btn--whatsapp",
+   "cta_label": "Order on WhatsApp",
+   "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%20M1%20%282020%29%20%E2%80%93%2016GB%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2093%2C000"
   }
  ]
 }
