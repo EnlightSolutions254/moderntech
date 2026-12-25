@@ -395,9 +395,43 @@ function generateAllBrands() {
   }
 }
 
+// Homepage products are picked in data/home.json, but prices and counts come from
+// the category files, so they always match the shop. A pick that is no longer
+// listed in its category is left out.
+function fillHome(home) {
+  const listed = new Map(), counts = {};
+  fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.category.json')).forEach(f => {
+    const products = loadJson(path.join(DATA_DIR, f)).products || [];
+    counts[f.replace('.category.json', '')] = products.length;
+    products.forEach(p => listed.set(p.url, p));
+  });
+  const fill = p => {
+    const card = listed.get(p.url);
+    if (!card) { console.warn('home     !! not listed any more, left out: ' + p.url); return null; }
+    const text = `Hi, I'd like to order: ${p.name}, ${p.spec} (KES ${card.price}).`;
+    return { ...p, price: card.price, alt: p.name.replace(/"/g, '&quot;'), whatsapp_text: encodeURIComponent(text).replace(/'/g, '%27') };
+  };
+  return {
+    ...home,
+    hero: fill(home.hero) || {},
+    sections: home.sections.map(s => ({
+      ...s,
+      all_url: '/shop/' + s.category + '/',
+      all_label: s.all_label.replace('{count}', counts[s.category] || ''),
+      products: s.products.map(fill).filter(Boolean),
+    })),
+    categories: home.categories.map(c => ({
+      ...c,
+      url: '/shop/' + c.slug + '/',
+      note: counts[c.slug] > 4 ? counts[c.slug] + ' products' : 'View range',
+    })),
+  };
+}
+
 function generateHome(dataFile) {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const page = loadJson(dataFile);
+  page.home = fillHome(page.home);
   const tpl = fs.readFileSync(path.join(ROOT, 'home.template.html'), 'utf8');
 
   // No part/brand is "active" in nav on the homepage.
