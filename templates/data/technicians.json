@@ -8,52 +8,34 @@
     "description": "Trade pricing, priority stock holds and credit terms for repair shops ordering laptop parts regularly."
   },
   "page": {
-    "heading": "Bulk Pricing For Repair Shops & Technicians",
+    "heading": "Bulk pricing for repair shops & technicians",
     "intro": "If you're ordering laptop parts regularly, you shouldn't pay one-off retail prices or wait behind individual buyers for stock. Zanatechnologies runs a dedicated trade path for technicians and businesses — volume pricing, priority stock holds and credit terms for repeat customers.",
-    "cta_label": "Chat About Bulk Pricing",
-    "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing%20on%20laptop%20parts.",
-    "trust_row": [
-      {
-        "icon": "&#10003;",
-        "label": "Volume pricing"
-      },
-      {
-        "icon": "&#10003;",
-        "label": "Priority stock holds"
-      },
-      {
-        "icon": "&#10003;",
-        "label": "Credit terms available"
-      }
-    ]
+    "cta_label": "Ask for trade prices",
+    "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing%20on%20laptop%20parts."
   },
   "benefits": {
-    "heading": "Why Technicians Order From Zanatechnologies",
+    "heading": "What trade customers get",
     "items": [
       {
-        "icon": "&#128176;",
-        "label": "Volume Pricing",
+        "label": "Volume pricing",
         "desc": "Pricing steps down as order volume goes up — ask us for a quote on your typical monthly order."
       },
       {
-        "icon": "&#128274;",
-        "label": "Priority Stock Holds",
+        "label": "Priority stock holds",
         "desc": "Regular trade customers can hold stock ahead of a job, so a part is ready when you need it."
       },
       {
-        "icon": "&#128179;",
-        "label": "Credit Terms",
+        "label": "Credit terms",
         "desc": "Established repair shops can apply for credit terms instead of paying upfront on every order."
       },
       {
-        "icon": "&#9889;",
-        "label": "Fast Turnaround",
+        "label": "Fast turnaround",
         "desc": "Same-day Nairobi delivery keeps a repair job moving instead of stalling on a missing part."
       }
     ]
   },
   "how_it_works": {
-    "heading": "How It Works",
+    "heading": "How it works",
     "steps": [
       {
         "title": "Message us on WhatsApp",
@@ -70,42 +52,27 @@
     ]
   },
   "categories": {
-    "heading": "Highest-Volume Repair Parts",
+    "heading": "Parts repair shops order most",
     "copy": "These are the parts technicians reorder most often — start here, or ask us about any part not listed.",
     "items": [
       {
         "url": "/shop/laptop-batteries/",
-        "icon": "&#128267;",
-        "name": "Laptop Batteries"
+        "name": "Laptop batteries"
       },
       {
         "url": "/shop/screens/",
-        "icon": "&#128421;",
-        "name": "Laptop Screens"
+        "name": "Laptop screens"
       },
       {
         "url": "/shop/keyboards/",
-        "icon": "&#8963;",
         "name": "Keyboards"
       },
       {
         "url": "/shop/chargers/",
-        "icon": "&#9889;",
-        "name": "Chargers & Adapters"
+        "name": "Chargers & adapters"
       }
     ]
   },
-  "testimonial_heading": "Trusted By Technicians Across Nairobi",
-  "testimonials": [
-    {
-      "quote": "I order batteries and chargers weekly for my shop. Having stock held and knowing the price ahead of time saves me time on every job.",
-      "attribution": "James K., Technician, Nairobi CBD"
-    },
-    {
-      "quote": "Switched to Zanatechnologies for screens after chasing suppliers elsewhere. Compatibility info on the listings means fewer wrong orders.",
-      "attribution": "Peter M., Repair Shop Owner, Ngara"
-    }
-  ],
   "faqs": [
     {
       "q": "How much volume do I need to qualify for bulk pricing?",
@@ -119,11 +86,5 @@
       "q": "Can I hold stock before a job is confirmed?",
       "a": "Yes, for established trade customers. Ask us when you set up your trade pricing."
     }
-  ],
-  "final_cta": {
-    "heading": "Ready To Set Up Trade Pricing?",
-    "copy": "Message us on WhatsApp with your shop name and typical monthly order — we'll get you set up.",
-    "cta_text": "Chat About Bulk Pricing",
-    "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20setting%20up%20bulk%20pricing."
-  }
+  ]
 }

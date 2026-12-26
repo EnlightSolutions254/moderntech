@@ -8,73 +8,54 @@
     "description": "Common laptop symptoms explained, with links to the parts that usually fix them."
   },
   "page": {
-    "heading": "Not Sure What's Wrong With Your Laptop?",
+    "heading": "Not sure what's wrong with your laptop?",
     "intro": "Start with the symptom below that matches what you're seeing. Each one points you to the part category that usually fixes it — or message us directly and we'll help you diagnose it.",
     "whatsapp_text": "Hi%2C%20my%20laptop%20has%20a%20problem%20and%20I%27m%20not%20sure%20what%20part%20I%20need."
   },
-  "topics_heading": "Common Symptoms",
-  "topics_copy": "Detailed step-by-step articles for each symptom are coming soon. For now, each card links to the part category most likely to fix it.",
+  "topics_heading": "Common symptoms",
+  "topics_copy": "Each symptom links to the part that usually fixes it.",
   "topics": [
     {
-      "icon": "&#128267;",
-      "title": "Laptop Won't Charge",
+      "title": "Laptop won't charge",
       "desc": "Charging light doesn't come on, or the laptop only runs while plugged in. Usually the charger, the battery, or the DC jack.",
       "url": "/shop/chargers/",
-      "link_label": "Shop Chargers & Adapters"
+      "link_label": "Shop chargers & adapters"
     },
     {
-      "icon": "&#9889;",
-      "title": "Battery Drains Fast Or Won't Hold Charge",
+      "title": "Battery drains fast or won't hold charge",
       "desc": "Laptop dies quickly even when fully charged, or the battery percentage drops suddenly. Almost always a worn-out battery.",
       "url": "/shop/laptop-batteries/",
-      "link_label": "Shop Laptop Batteries"
+      "link_label": "Shop laptop batteries"
     },
     {
-      "icon": "&#128421;",
-      "title": "Screen Is Cracked, Flickering Or Blank",
+      "title": "Screen is cracked, flickering or blank",
       "desc": "Visible cracks, flickering, lines, or a black screen with the laptop otherwise powering on. Usually the screen panel itself.",
       "url": "/shop/screens/",
-      "link_label": "Shop Laptop Screens"
+      "link_label": "Shop laptop screens"
     },
     {
-      "icon": "&#8963;",
-      "title": "Keys Not Working Or Sticking",
+      "title": "Keys not working or sticking",
       "desc": "One or more keys unresponsive, sticking, or the whole keyboard not registering input. Usually a keyboard replacement.",
       "url": "/shop/keyboards/",
-      "link_label": "Shop Keyboards"
+      "link_label": "Shop keyboards"
     },
     {
-      "icon": "&#128268;",
-      "title": "Screen Wobbles Or Hinge Feels Loose",
+      "title": "Screen wobbles or hinge feels loose",
       "desc": "The screen doesn't stay in position, or you hear cracking near the hinge when opening or closing the lid. Usually a hinge kit.",
       "url": "/shop/hinges/",
-      "link_label": "Shop Hinges"
+      "link_label": "Shop hinges"
     },
     {
-      "icon": "&#127788;",
-      "title": "Laptop Overheats Or Fan Is Loud",
+      "title": "Laptop overheats or fan is loud",
       "desc": "Laptop gets hot, shuts down under load, or the fan runs loud constantly. Usually a worn cooling fan or blocked airflow.",
       "url": "/shop/cooling-fans/",
-      "link_label": "Shop Cooling Fans"
+      "link_label": "Shop cooling fans"
     },
     {
-      "icon": "&#128230;",
-      "title": "Casing Is Cracked Or Broken",
+      "title": "Casing is cracked or broken",
       "desc": "Visible cracks or missing pieces on the laptop body, palm rest or bottom cover. Usually a casing or palm rest replacement.",
       "url": "/shop/casings/",
-      "link_label": "Shop Casings"
+      "link_label": "Shop casings"
     }
-  ],
-  "ask_direct": {
-    "heading": "Symptom Not Listed?",
-    "copy": "Describe what's happening on WhatsApp — including any error messages or sounds — and we'll help you figure out which part you need before you order anything.",
-    "cta_label": "Describe Your Problem",
-    "whatsapp_text": "Hi%2C%20my%20laptop%20has%20a%20problem%20I%20can%27t%20diagnose."
-  },
-  "technician_cta": {
-    "heading": "Repair Technician? Get Bulk Pricing.",
-    "body": "Volume pricing, priority stock holds and credit terms for repair shops and businesses.",
-    "cta_label": "Chat About Bulk Pricing",
-    "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing."
-  }
+  ]
 }

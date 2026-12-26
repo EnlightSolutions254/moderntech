@@ -40,6 +40,17 @@
       }
     } catch (e) { /* storage blocked */ }
 
+    // Links from brand pages open the list already filtered, e.g. /shop/keyboards/?brand=hp
+    const linked = new URLSearchParams(location.search).get('brand');
+    const box = linked && [...form.querySelectorAll('[name=brand]')].find(i => i.value === linked);
+    if (box) {
+      form.reset();
+      sort.value = '';
+      page = 1;
+      box.checked = true;
+      history.replaceState(null, '', location.pathname);
+    }
+
     const draw = () => {
       const brands = checked(), min = Number($('min').value) || 0, max = Number($('max').value) || Infinity;
       const stock = !!($('stock') && $('stock').checked);

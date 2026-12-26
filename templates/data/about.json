@@ -8,90 +8,57 @@
     "description": "Who we are, how we source parts, and why technicians across Nairobi trust us for laptop parts."
   },
   "page": {
-    "heading": "Built For People Who Need The Right Part, Not A Guess",
-    "intro": "Zanatechnologies started as a small counter stocking a handful of HP and Dell parts for technicians in Nairobi. Today we stock batteries, chargers, screens, keyboards, hinges, fans and casings for every major laptop brand — with the same promise we started with: the exact part, in stock, ready to order on WhatsApp.",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Zanatechnologies.",
-    "trust_row": [
-      {
-        "icon": "&#10003;",
-        "label": "Fit confirmed first"
-      },
-      {
-        "icon": "&#10003;",
-        "label": "Same-day Nairobi delivery"
-      }
-    ]
+    "heading": "About Zanatechnologies",
+    "intro": "Laptops, monitors, accessories and laptop parts in Nairobi. Prices are on every listing, and you can order on WhatsApp.",
+    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Zanatechnologies."
   },
   "story": {
-    "heading": "Our Story",
+    "heading": "What we do",
     "paragraphs": [
-      "Zanatechnologies was founded by technicians, for technicians. We got tired of chasing suppliers for a single HP EliteBook battery or a Dell charger that turned out to be the wrong wattage — so we built the stock and the systems to make sure the next person didn't have to.",
-      "We started with laptop batteries and chargers, the two parts that get swapped most often. As demand from repair shops across Nairobi grew, we expanded into screens, keyboards, hinges, cooling fans and casings — the full set of parts a technician needs to keep a repair shop running without downtime.",
-      "Today, Zanatechnologies serves two kinds of customers: laptop owners who just want their machine fixed, and repair technicians who need reliable stock, accurate compatibility information, and fast turnaround. Every part we list is checked against real model numbers before it goes on the shelf."
+      "Zanatechnologies sells laptops, monitors, accessories and replacement laptop parts from Nairobi, and delivers across Kenya.",
+      "Our parts range covers batteries, chargers, screens, keyboards, hinges, cooling fans and casings for the major laptop brands. If you are not sure which part fits, send us your laptop model on WhatsApp and we will confirm it before you order.",
+      "We serve laptop owners who want their machine working again, and repair technicians who need the right part quickly."
     ]
   },
-  "stats": [
-    {
-      "value": "9",
-      "label": "Part categories stocked"
-    },
-    {
-      "value": "7+",
-      "label": "Brands supported"
-    },
-    {
-      "value": "Same-day",
-      "label": "Delivery in Nairobi"
-    }
-  ],
   "sourcing": {
-    "heading": "How We Source Our Parts",
+    "heading": "How we source our parts",
     "copy": "We're upfront about what you're buying — every product page states clearly whether a part is new OEM-equivalent or a genuine original, so there are no surprises when it arrives.",
     "points": [
       {
-        "icon": "&#128230;",
-        "label": "Checked Before Listing",
+        "label": "Checked before listing",
         "desc": "Every part is matched against real model numbers, not just brand names, before it's added to the shop."
       },
       {
-        "icon": "&#128179;",
-        "label": "M-Pesa Accepted",
+        "label": "M-Pesa accepted",
         "desc": "Pay the way you already do business — no card machine required."
       },
       {
-        "icon": "&#128666;",
-        "label": "Countrywide Delivery",
+        "label": "Countrywide delivery",
         "desc": "Same-day within Nairobi, 1–2 days to major towns across Kenya."
       }
     ]
   },
   "values": {
-    "heading": "What We Value",
+    "heading": "What we value",
     "items": [
       {
-        "title": "Accuracy Over Guesswork",
+        "title": "Accuracy over guesswork",
         "desc": "We'd rather confirm your exact laptop model on WhatsApp than sell you a part that might not fit."
       },
       {
-        "title": "Speed For Repair Shops",
+        "title": "Speed for repair shops",
         "desc": "Technicians lose money when a laptop sits waiting for a part. We stock what moves fastest and hold priority stock for repeat customers."
       },
       {
-        "title": "No Hidden Terms",
+        "title": "No hidden terms",
         "desc": "Pricing and stock status are shown upfront on every listing — not buried in a WhatsApp back-and-forth."
       }
     ]
   },
   "technician_cta": {
-    "heading": "Repair Technician? Let's Talk Bulk Pricing.",
+    "heading": "Trade prices",
     "body": "Volume pricing, priority stock holds and credit terms for repair shops and businesses ordering regularly.",
-    "cta_label": "Chat About Bulk Pricing",
+    "cta_label": "Ask for trade prices",
     "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing."
-  },
-  "final_cta": {
-    "heading": "Have A Question We Haven't Answered?",
-    "copy": "Send us your laptop model or ask us anything on WhatsApp — we usually reply within minutes.",
-    "cta_text": "Chat With Us on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%20have%20a%20question%20about%20Zanatechnologies."
   }
 }

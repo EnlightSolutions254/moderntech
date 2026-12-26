@@ -8,81 +8,53 @@
     "description": "Screen, battery, keyboard, hinge, fan and casing repairs using quality parts. Diagnosis and quote on WhatsApp."
   },
   "page": {
-    "heading": "Laptop Repairs In Nairobi, Fitted With Quality Parts",
+    "heading": "Laptop repairs in Nairobi",
     "intro": "Cracked screen, dead battery or a laptop that won't charge? Tell us the model and the problem. We diagnose it, give you a price, and fix it with the same quality parts we sell across Kenya.",
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20book%20a%20laptop%20repair.%20My%20laptop%20model%20and%20the%20problem%20are%3A%20",
-    "cta_label": "Book a Repair on WhatsApp",
-    "secondary_cta_label": "Diagnose the Problem",
-    "secondary_cta_url": "/repair-help/",
-    "trust_row": [
-      {
-        "icon": "✓",
-        "label": "Fit confirmed first"
-      },
-      {
-        "icon": "✓",
-        "label": "Diagnosis on WhatsApp"
-      },
-      {
-        "icon": "✓",
-        "label": "All major laptop brands"
-      }
-    ],
-    "image": {
-      "src": "/assets/images/repairs/laptop-repair-bench.webp",
-      "alt": "A laptop opened up on the repair bench at Zanatechnologies",
-      "width": 1200,
-      "height": 800
-    }
+    "cta_label": "Book a repair on WhatsApp",
+    "secondary_cta_label": "Diagnose the problem",
+    "secondary_cta_url": "/repair-help/"
   },
   "repairs": {
-    "heading": "What We Repair",
+    "heading": "What we repair",
     "copy": "The faults we see most often, and the parts we fit to fix them.",
     "items": [
       {
-        "icon": "🖥",
-        "label": "Screen Replacement",
+        "label": "Screen replacement",
         "desc": "Cracked, flickering, lined or blank screen. We fit a replacement panel matched to your model."
       },
       {
-        "icon": "🔋",
-        "label": "Battery Replacement",
+        "label": "Battery replacement",
         "desc": "Laptop dies quickly or won't hold a charge. We replace it with a tested battery that fits your exact model."
       },
       {
-        "icon": "🔌",
-        "label": "Charging Faults",
+        "label": "Charging faults",
         "desc": "Won't charge or only runs on the cable. We find whether it's the charger, the battery or the charging port."
       },
       {
-        "icon": "⌃",
-        "label": "Keyboard Replacement",
+        "label": "Keyboard replacement",
         "desc": "Keys not working, sticking or a whole keyboard not responding. We fit a compatible replacement, backlit where the model has one."
       },
       {
-        "icon": "🔧",
-        "label": "Hinge Repair",
+        "label": "Hinge repair",
         "desc": "Screen wobbles, won't stay in position or cracks near the hinge when you open the lid."
       },
       {
-        "icon": "💨",
-        "label": "Fan and Overheating Fixes",
+        "label": "Fan and overheating fixes",
         "desc": "Laptop runs hot, shuts down under load or the fan is loud. We replace worn fans and check for blocked airflow."
       },
       {
-        "icon": "🧰",
-        "label": "Casing and Palm Rest Replacement",
+        "label": "Casing and palm rest replacement",
         "desc": "Cracked or broken body, palm rest or bottom cover. We fit a replacement casing for your model."
       },
       {
-        "icon": "❓",
-        "label": "Not Sure What's Wrong?",
+        "label": "Not sure what's wrong?",
         "desc": "Send us the symptoms and we'll diagnose the fault, so you know what needs fixing before you commit."
       }
     ]
   },
   "how_it_works": {
-    "heading": "How A Repair Works",
+    "heading": "How a repair works",
     "steps": [
       {
         "title": "Message us on WhatsApp",
@@ -103,14 +75,8 @@
     ]
   },
   "why": {
-    "heading": "Repairs Backed By Our Own Parts Stock",
+    "heading": "Repairs backed by our own parts stock",
     "copy": "Most repair delays come from waiting on a part. We stock laptop batteries, chargers, screens, keyboards, hinges, fans and casings ourselves, so we can start your repair with the right part instead of sending you off to find one.",
-    "image": {
-      "src": "/assets/images/repairs/laptop-parts-fitted.webp",
-      "alt": "A replacement laptop part being fitted during a repair",
-      "width": 1200,
-      "height": 800
-    },
     "points": [
       {
         "label": "Parts tested before they are fitted"
@@ -124,34 +90,30 @@
     ]
   },
   "parts": {
-    "heading": "Prefer To Fit It Yourself?",
+    "heading": "Prefer to fit it yourself?",
     "copy": "You can buy any of these parts on their own, delivered same day in Nairobi and in 1–2 days to major towns.",
     "items": [
       {
         "url": "/shop/laptop-batteries/",
-        "icon": "🔋",
-        "name": "Laptop Batteries"
+        "name": "Laptop batteries"
       },
       {
         "url": "/shop/screens/",
-        "icon": "🖥",
-        "name": "Laptop Screens"
+        "name": "Laptop screens"
       },
       {
         "url": "/shop/keyboards/",
-        "icon": "⌃",
         "name": "Keyboards"
       },
       {
         "url": "/shop/chargers/",
-        "icon": "⚡",
-        "name": "Chargers and Adapters"
+        "name": "Chargers and adapters"
       }
     ],
     "trade_note": "Run a repair shop?",
     "trade_link_label": "See trade pricing for technicians."
   },
-  "faqs_heading": "Laptop Repair Questions",
+  "faqs_heading": "Laptop repair questions",
   "faqs": [
     {
       "q": "How much does a laptop repair cost?",
@@ -175,9 +137,9 @@
     }
   ],
   "final_cta": {
-    "heading": "Ready To Get Your Laptop Fixed?",
+    "heading": "Ready to get your laptop fixed?",
     "copy": "Message us your laptop model and the problem. We'll take it from there.",
-    "cta_text": "Book a Repair on WhatsApp",
+    "cta_text": "Book a repair on WhatsApp",
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20book%20a%20laptop%20repair.%20My%20laptop%20model%20and%20the%20problem%20are%3A%20"
   },
   "_confirm": [

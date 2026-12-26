@@ -62,7 +62,7 @@
 <div class="info"><p class="status">{{product.status}}</p><h1>{{product.title}}</h1>{{#if product.spec}}<p class="sub">{{product.spec}}</p>{{/if}}
 <p class="price">KES {{product.price}}</p>
 <div class="act"><a class="btn" href="https://wa.me/{{store.phone_e164_bare}}?text={{product.order_whatsapp_text}}" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn line" href="tel:{{store.phone_e164}}">Call 0712 396 869</a></div>
-<dl class="terms"><div><dt>Nairobi</dt><dd>Same-day delivery</dd></div><div><dt>Major towns</dt><dd>1 to 2 days</dd></div><div><dt>Payment</dt><dd>M-Pesa or cash on delivery</dd></div></dl>
+<dl class="terms"><div><dt>Nairobi</dt><dd>Same-day delivery</dd></div><div><dt>Major towns</dt><dd>1 to 2 days</dd></div><div><dt>Payment</dt><dd>M-Pesa, or cash on delivery in Nairobi</dd></div></dl>
 <p class="desc">{{product.description}}</p></div></section>
 {{#if product.part_options}}<section class="wrap"><div class="head"><h2>Choose your part</h2></div><ul class="cards">{{#each product.part_options}}<li><span class="pic"><img src="/{{this.image}}" alt="{{this.alt}}" width="560" height="560" loading="lazy"><em>{{this.label}}</em></span><h3>{{this.name}}</h3><p>{{this.description}}</p><div class="buy"><strong>KES {{this.price}}</strong><a class="btn line" href="https://wa.me/{{store.phone_e164_bare}}?text={{this.whatsapp_text}}" target="_blank" rel="noopener" aria-label="Order {{this.name}} on WhatsApp">Order</a></div></li>
 {{/each}}</ul></section>{{/if}}

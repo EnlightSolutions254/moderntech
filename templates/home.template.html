@@ -58,7 +58,7 @@
 <section class="wrap hero"><div><h1>Laptops, monitors and laptop parts in Nairobi</h1>
 <p>Prices are on every product. If you need a part, send us your laptop model and we confirm the right one before you order.</p>
 <a class="btn" href="#laptops">See laptops</a>
-<dl><div><dt>Nairobi</dt><dd>Same-day delivery</dd></div><div><dt>Major towns</dt><dd>1 to 2 days</dd></div><div><dt>Payment</dt><dd>M-Pesa or cash on delivery</dd></div></dl></div>
+<dl><div><dt>Nairobi</dt><dd>Same-day delivery</dd></div><div><dt>Major towns</dt><dd>1 to 2 days</dd></div><div><dt>Payment</dt><dd>M-Pesa, or cash on delivery in Nairobi</dd></div></dl></div>
 {{#if home.hero.price}}<figure><a href="{{home.hero.url}}"><img src="{{home.hero.image}}" alt="{{home.hero.name}}" width="1280" height="1000" fetchpriority="high"></a><figcaption><span><a href="{{home.hero.url}}">{{home.hero.name}}</a>, {{home.hero.spec}}</span><b>KES {{home.hero.price}}</b></figcaption></figure>{{/if}}</section>
 {{#if home.sections.0.products}}<section class="wrap" id="{{home.sections.0.id}}"><div class="head"><h2>{{home.sections.0.title}}</h2><a href="{{home.sections.0.all_url}}">{{home.sections.0.all_label}}</a></div><ul class="cards">{{#each home.sections.0.products}}
 <li><a href="{{this.url}}"><img src="{{this.image}}" alt="{{this.alt}}" width="560" height="560" loading="lazy"><h3>{{this.name}}</h3></a><p>{{this.spec}}</p><div class="buy"><strong>KES {{this.price}}</strong><a class="btn line" href="https://wa.me/{{store.phone_e164_bare}}?text={{this.whatsapp_text}}" target="_blank" rel="noopener" aria-label="Order {{this.alt}} on WhatsApp">Order</a></div></li>{{/each}}</ul></section>{{/if}}
@@ -70,7 +70,7 @@
 <section class="wrap"><div class="head"><h2>Parts by laptop brand</h2></div><ul class="brands">{{#each nav_brands}}<li><a href="{{this.url}}">{{this.name}}</a></li>{{/each}}</ul></section>
 <section class="wrap"><div class="head"><h2>Delivery and payment</h2></div><div class="facts">
 <div><h3>Delivery</h3><p>Same day within Nairobi. 1 to 2 days to Mombasa, Kisumu, Nakuru, Eldoret, Thika and other major towns.</p></div>
-<div><h3>Payment</h3><p>Pay by M-Pesa, or in cash when your order arrives.</p></div>
+<div><h3>Payment</h3><p>Pay by M-Pesa anywhere in Kenya. In Nairobi you can also pay cash when your order arrives.</p></div>
 <div><h3>Checking the part fits</h3><p>Send your laptop model, or a photo of the sticker underneath, on WhatsApp. We confirm the part before you order.</p></div></div></section>
 <section class="blue" id="repairs"><div class="wrap"><div><h2>Laptop repairs in Nairobi</h2><p>Send us the model and the fault. We tell you what is wrong and what it will cost before any work starts, then test the laptop before you collect it.</p><a class="btn" href="https://wa.me/{{store.phone_e164_bare}}?text=Hi%2C%20I%27d%20like%20a%20repair%20quote.%20My%20laptop%20is%3A%20" target="_blank" rel="noopener">Get a repair quote</a></div>
 <ul><li>Cracked or flickering screens</li><li>Batteries that no longer hold charge</li><li>Charging faults</li><li>Keyboards, hinges and casings</li><li>Overheating and noisy fans</li></ul></div></section>

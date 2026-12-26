@@ -8,14 +8,13 @@
     "description": "Everything you need to know before ordering a laptop part — compatibility, delivery and payment."
   },
   "page": {
-    "heading": "Frequently Asked Questions",
+    "heading": "Frequently asked questions",
     "intro": "Can't find your answer here? Send us your laptop model or question directly on WhatsApp and we'll reply within minutes.",
     "whatsapp_text": "Hi%2C%20I%20have%20a%20question%20that%27s%20not%20in%20the%20FAQ."
   },
-  "groups_heading": "Browse By Topic",
   "groups": [
     {
-      "heading": "Ordering & Compatibility",
+      "heading": "Ordering & compatibility",
       "items": [
         {
           "q": "How do I know this part fits my laptop?",
@@ -32,7 +31,7 @@
       ]
     },
     {
-      "heading": "Parts &amp; Compatibility",
+      "heading": "Parts &amp; compatibility",
       "items": [
         {
           "q": "Are these genuine or compatible parts?",
@@ -41,7 +40,7 @@
       ]
     },
     {
-      "heading": "Delivery & Payment",
+      "heading": "Delivery & payment",
       "items": [
         {
           "q": "How fast is delivery?",
@@ -58,7 +57,7 @@
       ]
     },
     {
-      "heading": "For Technicians & Businesses",
+      "heading": "For technicians & businesses",
       "items": [
         {
           "q": "Do you offer bulk or trade pricing?",
@@ -72,15 +71,9 @@
     }
   ],
   "technician_cta": {
-    "heading": "Repair Technician? Get Bulk Pricing.",
+    "heading": "Trade prices",
     "body": "Volume pricing, priority stock holds and credit terms for repair shops and businesses.",
-    "cta_label": "Chat About Bulk Pricing",
+    "cta_label": "Ask for trade prices",
     "whatsapp_text": "Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing."
-  },
-  "final_cta": {
-    "heading": "Still Not Sure?",
-    "copy": "Send us your laptop model or describe the problem on WhatsApp — we'll help you find the right part in minutes.",
-    "cta_text": "Chat With Us on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%20have%20a%20question%20about%20a%20laptop%20part."
   }
 }

@@ -13,14 +13,11 @@
     "hours": "Mon–Sat, 8:00–18:00"
   },
   "page": {
-    "heading": "Get In Touch",
+    "heading": "Contact us",
     "intro": "WhatsApp is the fastest way to reach us — send us your laptop model or question and we'll usually reply within minutes during business hours. Prefer to call or email? That works too.",
     "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20get%20in%20touch%20with%20Zanatechnologies."
   },
-  "contact_grid": {
-    "heading": "Ways To Reach Us"
-  },
-  "quick_faq_heading": "Before You Message Us",
+  "quick_faq_heading": "Before you message us",
   "faqs": [
     {
       "q": "What's the fastest way to get a response?",
@@ -34,11 +31,5 @@
       "q": "Can I visit in person?",
       "a": "Yes — message us on WhatsApp first to confirm the part is in stock before you come in, so you're not making a trip for nothing."
     }
-  ],
-  "final_cta": {
-    "heading": "Ready To Order Or Still Deciding?",
-    "copy": "Send us your laptop model or describe the problem — we'll help you find the right part in minutes.",
-    "cta_text": "Chat With Us on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20some%20help%20finding%20a%20laptop%20part."
-  }
+  ]
 }

@@ -439,7 +439,15 @@ function generateBrand(brandSlug) {
   }
 
   const resultCount = sections.reduce((sum, s) => sum + s.products.length, 0);
-  const tpl = fs.readFileSync(path.join(ROOT, 'brand.template.html'), 'utf8');
+  // Show the first few of each category; the link opens the category page
+  // already filtered to this brand.
+  const PER_SECTION = 8;
+  sections.forEach(s => {
+    s.all_url = s.category_url + '?brand=' + brandSlug;
+    s.all_label = s.products.length > PER_SECTION ? `All ${s.products.length} ${brandInfo.name} products` : 'See in shop';
+    s.products = s.products.slice(0, PER_SECTION).map(toCard);
+  });
+  const tpl = loadTemplate('brand.template.html');
   const nav = buildNav(shared, null, brandSlug);
 
   const context = {
@@ -457,18 +465,18 @@ function generateBrand(brandSlug) {
       slug: brandInfo.slug,
       name: brandInfo.name,
       url: brandInfo.url,
-      description: `Every ${brandInfo.name} part we stock, grouped by category. Each listing shows exact compatible models, stock status and price before you message us.`,
+      description: `${resultCount} ${brandInfo.name} products, grouped by category, with prices and compatible models.`,
       result_count: resultCount,
       section_count: sections.length,
       sections,
     },
     technician_cta: {
-      heading: `Repair Technician? Get Bulk Pricing on ${brandInfo.name} Parts.`,
+      heading: 'Trade prices',
       body: 'Volume pricing, priority stock holds and credit terms for repair shops and businesses.',
-      cta_label: 'Chat About Bulk Pricing',
+      cta_label: 'Ask for trade prices',
       whatsapp_text: `Hi%2C%20I%27m%20a%20technician%20interested%20in%20bulk%20pricing%20on%20${encodeURIComponent(brandInfo.name)}%20parts.`,
     },
-    faq_heading: `${brandInfo.name} Parts Questions`,
+    faq_heading: `${brandInfo.name} questions`,
     faqs: [
       { question: `How do I know this part fits my ${brandInfo.name} laptop?`, answer: "Each listing shows exact compatible models. If you're unsure of your laptop's exact model, send us a photo of the sticker under your laptop on WhatsApp and we'll confirm." },
       { question: 'Are these genuine or compatible parts?', answer: "Each product page states whether a part is a genuine original or a quality compatible replacement, so you always know what you are buying." },
@@ -553,7 +561,7 @@ function generateHome(dataFile) {
 function renderSimplePage({ dataFile, templateName, outUrl, label }) {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const page = loadJson(dataFile);
-  const tpl = fs.readFileSync(path.join(ROOT, templateName), 'utf8');
+  const tpl = loadTemplate(templateName);
 
   // None of these pages correspond to a part/brand in the nav.
   const nav = buildNav(shared, null, null);
@@ -598,7 +606,7 @@ function generateLegal() {
 function generateFaq(dataFile) {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const page = loadJson(dataFile);
-  const tpl = fs.readFileSync(path.join(ROOT, 'faq.template.html'), 'utf8');
+  const tpl = loadTemplate('faq.template.html');
 
   // Flatten the grouped FAQ items into one flat list for the FAQPage
   // structured-data block -- the template only needs `groups` for display,
