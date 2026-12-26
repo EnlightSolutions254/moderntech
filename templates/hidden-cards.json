@@ -1,161 +1,1012 @@
 {
- "note": "Shop cards hidden until photos are ready. Add each card back to its category file once its .webp photos are in assets/images/products.",
- "cards": {
-  "monitors.category.json": [
-   {
-    "url": "/shop/monitors/arzopa-s1-table-portable-monitor-15-6/",
-    "brand_slug": "arzopa",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/arzopa-s1-table-portable-monitor-15-6.webp",
-    "alt": "ARZOPA S1 Table 15.6\" Portable Monitor, front view",
-    "name": "ARZOPA S1 Table 15.6\" Portable Monitor",
-    "tags": [
-     "15.6\"",
-     "Full HD",
-     "IPS"
+  "note": "Shop cards hidden until photos are ready. Add each card back to its category file once its .webp photos are in assets/images/products.",
+  "cards": {
+    "monitors.category.json": [
+      {
+        "url": "/shop/monitors/arzopa-s1-table-portable-monitor-15-6/",
+        "brand_slug": "arzopa",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/arzopa-s1-table-portable-monitor-15-6.webp",
+        "alt": "ARZOPA S1 Table 15.6\" Portable Monitor, front view",
+        "name": "ARZOPA S1 Table 15.6\" Portable Monitor",
+        "tags": [
+          "15.6\"",
+          "Full HD",
+          "IPS"
+        ],
+        "price": "23,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20S1%20Table%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
+      },
+      {
+        "url": "/shop/monitors/arzopa-z3fc-portable-monitor-16-1/",
+        "brand_slug": "arzopa",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/arzopa-z3fc-portable-monitor-16-1.webp",
+        "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, front view",
+        "name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
+        "tags": [
+          "16.1\"",
+          "2.5K",
+          "180Hz"
+        ],
+        "price": "30,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%20%E2%80%94%20KES%2030%2C000"
+      },
+      {
+        "url": "/shop/monitors/v2com-p4-portable-monitor-15-6/",
+        "brand_slug": "v2com",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/v2com-p4-portable-monitor-15-6.webp",
+        "alt": "V2COM P4 15.6\" Portable Monitor, front view",
+        "name": "V2COM P4 15.6\" Portable Monitor",
+        "tags": [
+          "15.6\"",
+          "Full HD",
+          "IPS"
+        ],
+        "price": "23,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20P4%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
+      },
+      {
+        "url": "/shop/monitors/v2com-tc2-touchscreen-portable-monitor-15-6/",
+        "brand_slug": "v2com",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/v2com-tc2-touchscreen-portable-monitor-15-6.webp",
+        "alt": "V2COM TC2 15.6\" Touchscreen Portable Monitor, front view",
+        "name": "V2COM TC2 15.6\" Touchscreen Portable Monitor",
+        "tags": [
+          "15.6\"",
+          "Touchscreen",
+          "Full HD"
+        ],
+        "price": "29,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20TC2%2015.6%22%20Touchscreen%20Portable%20Monitor%20%E2%80%94%20KES%2029%2C000"
+      },
+      {
+        "url": "/shop/monitors/v2com-s6-triple-screen-extender-15-6/",
+        "brand_slug": "v2com",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/v2com-s6-triple-screen-extender-15-6.webp",
+        "alt": "V2COM S6 15.6\" Triple Screen Extender, front view",
+        "name": "V2COM S6 15.6\" Triple Screen Extender",
+        "tags": [
+          "Triple Screen",
+          "15.6\""
+        ],
+        "price": "50,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000"
+      }
     ],
-    "price": "23,500",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20S1%20Table%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
-   },
-   {
-    "url": "/shop/monitors/arzopa-z3fc-portable-monitor-16-1/",
-    "brand_slug": "arzopa",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/arzopa-z3fc-portable-monitor-16-1.webp",
-    "alt": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor, front view",
-    "name": "ARZOPA Z3FC 16.1\" 2.5K 180Hz Portable Monitor",
-    "tags": [
-     "16.1\"",
-     "2.5K",
-     "180Hz"
+    "accessories.category.json": [
+      {
+        "url": "/shop/accessories/laptop-stand-with-7-in-1-usb-c-hub/",
+        "brand_slug": "universal",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/laptop-stand-with-7-in-1-usb-c-hub.webp",
+        "alt": "Laptop stand with built-in 7-in-1 USB-C hub",
+        "name": "Laptop Stand with 7-in-1 USB-C Hub",
+        "tags": [
+          "Laptop Stand",
+          "7-in-1 Hub"
+        ],
+        "price": "4,300",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Stand%20with%207-in-1%20USB-C%20Hub%20%E2%80%94%20KES%204%2C300",
+        "hidden": true
+      },
+      {
+        "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer/",
+        "brand_slug": "epson",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer.webp",
+        "alt": "Epson L3250 3-in-1 ink tank printer, front view",
+        "name": "Epson L3250 3-in-1 Ink Tank Printer",
+        "tags": [
+          "3-in-1",
+          "Ink Tank"
+        ],
+        "price": "25,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C500"
+      }
     ],
-    "price": "30,000",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20ARZOPA%20Z3FC%2016.1%22%202.5K%20180Hz%20Portable%20Monitor%20%E2%80%94%20KES%2030%2C000"
-   },
-   {
-    "url": "/shop/monitors/v2com-p4-portable-monitor-15-6/",
-    "brand_slug": "v2com",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/v2com-p4-portable-monitor-15-6.webp",
-    "alt": "V2COM P4 15.6\" Portable Monitor, front view",
-    "name": "V2COM P4 15.6\" Portable Monitor",
-    "tags": [
-     "15.6\"",
-     "Full HD",
-     "IPS"
+    "laptops.category.json": [
+      {
+        "url": "/shop/laptops/nec-chromebook-intel-celeron-4gb-32gb/",
+        "brand_slug": "nec",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/nec-chromebook-intel-celeron-4gb-32gb.webp",
+        "alt": "NEC Chromebook laptop, open view",
+        "name": "NEC Chromebook – Intel Celeron, 4GB / 32GB",
+        "tags": [
+          "Chromebook",
+          "Intel Celeron",
+          "4GB / 32GB"
+        ],
+        "price": "11,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20Chromebook%20%E2%80%93%20Intel%20Celeron%2C%204GB%20%2F%2032GB%20%E2%80%94%20KES%2011%2C500"
+      },
+      {
+        "url": "/shop/laptops/macbook-air-m1-2020-8gb-256gb-ssd/",
+        "brand_slug": "macbook",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/macbook-air-m1-2020-8gb-256gb-ssd.webp",
+        "alt": "MacBook Air M1 2020 laptop, open view",
+        "name": "MacBook Air M1 (2020) – 8GB RAM / 256GB SSD",
+        "tags": [
+          "Apple M1",
+          "8GB RAM",
+          "256GB SSD",
+          "2020"
+        ],
+        "price": "72,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Air%20M1%20%282020%29%20%E2%80%93%208GB%20RAM%20%2F%20256GB%20SSD%20%E2%80%94%20KES%2072%2C000"
+      },
+      {
+        "url": "/shop/laptops/macbook-pro-15-a1990-2018-core-i9-16gb-512gb-ssd-radeon-4gb/",
+        "brand_slug": "macbook",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/macbook-pro-15-a1990-2018-core-i9-16gb-512gb-ssd-radeon-4gb.webp",
+        "alt": "MacBook Pro 15-inch A1990 2018 Core i9, open view",
+        "name": "MacBook Pro 15\" A1990 (2018) – Core i9, 16GB / 512GB SSD, Radeon 4GB",
+        "tags": [
+          "Core i9",
+          "16GB RAM",
+          "512GB SSD",
+          "Radeon 4GB"
+        ],
+        "price": "75,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20Pro%2015%22%20A1990%20%282018%29%20%E2%80%93%20Core%20i9%2C%2016GB%20%2F%20512GB%20SSD%2C%20Radeon%204GB%20%E2%80%94%20KES%2075%2C000"
+      },
+      {
+        "url": "/shop/laptops/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-non-touch/",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "image": "assets/images/products/hp-elitebook-830-g8-core-i7-11th-gen-16gb-512gb-ssd-non-touch.webp",
+        "alt": "HP EliteBook 830 G8 non-touch laptop, front view",
+        "name": "HP EliteBook 830 G8 – Core i7 11th Gen, 16GB / 512GB SSD, Non-Touch",
+        "tags": [
+          "Core i7 11th Gen",
+          "16GB RAM",
+          "512GB SSD",
+          "Non-Touch"
+        ],
+        "price": "51,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20EliteBook%20830%20G8%20%E2%80%93%20Core%20i7%2011th%20Gen%2C%2016GB%20%2F%20512GB%20SSD%2C%20Non-Touch%20%E2%80%94%20KES%2051%2C000"
+      }
     ],
-    "price": "23,500",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20P4%2015.6%22%20Portable%20Monitor%20%E2%80%94%20KES%2023%2C500"
-   },
-   {
-    "url": "/shop/monitors/v2com-tc2-touchscreen-portable-monitor-15-6/",
-    "brand_slug": "v2com",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/v2com-tc2-touchscreen-portable-monitor-15-6.webp",
-    "alt": "V2COM TC2 15.6\" Touchscreen Portable Monitor, front view",
-    "name": "V2COM TC2 15.6\" Touchscreen Portable Monitor",
-    "tags": [
-     "15.6\"",
-     "Touchscreen",
-     "Full HD"
-    ],
-    "price": "29,000",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20TC2%2015.6%22%20Touchscreen%20Portable%20Monitor%20%E2%80%94%20KES%2029%2C000"
-   },
-   {
-    "url": "/shop/monitors/v2com-s6-triple-screen-extender-15-6/",
-    "brand_slug": "v2com",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/v2com-s6-triple-screen-extender-15-6.webp",
-    "alt": "V2COM S6 15.6\" Triple Screen Extender, front view",
-    "name": "V2COM S6 15.6\" Triple Screen Extender",
-    "tags": [
-     "Triple Screen",
-     "15.6\""
-    ],
-    "price": "50,000",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20V2COM%20S6%2015.6%22%20Triple%20Screen%20Extender%20%E2%80%94%20KES%2050%2C000"
-   }
-  ],
-  "accessories.category.json": [
-   {
-    "url": "/shop/accessories/laptop-stand-with-7-in-1-usb-c-hub/",
-    "brand_slug": "universal",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/laptop-stand-with-7-in-1-usb-c-hub.webp",
-    "alt": "Laptop stand with built-in 7-in-1 USB-C hub",
-    "name": "Laptop Stand with 7-in-1 USB-C Hub",
-    "tags": [
-     "Laptop Stand",
-     "7-in-1 Hub"
-    ],
-    "price": "4,300",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Laptop%20Stand%20with%207-in-1%20USB-C%20Hub%20%E2%80%94%20KES%204%2C300",
-    "hidden": true
-   },
-   {
-    "url": "/shop/accessories/epson-l3250-3-in-1-ink-tank-printer/",
-    "brand_slug": "epson",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/epson-l3250-3-in-1-ink-tank-printer.webp",
-    "alt": "Epson L3250 3-in-1 ink tank printer, front view",
-    "name": "Epson L3250 3-in-1 Ink Tank Printer",
-    "tags": [
-     "3-in-1",
-     "Ink Tank"
-    ],
-    "price": "25,500",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Epson%20L3250%203-in-1%20Ink%20Tank%20Printer%20%E2%80%94%20KES%2025%2C500"
-   }
-  ],
-  "laptops.category.json": [
-   {
-    "url": "/shop/laptops/nec-chromebook-intel-celeron-4gb-32gb/",
-    "brand_slug": "nec",
-    "stock": "in_stock",
-    "badge_class": "badge--in-stock",
-    "badge_label": "In Stock",
-    "image": "assets/images/products/nec-chromebook-intel-celeron-4gb-32gb.webp",
-    "alt": "NEC Chromebook laptop, open view",
-    "name": "NEC Chromebook – Intel Celeron, 4GB / 32GB",
-    "tags": [
-     "Chromebook",
-     "Intel Celeron",
-     "4GB / 32GB"
-    ],
-    "price": "11,500",
-    "cta_class": "btn--whatsapp",
-    "cta_label": "Order on WhatsApp",
-    "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20NEC%20Chromebook%20%E2%80%93%20Intel%20Celeron%2C%204GB%20%2F%2032GB%20%E2%80%94%20KES%2011%2C500"
-   }
-  ]
- }
+    "laptop-batteries.category.json": [
+      {
+        "name": "Dell XPS 15 9500 Battery",
+        "url": "/shop/laptop-batteries/dell-69kf2-xps15-9500/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Dell XPS 15 9500 Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "XPS 15 9500",
+          "XPS 15 9510"
+        ],
+        "price": "5,700",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%2015%209500%20Battery%20%E2%80%94%20KES%205%2C700",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "Dell XPS 15 9560/9570 Battery",
+        "url": "/shop/laptop-batteries/dell-6gtpy-xps15-9560-9570/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Dell XPS 15 9560/9570 Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "XPS 15 9560",
+          "XPS 15 9570"
+        ],
+        "price": "5,800",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%2015%209560%2F9570%20Battery%20%E2%80%94%20KES%205%2C800",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "Dell DJ1JO / F3YGT Original Battery",
+        "url": "/shop/laptop-batteries/dell-dj1jo-f3ygt-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Dell DJ1JO / F3YGT Original Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Latitude E7280",
+          "Latitude E7480"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20DJ1JO%20%2F%20F3YGT%20Original%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false
+      },
+      {
+        "name": "Dell XPS 13 9370/9380 Battery",
+        "url": "/shop/laptop-batteries/dell-dxgh8-xps13-9370-9380/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Dell XPS 13 9370/9380 Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "XPS 13 9370",
+          "XPS 13 9380"
+        ],
+        "price": "6,100",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%2013%209370%2F9380%20Battery%20%E2%80%94%20KES%206%2C100",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "Dell GJKNX Latitude Battery",
+        "url": "/shop/laptop-batteries/dell-gjknx-latitude/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Dell GJKNX Latitude Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Latitude 5480",
+          "Latitude 5490"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20GJKNX%20Latitude%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "Dell XPS 15 9560 Battery (H5H20)",
+        "url": "/shop/laptop-batteries/dell-h5h20-xps15-9560/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Dell XPS 15 9560 Battery (H5H20)",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "XPS 15 9560"
+        ],
+        "price": "5,700",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20XPS%2015%209560%20Battery%20%28H5H20%29%20%E2%80%94%20KES%205%2C700",
+        "extra": false
+      },
+      {
+        "name": "Dell J60J5 Original Battery",
+        "url": "/shop/laptop-batteries/dell-j60j5-e7470-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Dell J60J5 Original Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Latitude E7470",
+          "Latitude E7270"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20J60J5%20Original%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false
+      },
+      {
+        "name": "Dell MXV9V Original Battery",
+        "url": "/shop/laptop-batteries/dell-mxv9v-latitude-5300-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Dell MXV9V Original Battery",
+        "brand_slug": "dell",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Latitude 5300",
+          "Latitude 5310"
+        ],
+        "price": "5,300",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Dell%20MXV9V%20Original%20Battery%20%E2%80%94%20KES%205%2C300",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP 2000 Series Battery",
+        "url": "/shop/laptop-batteries/hp-2000-630-635-g42/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP 2000 Series Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "2000 Series",
+          "630"
+        ],
+        "price": "3,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%202000%20Series%20Battery%20%E2%80%94%20KES%203%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP ZBook 14u G5 Original Battery",
+        "url": "/shop/laptop-batteries/hp-840g5-830g5-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP ZBook 14u G5 Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "840 G5",
+          "830 G5"
+        ],
+        "price": "4,200",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ZBook%2014u%20G5%20Original%20Battery%20%E2%80%94%20KES%204%2C200",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP ZBook 14u G5 Replacement Battery",
+        "url": "/shop/laptop-batteries/hp-840g5-830g5-replacement/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP ZBook 14u G5 Replacement Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "840 G5",
+          "830 G5"
+        ],
+        "price": "3,200",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20ZBook%2014u%20G5%20Replacement%20Battery%20%E2%80%94%20KES%203%2C200",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP AD03 Battery",
+        "url": "/shop/laptop-batteries/hp-ad03-envy13/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP AD03 Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Envy 13-AD"
+        ],
+        "price": "4,800",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20AD03%20Battery%20%E2%80%94%20KES%204%2C800",
+        "extra": false
+      },
+      {
+        "name": "HP BI03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-bi03xl-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP BI03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Pavilion x360 13-u",
+          "Pavilion 14-ax"
+        ],
+        "price": "4,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20BI03XL%20Original%20Battery%20%E2%80%94%20KES%204%2C000",
+        "extra": false
+      },
+      {
+        "name": "HP BT04XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-bt04xl-folio9470-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP BT04XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "EliteBook Folio 9470",
+          "EliteBook Folio 9480"
+        ],
+        "price": "4,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20BT04XL%20Original%20Battery%20%E2%80%94%20KES%204%2C000",
+        "extra": false
+      },
+      {
+        "name": "HP CS03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-cs03xl-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP CS03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "840 G3",
+          "848 G3"
+        ],
+        "price": "4,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20CS03XL%20Original%20Battery%20%E2%80%94%20KES%204%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP CS03XL Replacement Battery",
+        "url": "/shop/laptop-batteries/hp-cs03xl-replacement/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP CS03XL Replacement Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "840 G3",
+          "848 G3"
+        ],
+        "price": "3,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20CS03XL%20Replacement%20Battery%20%E2%80%94%20KES%203%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP CX03 Battery",
+        "url": "/shop/laptop-batteries/hp-cx03-elitebook-x360-830/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP CX03 Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "EliteBook x360 830 G8",
+          "EliteBook x360 830 G7"
+        ],
+        "price": "4,900",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20CX03%20Battery%20%E2%80%94%20KES%204%2C900",
+        "extra": false
+      },
+      {
+        "name": "HP MG04 Original Battery",
+        "url": "/shop/laptop-batteries/hp-mg04-elitex2-1012g1/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP MG04 Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Elite x2 1012 G1"
+        ],
+        "price": "5,400",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20MG04%20Original%20Battery%20%E2%80%94%20KES%205%2C400",
+        "extra": false
+      },
+      {
+        "name": "HP OD06XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-od06xl-810g-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP OD06XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "810 G1",
+          "810 G2"
+        ],
+        "price": "4,300",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20OD06XL%20Original%20Battery%20%E2%80%94%20KES%204%2C300",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP PK03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-pk03xl-spectre-x360/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP PK03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Spectre x360 13 G1",
+          "Spectre x360 13 G2"
+        ],
+        "price": "5,100",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20PK03XL%20Original%20Battery%20%E2%80%94%20KES%205%2C100",
+        "extra": false
+      },
+      {
+        "name": "HP PP03 Battery",
+        "url": "/shop/laptop-batteries/hp-pp03-pavilion13bb/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP PP03 Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "Pavilion 13-BB",
+          "Pavilion 14-DV"
+        ],
+        "price": "4,800",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20PP03%20Battery%20%E2%80%94%20KES%204%2C800",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP RE03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-re03xl-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP RE03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "430 G6",
+          "440 G6"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20RE03XL%20Original%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP RE03XL Replacement Battery",
+        "url": "/shop/laptop-batteries/hp-re03xl-replacement/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP RE03XL Replacement Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "430 G6",
+          "440 G6"
+        ],
+        "price": "3,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20RE03XL%20Replacement%20Battery%20%E2%80%94%20KES%203%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP RR03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-rr03xl-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP RR03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "430 G4",
+          "440 G4"
+        ],
+        "price": "4,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20RR03XL%20Original%20Battery%20%E2%80%94%20KES%204%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP RR03XL Replacement Battery",
+        "url": "/shop/laptop-batteries/hp-rr03xl-replacement/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP RR03XL Replacement Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "430 G4",
+          "440 G4"
+        ],
+        "price": "3,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20RR03XL%20Replacement%20Battery%20%E2%80%94%20KES%203%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP SN03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-sn03xl-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP SN03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "820 G3",
+          "820 G4"
+        ],
+        "price": "4,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20SN03XL%20Original%20Battery%20%E2%80%94%20KES%204%2C000",
+        "extra": false
+      },
+      {
+        "name": "HP SN03XL Replacement Battery",
+        "url": "/shop/laptop-batteries/hp-sn03xl-replacement/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — HP SN03XL Replacement Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "820 G3",
+          "820 G4"
+        ],
+        "price": "3,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20SN03XL%20Replacement%20Battery%20%E2%80%94%20KES%203%2C000",
+        "extra": false
+      },
+      {
+        "name": "HP TT03 Original Battery",
+        "url": "/shop/laptop-batteries/hp-tt03-850g5-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP TT03 Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "EliteBook 850 G5",
+          "EliteBook 850 G6"
+        ],
+        "price": "4,400",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20TT03%20Original%20Battery%20%E2%80%94%20KES%204%2C400",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "HP WP03XL Original Battery",
+        "url": "/shop/laptop-batteries/hp-wp03xl-elitebook-g9-g10-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — HP WP03XL Original Battery",
+        "brand_slug": "hp",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "EliteBook 830",
+          "EliteBook 840"
+        ],
+        "price": "5,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20HP%20WP03XL%20Original%20Battery%20%E2%80%94%20KES%205%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "Lenovo T460s/T470s Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-00hw023-t460s-t470s/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo T460s/T470s Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad T460s",
+          "ThinkPad T470s"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20T460s%2FT470s%20Original%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo X1 Carbon 1st Gen Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-45n1070-x1carbon-1st/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo X1 Carbon 1st Gen Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad X1 Carbon 1st Gen"
+        ],
+        "price": "5,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20X1%20Carbon%201st%20Gen%20Original%20Battery%20%E2%80%94%20KES%205%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo IdeaPad 14 G2 Battery",
+        "url": "/shop/laptop-batteries/lenovo-ideapad-14-g2/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Lenovo IdeaPad 14 G2 Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "IdeaPad 14 G2"
+        ],
+        "price": "5,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20IdeaPad%2014%20G2%20Battery%20%E2%80%94%20KES%205%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo IdeaPad 3 14 Battery",
+        "url": "/shop/laptop-batteries/lenovo-ideapad3-14/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Lenovo IdeaPad 3 14 Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "IdeaPad 3 14"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20IdeaPad%203%2014%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo IdeaPad 3 15 Battery",
+        "url": "/shop/laptop-batteries/lenovo-ideapad3-15/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Replacement battery — Lenovo IdeaPad 3 15 Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "IdeaPad 3 15"
+        ],
+        "price": "4,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20IdeaPad%203%2015%20Battery%20%E2%80%94%20KES%204%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo ThinkPad P1 Gen 1 Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-l17m4p72-p1gen1/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo ThinkPad P1 Gen 1 Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad P1 Gen 1"
+        ],
+        "price": "5,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20ThinkPad%20P1%20Gen%201%20Original%20Battery%20%E2%80%94%20KES%205%2C500",
+        "extra": false
+      },
+      {
+        "name": "Lenovo X1 Carbon 10th Gen Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-l20c4p71-x1carbon-10th/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo X1 Carbon 10th Gen Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad X1 Carbon 10th Gen"
+        ],
+        "price": "5,700",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20X1%20Carbon%2010th%20Gen%20Original%20Battery%20%E2%80%94%20KES%205%2C700",
+        "extra": false
+      },
+      {
+        "name": "Lenovo T440p Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-t440p-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo T440p Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad T440p"
+        ],
+        "price": "4,300",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20T440p%20Original%20Battery%20%E2%80%94%20KES%204%2C300",
+        "extra": false
+      },
+      {
+        "name": "Lenovo X280 Original Battery",
+        "url": "/shop/laptop-batteries/lenovo-x280-01av470-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — Lenovo X280 Original Battery",
+        "brand_slug": "lenovo",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "ThinkPad X280",
+          "ThinkPad A285"
+        ],
+        "price": "5,350",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20Lenovo%20X280%20Original%20Battery%20%E2%80%94%20KES%205%2C350",
+        "extra": false
+      },
+      {
+        "name": "MacBook A1425 Original Battery",
+        "url": "/shop/laptop-batteries/macbook-a1425-a1437-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — MacBook A1425 Original Battery",
+        "brand_slug": "macbook",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "A1425",
+          "A1437"
+        ],
+        "price": "6,800",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20A1425%20Original%20Battery%20%E2%80%94%20KES%206%2C800",
+        "extra": false
+      },
+      {
+        "name": "MacBook A1466 Original Battery",
+        "url": "/shop/laptop-batteries/macbook-a1466-a1405-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — MacBook A1466 Original Battery",
+        "brand_slug": "macbook",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "A1466",
+          "A1405"
+        ],
+        "price": "6,500",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20A1466%20Original%20Battery%20%E2%80%94%20KES%206%2C500",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      },
+      {
+        "name": "MacBook A1582 Original Battery",
+        "url": "/shop/laptop-batteries/macbook-a1582-a1502-original/",
+        "image": "assets/images/products/placeholder-battery.jpg",
+        "alt": "Genuine battery — MacBook A1582 Original Battery",
+        "brand_slug": "macbook",
+        "stock": "in_stock",
+        "badge_class": "badge--in-stock",
+        "badge_label": "In Stock",
+        "tags": [
+          "A1582",
+          "A1502"
+        ],
+        "price": "6,000",
+        "cta_class": "btn--whatsapp",
+        "cta_label": "Order on WhatsApp",
+        "whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20MacBook%20A1582%20Original%20Battery%20%E2%80%94%20KES%206%2C000",
+        "extra": false,
+        "tag_overflow": "+1 more"
+      }
+    ]
+  }
 }
