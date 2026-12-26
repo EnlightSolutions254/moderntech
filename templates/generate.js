@@ -182,17 +182,97 @@ function writeOut(relUrl, html) {
   return file;
 }
 
+// ---------------------------------------------------------------------------
+// Helpers for the product and category pages
+// ---------------------------------------------------------------------------
+
+// Reads a template and pulls in shared pieces: {{> shop-header}} loads
+// partials/shop-header.html.
+function loadTemplate(name) {
+  return fs.readFileSync(path.join(ROOT, name), 'utf8')
+    .replace(/\{\{> ([\w-]+)\}\}/g, (_, p) => fs.readFileSync(path.join(ROOT, 'partials', p + '.html'), 'utf8'));
+}
+
+const priceNumber = p => Number(String(p || '').replace(/[^\d.]/g, '')) || 0;
+
+// "HP EliteBook 840 G7 – Core i7, 16GB" -> title "HP EliteBook 840 G7", spec "Core i7, 16GB"
+function splitName(name) {
+  const i = String(name || '').indexOf(' – ');
+  return i > 0 ? { title: name.slice(0, i), spec: name.slice(i + 3) } : { title: name || '', spec: '' };
+}
+
+// Adds the display fields the card markup needs to a product card.
+function toCard(p) {
+  const { title, spec } = splitName(p.name);
+  const tags = [].concat(p.tags || []).join(', ') + (p.tag_overflow ? ', ' + p.tag_overflow : '');
+  return {
+    ...p, title,
+    spec: spec || tags,
+    flag: p.badge_label === 'In Stock' ? '' : p.badge_label,
+    button: p.stock === 'out_of_stock' ? 'Ask' : 'Order',
+    price_num: priceNumber(p.price),
+  };
+}
+
+let brandNamesCache = null;
+function brandNames() {
+  if (brandNamesCache) return brandNamesCache;
+  const names = {};
+  loadAllPdpPages().forEach(p => { if (p.product && p.product.brand_slug) names[p.product.brand_slug] = p.product.brand_name; });
+  loadJson(path.join(DATA_DIR, 'shared.json')).brands.forEach(b => { names[b.slug] = b.name; });
+  names.universal = 'Other';
+  names.generic = 'Other';
+  return (brandNamesCache = names);
+}
+
+// Brands that really have products in this category, biggest first.
+function brandFilter(products) {
+  const names = brandNames(), counts = {};
+  products.forEach(p => { if (p.brand_slug) counts[p.brand_slug] = (counts[p.brand_slug] || 0) + 1; });
+  const list = Object.keys(counts).map(slug => ({ slug, name: names[slug] || slug, count: counts[slug] }));
+  list.sort((a, b) => (a.name === 'Other') - (b.name === 'Other') || b.count - a.count || a.name.localeCompare(b.name));
+  return list.length > 1 ? list : [];
+}
+
+// Main and alt photo are often the same file: show it once. Alt photos that
+// are not in the assets folder yet are left out.
+function distinctImages(images) {
+  const seen = [];
+  return (images || []).filter(img => img && img.src).filter((img, i) => {
+    const file = path.join(SITE_ROOT, img.src);
+    if (!fs.existsSync(file)) return i === 0;
+    const data = fs.readFileSync(file);
+    if (seen.some(s => s.equals(data))) return false;
+    seen.push(data);
+    return true;
+  });
+}
+
+// Four listed products from the same category, closest in price. Another brand
+// counts as a quarter of the price further away, so the same brand comes first.
+const SIMILAR_LABELS = { laptops: 'laptops', monitors: 'monitors and desktops', 'phones-tablets': 'phones and tablets' };
+function similarProducts(page) {
+  const file = path.join(DATA_DIR, page.category.slug + '.category.json');
+  if (!SIMILAR_LABELS[page.category.slug] || !fs.existsSync(file)) return [];
+  const price = priceNumber(page.product.price);
+  const distance = p => Math.abs(priceNumber(p.price) - price) + (p.brand_slug === page.product.brand_slug ? 0 : price / 4);
+  return (loadJson(file).products || [])
+    .filter(p => p.url !== page.product.url && p.stock === 'in_stock')
+    .sort((a, b) => distance(a) - distance(b))
+    .slice(0, 4).map(toCard);
+}
+
 function generateCategory(dataFile) {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const page = loadJson(dataFile);
-  const tpl = fs.readFileSync(path.join(ROOT, 'category.template.html'), 'utf8');
+  const tpl = loadTemplate('category.template.html');
 
   // Pagination: real numbered pages instead of "Load More". PER_PAGE products
   // show per page; page_num/extra are computed here (not stored in the data
   // file) so a category's product list is the only thing authors maintain.
   // extra stays true for every product past page 1 -- it still drives the
   // template's `hidden` attribute, same as the old Load More markup did.
-  const PER_PAGE = 10;
+  const PER_PAGE = 24;
   const products = page.products || [];
   // Always show the real number of listed products, never a hand-typed count.
   page.category.result_count = products.length;
@@ -202,10 +282,15 @@ function generateCategory(dataFile) {
   });
   const totalPages = Math.max(1, Math.ceil(products.length / PER_PAGE));
   page.pagination = {
+    per_page: PER_PAGE,
     total_pages: totalPages,
     has_multiple: totalPages > 1,
     pages: Array.from({ length: totalPages }, (_, i) => ({ num: i + 1, active: i === 0 }))
   };
+
+  page.products = products.map(toCard);
+  page.brand_filter = brandFilter(products);
+  page.has_unavailable = products.some(p => p.stock !== 'in_stock');
 
   const nav = buildNav(shared, page.category.slug, null);
   const context = deepMerge({ store: shared.store }, {
@@ -222,7 +307,7 @@ function generateCategory(dataFile) {
 function generatePdp(dataFile) {
   const shared = loadJson(path.join(DATA_DIR, 'shared.json'));
   const page = loadJson(dataFile);
-  const tpl = fs.readFileSync(path.join(ROOT, 'pdp.template.html'), 'utf8');
+  const tpl = loadTemplate('pdp.template.html');
 
   // Related products: auto-fill with other products from the same brand +
   // category (e.g. other HP keyboards) so every PDP gets a populated
@@ -242,6 +327,16 @@ function generatePdp(dataFile) {
       .map(mapPdpToProductCard)
       .slice(0, MAX_RELATED);
   }
+
+  const product = page.product;
+  Object.assign(product, splitName(product.name));
+  product.status = (product.badges || []).map(b => b.label).join(', ');
+  product.images = distinctImages(product.images);
+  product.many_images = product.images.length > 1;
+  product.fits = [].concat(product.compatible_models || []).filter(m => !/no compatibility check/i.test(m));
+  product.related = product.related.map(toCard);
+  product.similar = similarProducts(page);
+  product.similar_label = SIMILAR_LABELS[page.category.slug];
 
   const nav = buildNav(shared, page.category.slug, page.product.brand_slug);
   const context = deepMerge({ store: shared.store }, {
