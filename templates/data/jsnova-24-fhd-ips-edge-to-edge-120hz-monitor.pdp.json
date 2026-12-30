@@ -1,11 +1,11 @@
 {
  "meta": {
   "title": "JSNova 24 Inch FHD IPS Edge-to-Edge 120Hz Monitor | Price in Kenya | Zanatechnologies",
-  "description": "JSNova 24-inch Full HD (1920 × 1080) IPS edge-to-edge monitor, 120Hz, HDMI, DisplayPort, VGA and audio out. KES 14,500. In stock in Nairobi."
+  "description": "JSNova 24-inch Full HD (1920 × 1080) IPS edge-to-edge monitor, 120Hz, HDMI, DisplayPort, VGA and audio out. KES 16,500. In stock in Nairobi."
  },
  "og": {
   "title": "JSNova 24\" FHD IPS Edge-to-Edge Monitor – 120Hz | Zanatechnologies",
-  "description": "24-inch FHD IPS, 120Hz, HDMI + DP + VGA + audio. KES 14,500."
+  "description": "24-inch FHD IPS, 120Hz, HDMI + DP + VGA + audio. KES 16,500."
  },
  "category": {
   "slug": "monitors",
@@ -20,8 +20,8 @@
   "sku": "MON-JSNOVA-24-FHD-120HZ",
   "brand_name": "JSNova",
   "brand_slug": "jsnovaedge",
-  "price": "14,500",
-  "price_raw": "14500",
+  "price": "16,500",
+  "price_raw": "16500",
   "schema_availability": "https://schema.org/InStock",
   "type_label": "monitor",
   "type_label_cap": "Monitor",
@@ -42,7 +42,7 @@
    }
   ],
   "description": "JSNova 24-inch Full HD monitor with a 1920 × 1080 IPS panel and thin edge-to-edge bezels. A smooth 120Hz refresh rate makes scrolling, video and games feel fluid, while IPS gives rich colour and wide viewing angles. Connect with HDMI, DisplayPort or VGA, so it works with new and older computers, plus an audio-out port for speakers or headphones. Great for office work, school, CCTV and casual gaming. Message us on WhatsApp to confirm what is included before you order.",
-  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2024%22%20FHD%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%28SKU%3A%20MON-JSNOVA-24-FHD-120HZ%29%20%E2%80%94%20KES%2014%2C500",
+  "order_whatsapp_text": "Hi%2C%20I%27d%20like%20to%20order%3A%20JSNova%2024%22%20FHD%20IPS%20Edge-to-Edge%20Monitor%20%E2%80%93%20120Hz%20%28SKU%3A%20MON-JSNOVA-24-FHD-120HZ%29%20%E2%80%94%20KES%2016%2C500",
   "confirm_fit_whatsapp_text": "Hi%2C%20can%20you%20tell%20me%20more%20about%20the%20JSNova%2024-inch%20FHD%20120Hz%20monitor%3F",
   "specs": [
    {
